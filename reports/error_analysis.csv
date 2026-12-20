@@ -1,0 +1,4147 @@
+processName,eventName,rule,sus,evil,outcome,count
+tsm,connect,RF,1,1,FN,144801
+tsm,socket,RF,1,1,FN,2400
+ps,openat,RF,0,0,TN,2013
+ps,security_file_open,RF,0,0,TN,1977
+ps,close,RF,0,0,TN,1971
+tsm,close,RF,1,1,FN,1642
+landscape-sysin,stat,RF,1,0,FN,1495
+landscape-sysin,fstat,RF,1,0,FN,1316
+systemd,stat,RF,1,0,FN,1149
+landscape-sysin,close,RF,1,0,FN,925
+landscape-sysin,openat,RF,1,0,FN,881
+landscape-sysin,security_file_open,RF,1,0,FN,878
+sshd,close,RF,1,0,FN,852
+systemd,openat,RF,1,0,FN,679
+systemd,close,RF,1,0,FN,626
+systemd,fstat,RF,1,0,FN,604
+ps,stat,RF,0,0,TN,589
+hwe-support-sta,stat,RF,0,0,TN,583
+sshd,openat,RF,1,0,FN,547
+sshd,security_file_open,RF,1,0,FN,541
+sshd,fstat,RF,1,0,FN,541
+systemd,close,RF,0,0,TN,491
+lsb_release,stat,RF,0,0,TN,484
+systemd,openat,RF,0,0,TN,456
+sshd,close,RF,1,1,FN,400
+systemd,fstat,RF,0,0,TN,399
+systemd-journal,openat,RF,0,0,TN,359
+systemd-journal,cap_capable,RF,0,0,TN,310
+hwe-support-sta,fstat,RF,0,0,TN,293
+w,openat,RF,1,1,FN,282
+w,close,RF,1,1,FN,278
+w,security_file_open,RF,1,1,FN,276
+lsb_release,fstat,RF,0,0,TN,274
+systemd,security_file_open,RF,0,0,TN,271
+hwe-support-sta,close,RF,0,0,TN,223
+systemd-journal,close,RF,0,0,TN,217
+systemd,security_file_open,RF,1,0,FN,214
+systemd-journal,security_file_open,RF,0,0,TN,213
+hwe-support-sta,openat,RF,0,0,TN,206
+apt-config,close,RF,0,0,TN,205
+hwe-support-sta,security_file_open,RF,0,0,TN,204
+grep,openat,RF,1,1,FN,201
+systemd-journal,fstat,RF,0,0,TN,198
+ps,fstat,RF,0,0,TN,198
+apt-config,security_file_open,RF,0,0,TN,195
+apt-config,openat,RF,0,0,TN,195
+grep,fstat,RF,1,1,FN,180
+grep,close,RF,1,1,FN,175
+(time-dir),close,RF,0,0,TN,174
+lsb_release,close,RF,0,0,TN,172
+(systemd),close,RF,0,0,TN,168
+lsb_release,openat,RF,0,0,TN,166
+lsb_release,security_file_open,RF,0,0,TN,162
+grep,security_file_open,RF,1,1,FN,159
+sshd,socket,RF,1,0,FN,157
+tsm,clone,RF,1,1,FN,154
+systemd,getdents64,RF,0,0,TN,134
+passwd,openat,RF,1,1,FN,134
+sh,close,RF,1,1,TP,133
+rm,close,RF,1,1,FN,131
+sh,stat,RF,1,1,TP,128
+passwd,close,RF,1,1,FN,128
+systemd,stat,RF,0,0,TN,124
+cat,close,RF,1,1,FN,124
+passwd,fstat,RF,1,1,FN,124
+passwd,security_file_open,RF,1,1,FN,122
+apt-config,fstat,RF,0,0,TN,120
+sshd,connect,RF,1,0,FN,115
+cat,fstat,RF,1,1,FN,115
+w,stat,RF,1,1,FN,115
+landscape-sysin,getdents64,RF,1,0,FN,113
+cat,openat,RF,1,1,FN,113
+sshd,cap_capable,RF,1,0,FN,112
+uname,close,RF,1,1,FN,112
+systemd-user-ru,openat,RF,0,0,TN,110
+rm,security_file_open,RF,1,1,FN,110
+rm,openat,RF,1,1,FN,110
+rm,fstat,RF,1,1,FN,110
+systemd-user-ru,cap_capable,RF,0,0,TN,107
+cat,security_file_open,RF,1,1,FN,106
+uname,fstat,RF,1,1,FN,104
+uname,security_file_open,RF,1,1,FN,96
+uname,openat,RF,1,1,FN,96
+bash,stat,RF,1,1,FN,94
+systemd-user-ru,close,RF,0,0,TN,93
+systemd-user-ru,fstat,RF,0,0,TN,90
+systemd-user-ru,security_file_open,RF,0,0,TN,89
+(time-dir),prctl,RF,0,0,TN,86
+top,openat,RF,1,1,FN,84
+sshd,getdents64,RF,1,0,FN,82
+tar,close,RF,1,1,FN,81
+systemd,lstat,RF,0,0,TN,80
+sshd,cap_capable,RF,1,1,FN,78
+sshd,getdents64,RF,1,1,FN,76
+sleep,close,RF,1,1,FN,76
+(systemd),openat,RF,0,0,TN,75
+tar,openat,RF,1,1,FN,75
+30-systemd-envi,openat,RF,1,0,FN,74
+sleep,security_file_open,RF,1,1,FN,72
+sleep,openat,RF,1,1,FN,72
+sleep,fstat,RF,1,1,FN,72
+systemd,lstat,RF,1,0,TP,71
+apt-config,stat,RF,0,0,TN,70
+tar,security_file_open,RF,1,1,FN,69
+systemd-journal,kill,RF,0,0,TN,67
+systemd,openat,RF,1,0,TP,66
+dpkg,openat,RF,0,0,TN,64
+systemd,access,RF,1,0,FN,63
+sshd,getsockname,RF,1,0,FN,62
+sshd,stat,RF,1,0,FN,62
+update-motd-hwe,close,RF,0,0,TN,62
+(systemd),security_file_open,RF,0,0,TN,61
+(systemd),fstat,RF,0,0,TN,58
+dpkg,security_file_open,RF,0,0,TN,58
+dpkg,fstat,RF,0,0,TN,58
+dpkg,close,RF,0,0,TN,58
+sshd,dup2,RF,1,1,FN,57
+30-systemd-envi,close,RF,1,0,FN,55
+update-motd-hwe,stat,RF,0,0,TN,55
+30-systemd-envi,fstat,RF,1,0,FN,53
+lscpu,openat,RF,1,1,FN,50
+systemctl,openat,RF,1,1,FN,49
+systemd-detect-,openat,RF,0,0,TN,49
+wc,openat,RF,1,1,FN,48
+awk,fstat,RF,1,1,FN,48
+systemd-logind,close,RF,0,0,TN,47
+bash,security_file_open,RF,1,1,FN,47
+bash,openat,RF,1,1,FN,47
+hwe-support-sta,getdents64,RF,0,0,TN,45
+bash,close,RF,1,1,FN,45
+w,fstat,RF,1,1,FN,45
+systemd,close,RF,1,0,TP,44
+(sd-executor),openat,RF,1,1,FN,44
+top,close,RF,1,1,FN,44
+bash,fstat,RF,1,1,FN,43
+lscpu,security_file_open,RF,1,1,FN,43
+(systemd),prctl,RF,0,0,TN,42
+lsb_release,getdents64,RF,0,0,TN,42
+wc,close,RF,1,1,FN,42
+top,security_file_open,RF,1,1,FN,42
+30-systemd-envi,security_file_open,RF,1,0,FN,41
+(ystemctl),prctl,RF,1,1,FN,41
+tsm,stat,RF,1,1,FN,41
+mv,close,RF,1,1,FN,40
+awk,security_file_open,RF,1,1,FN,40
+awk,openat,RF,1,1,FN,40
+awk,close,RF,1,1,FN,40
+top,fstat,RF,1,1,FN,40
+lscpu,close,RF,1,1,FN,40
+systemd-detect-,security_file_open,RF,0,0,TN,39
+systemd-detect-,fstat,RF,0,0,TN,39
+systemd-detect-,close,RF,0,0,TN,39
+sh,security_file_open,RF,1,1,TP,39
+sh,openat,RF,1,1,FN,39
+free,openat,RF,1,1,FN,39
+sshd,security_file_open,RF,1,1,FN,38
+sshd,openat,RF,1,1,FN,38
+sshd,fstat,RF,1,1,FN,38
+sshd,stat,RF,1,1,FN,38
+sh,fstat,RF,1,1,TP,38
+wc,fstat,RF,1,1,FN,38
+cron,stat,RF,0,0,TN,36
+date,fstat,RF,1,1,FN,36
+date,close,RF,1,1,FN,36
+sh,clone,RF,1,1,TP,36
+wc,security_file_open,RF,1,1,FN,36
+systemd-logind,security_file_open,RF,0,0,TN,35
+systemd-logind,openat,RF,0,0,TN,35
+sshd,dup2,RF,1,0,FN,35
+ls,close,RF,1,1,FN,35
+systemd,accept4,RF,0,0,TN,34
+systemd,cap_capable,RF,0,0,TN,34
+(sd-executor),close,RF,1,1,FN,34
+mv,security_file_open,RF,1,1,FN,34
+mv,openat,RF,1,1,FN,34
+mv,fstat,RF,1,1,FN,34
+sh,security_bprm_check,RF,1,1,TP,34
+bash,access,RF,1,1,FN,34
+free,close,RF,1,1,FN,34
+systemd-logind,fstat,RF,0,0,TN,33
+(systemd),cap_capable,RF,0,0,TN,33
+systemctl,fstat,RF,1,1,FN,33
+systemctl,close,RF,1,1,FN,33
+sh,execve,RF,1,1,TP,33
+free,security_file_open,RF,1,1,FN,33
+(time-dir),openat,RF,0,0,TN,32
+(ystemctl),openat,RF,1,1,FN,32
+systemctl,security_file_open,RF,1,1,FN,32
+find,close,RF,1,1,FN,32
+free,fstat,RF,1,1,FN,32
+ls,openat,RF,1,1,FN,32
+top,stat,RF,1,1,FN,32
+(ystemctl),close,RF,1,1,FN,31
+cut,close,RF,1,1,FN,31
+ls,fstat,RF,1,1,FN,31
+lscpu,fstat,RF,1,1,FN,31
+tar,fstat,RF,1,1,FN,31
+amazon-ssm-agen,close,RF,0,0,TN,30
+apt-config,getdents64,RF,0,0,TN,30
+50-landscape-sy,close,RF,0,0,TN,29
+ls,security_file_open,RF,1,1,FN,29
+tsm,security_file_open,RF,1,1,FN,29
+systemd,getdents64,RF,1,0,TP,28
+date,security_file_open,RF,1,1,FN,28
+date,openat,RF,1,1,FN,28
+update-motd-fsc,close,RF,0,0,TN,28
+tsm,fstat,RF,1,1,FN,28
+(sd-executor),fstat,RF,1,1,FN,27
+cut,fstat,RF,1,1,FN,27
+id,close,RF,1,1,FN,27
+update-motd-fsc,stat,RF,0,0,TN,27
+head,openat,RF,1,1,FN,26
+head,close,RF,1,1,FN,26
+crontab,openat,RF,1,1,FN,26
+whoami,close,RF,1,1,FN,26
+who,openat,RF,1,1,FN,25
+50-motd-news,close,RF,0,0,TN,25
+crontab,close,RF,1,1,FN,25
+mkdir,close,RF,1,1,FN,25
+dbus-daemon,close,RF,0,0,TN,24
+id,fstat,RF,1,1,FN,24
+dirname,close,RF,1,1,FN,24
+crontab,fstat,RF,1,1,FN,24
+sshd,bind,RF,1,0,FN,23
+cut,security_file_open,RF,1,1,FN,23
+cut,openat,RF,1,1,FN,23
+find,fstat,RF,1,1,FN,23
+crontab,security_file_open,RF,1,1,FN,23
+whoami,fstat,RF,1,1,FN,23
+mkdir,security_file_open,RF,1,1,FN,23
+mkdir,openat,RF,1,1,FN,23
+mkdir,fstat,RF,1,1,FN,23
+systemd-resolve,fstat,RF,0,0,TN,22
+head,fstat,RF,1,1,FN,22
+find,security_file_open,RF,1,1,FN,22
+find,openat,RF,1,1,FN,22
+dirname,fstat,RF,1,1,FN,22
+whoami,security_file_open,RF,1,1,FN,22
+whoami,openat,RF,1,1,FN,22
+tsm,openat,RF,1,1,FN,22
+systemd-logind,lstat,RF,0,0,TN,21
+who,close,RF,1,1,FN,21
+id,security_file_open,RF,1,1,FN,21
+id,openat,RF,1,1,FN,21
+release-upgrade,close,RF,0,0,TN,21
+base64,close,RF,1,1,FN,21
+systemd-logind,fchmod,RF,0,0,TN,20
+systemd,stat,RF,1,0,TP,20
+(time-dir),security_file_open,RF,0,0,TN,20
+systemd-user-ru,unlinkat,RF,0,0,TN,20
+00-header,close,RF,0,0,TN,20
+head,security_file_open,RF,1,1,FN,20
+dirname,security_file_open,RF,1,1,FN,20
+dirname,openat,RF,1,1,FN,20
+sshd,getsockname,RF,1,1,FN,20
+base64,fstat,RF,1,1,FN,20
+readlink,close,RF,1,1,FN,20
+systemd,fstat,RF,1,0,TP,19
+systemd,socket,RF,1,0,FN,19
+who,security_file_open,RF,1,1,FN,19
+who,fstat,RF,1,1,FN,19
+91-release-upgr,close,RF,0,0,TN,19
+sshd,clone,RF,1,1,FN,19
+sshd,execve,RF,1,1,FN,19
+sshd,security_bprm_check,RF,1,1,FN,19
+sh,access,RF,1,1,TP,19
+sh,dup2,RF,1,1,FN,19
+sh,sched_process_exit,RF,1,1,TP,19
+readlink,fstat,RF,1,1,FN,19
+sshd,access,RF,1,0,FN,18
+amazon-ssm-agen,dup2,RF,0,0,TN,18
+env,security_file_open,RF,1,0,FN,18
+env,openat,RF,1,0,FN,18
+env,fstat,RF,1,0,FN,18
+env,close,RF,1,0,FN,18
+run-parts,security_bprm_check,RF,0,0,FP,18
+stat,close,RF,1,1,FN,18
+base64,security_file_open,RF,1,1,FN,18
+base64,openat,RF,1,1,FN,18
+nohup,security_file_open,RF,1,1,FN,18
+nohup,openat,RF,1,1,FN,18
+nohup,fstat,RF,1,1,FN,18
+nohup,close,RF,1,1,FN,18
+readlink,security_file_open,RF,1,1,FN,18
+readlink,openat,RF,1,1,FN,18
+systemd-resolve,close,RF,0,0,TN,17
+dbus-daemon,openat,RF,0,0,TN,17
+systemd-user-ru,stat,RF,0,0,TN,16
+50-motd-news,stat,RF,0,0,TN,16
+release-upgrade,stat,RF,0,0,TN,16
+stat,fstat,RF,1,1,FN,16
+update-motd-hwe,dup2,RF,0,0,TN,16
+sh,dup2,RF,1,1,TP,16
+systemd,security_file_open,RF,1,0,TP,15
+systemd-user-ru,security_inode_unlink,RF,0,0,TN,15
+systemd,cap_capable,RF,1,0,FN,15
+systemd,lstat,RF,1,0,FN,15
+(ystemctl),cap_capable,RF,1,1,FN,15
+update-motd-hwe,security_bprm_check,RF,0,0,TN,15
+apt-config,dup2,RF,0,0,TN,15
+awk,fstat,RF,0,0,TN,15
+tsm,access,RF,1,1,FN,15
+systemd-logind,access,RF,0,0,TN,14
+systemd-user-ru,getdents64,RF,0,0,TN,14
+(systemd),socket,RF,0,0,TN,14
+landscape-sysin,execve,RF,1,0,FN,14
+90-updates-avai,close,RF,0,0,TN,14
+stat,security_file_open,RF,1,1,FN,14
+stat,openat,RF,1,1,FN,14
+update-motd-hwe,clone,RF,0,0,TN,14
+update-motd-hwe,execve,RF,0,0,TN,14
+hwe-support-sta,execve,RF,0,0,TN,14
+bash,clone,RF,1,1,FN,14
+sshd,sched_process_exit,RF,1,0,FN,13
+systemd-resolve,stat,RF,0,0,TN,13
+systemd,getdents64,RF,1,0,FN,13
+50-landscape-sy,stat,RF,0,0,TN,13
+bash,execve,RF,1,1,FN,13
+bash,security_bprm_check,RF,1,1,FN,13
+sshd,clone,RF,1,0,FN,12
+systemd-user-ru,prctl,RF,0,0,TN,12
+ps,getdents64,RF,0,0,TN,12
+snapd,close,RF,0,0,TN,12
+00-header,stat,RF,0,0,TN,12
+90-updates-avai,stat,RF,0,0,TN,12
+91-release-upgr,stat,RF,0,0,TN,12
+dpkg,access,RF,0,0,TN,12
+dpkg,getdents64,RF,0,0,TN,12
+97-overlayroot,close,RF,0,0,TN,12
+sshd,setfsgid,RF,1,0,FN,12
+sshd,setfsuid,RF,1,0,FN,12
+passwd,stat,RF,1,1,FN,12
+systemd-resolve,security_file_open,RF,0,0,TN,11
+systemd-resolve,openat,RF,0,0,TN,11
+dbus-daemon,security_file_open,RF,0,0,TN,11
+systemd,bind,RF,1,0,FN,11
+landscape-sysin,socket,RF,1,0,FN,11
+awk,security_file_open,RF,0,0,TN,11
+awk,openat,RF,0,0,TN,11
+awk,close,RF,0,0,TN,11
+sshd,setregid,RF,1,0,FN,10
+sshd,dup,RF,1,0,FN,10
+sshd,prctl,RF,1,0,FN,10
+systemd-user-ru,access,RF,0,0,TN,10
+systemd,access,RF,0,0,TN,10
+snapd,security_file_open,RF,0,0,TN,10
+snapd,openat,RF,0,0,TN,10
+snapd,getdents64,RF,0,0,TN,10
+(systemd),getdents64,RF,0,0,TN,10
+(systemd),connect,RF,0,0,TN,10
+tsm,open,RF,1,1,FN,10
+systemd,security_inode_unlink,RF,0,0,TN,9
+systemd,unlink,RF,0,0,TN,9
+systemd,listen,RF,1,0,FN,9
+grep,access,RF,1,1,FN,9
+run-parts,stat,RF,0,0,FP,9
+run-parts,access,RF,0,0,FP,9
+run-parts,clone,RF,0,0,FP,9
+run-parts,execve,RF,0,0,FP,9
+cat,access,RF,1,1,FN,9
+cat,sched_process_exit,RF,1,1,TP,9
+systemd-logind,security_inode_unlink,RF,0,0,TN,8
+systemd-logind,unlink,RF,0,0,TN,8
+systemd-journal,getdents64,RF,0,0,TN,8
+(time-dir),cap_capable,RF,0,0,TN,8
+(time-dir),fstat,RF,0,0,TN,8
+(time-dir),getdents64,RF,0,0,TN,8
+systemd-logind,getdents64,RF,0,0,TN,8
+(systemd),fchownat,RF,0,0,TN,8
+(systemd),chmod,RF,0,0,TN,8
+systemd,prctl,RF,1,0,FN,8
+30-systemd-envi,stat,RF,1,0,FN,8
+systemctl,stat,RF,1,1,FN,8
+uname,access,RF,1,1,FN,8
+uname,sched_process_exit,RF,1,1,TP,8
+grep,sched_process_exit,RF,1,1,TP,8
+systemd-detect-,stat,RF,0,0,TN,8
+97-overlayroot,stat,RF,0,0,TN,8
+passwd,access,RF,1,1,FN,8
+passwd,socket,RF,1,1,FN,8
+lscpu,faccessat,RF,1,1,FN,8
+dbus-daemon,accept4,RF,0,0,TN,7
+dbus-daemon,getsockname,RF,0,0,TN,7
+dbus-daemon,access,RF,0,0,TN,7
+ssm-agent-worke,close,RF,0,0,TN,7
+systemd-user-ru,lchown,RF,0,0,TN,7
+(systemd),stat,RF,0,0,TN,7
+(ystemctl),security_file_open,RF,1,1,FN,7
+env,execve,RF,1,0,FN,7
+50-landscape-sy,clone,RF,0,0,TN,7
+rm,access,RF,1,1,FN,7
+rm,unlinkat,RF,1,1,FN,7
+rm,sched_process_exit,RF,1,1,TP,7
+egrep,execve,RF,1,1,FN,7
+tar,execve,RF,1,1,FN,7
+systemd-resolve,socket,RF,0,0,TN,6
+sshd,close,RF,1,1,TP,6
+sshd,execve,RF,1,0,FN,6
+sshd,security_bprm_check,RF,1,0,FN,6
+sshd,lstat,RF,1,0,FN,6
+sshd,setgid,RF,1,0,FN,6
+amazon-ssm-agen,security_file_open,RF,0,0,TN,6
+amazon-ssm-agen,openat,RF,0,0,TN,6
+amazon-ssm-agen,execve,RF,0,0,TN,6
+amazon-ssm-agen,security_bprm_check,RF,0,0,TN,6
+amazon-ssm-agen,clone,RF,0,0,TN,6
+ps,access,RF,0,0,TN,6
+ps,sched_process_exit,RF,0,0,TN,6
+systemd-logind,socket,RF,0,0,TN,6
+30-systemd-envi,prctl,RF,1,0,FN,6
+(ystemctl),fstat,RF,1,1,FN,6
+run-parts,security_bprm_check,RF,1,0,TP,6
+50-landscape-sy,dup2,RF,0,0,TN,6
+50-landscape-sy,security_bprm_check,RF,0,0,TN,6
+landscape-sysin,getsockname,RF,1,0,FN,6
+50-motd-news,dup2,RF,0,0,TN,6
+91-release-upgr,security_bprm_check,RF,0,0,TN,6
+lsb_release,dup,RF,0,0,TN,6
+lsb_release,lstat,RF,0,0,TN,6
+id,access,RF,1,1,FN,6
+update-motd-hwe,security_file_open,RF,0,0,TN,6
+update-motd-hwe,openat,RF,0,0,TN,6
+systemd-detect-,prctl,RF,0,0,TN,6
+dpkg,cap_capable,RF,0,0,TN,6
+dpkg,setgid,RF,0,0,TN,6
+dpkg,sched_process_exit,RF,0,0,FP,6
+find,getdents64,RF,1,1,FN,6
+mktemp,close,RF,1,1,FN,6
+sort,close,RF,1,1,FN,6
+update-motd-fsc,clone,RF,0,0,TN,6
+update-motd-fsc,execve,RF,0,0,TN,6
+update-motd-fsc,security_bprm_check,RF,0,0,TN,6
+passwd,connect,RF,1,1,FN,6
+which,stat,RF,1,1,FN,6
+rm,lstat,RF,1,1,FN,6
+systemd-network,socket,RF,0,0,TN,5
+systemd-network,close,RF,0,0,TN,5
+sshd,setreuid,RF,1,0,FN,5
+sshd,accept,RF,1,0,FN,5
+sshd,setuid,RF,1,0,FN,5
+systemd,kill,RF,0,0,TN,5
+systemd-journal,security_inode_unlink,RF,0,0,TN,5
+systemd-journal,unlink,RF,0,0,TN,5
+snapd,fstat,RF,0,0,TN,5
+ssm-agent-worke,socket,RF,0,0,TN,5
+ssm-agent-worke,connect,RF,0,0,TN,5
+systemd-user-ru,mknod,RF,0,0,TN,5
+dbus-daemon,fstat,RF,0,0,TN,5
+sh,close,RF,1,0,TP,5
+50-landscape-sy,security_file_open,RF,0,0,TN,5
+50-landscape-sy,openat,RF,0,0,TN,5
+50-landscape-sy,execve,RF,0,0,TN,5
+bc,fstat,RF,1,1,FN,5
+landscape-sysin,dup2,RF,1,0,FN,5
+landscape-sysin,bind,RF,1,0,FN,5
+tr,close,RF,1,1,FN,5
+release-upgrade,dup2,RF,0,0,TN,5
+apt-config,access,RF,0,0,TN,5
+apt-config,clone,RF,0,0,TN,5
+apt-config,execve,RF,0,0,TN,5
+apt-config,security_bprm_check,RF,0,0,TN,5
+apt-config,sched_process_exit,RF,0,0,FP,5
+sort,fstat,RF,1,1,FN,5
+update-motd-fsc,dup2,RF,0,0,TN,5
+readlink,lstat,RF,1,1,FN,5
+sshd,kill,RF,1,0,FN,4
+(time-dir),dup3,RF,0,0,TN,4
+systemd-journal,accept4,RF,0,0,TN,4
+systemd-journal,stat,RF,0,0,TN,4
+kworker/dying,sched_process_exit,RF,0,0,TN,4
+ssm-agent-worke,getsockname,RF,0,0,TN,4
+(sd-pam),cap_capable,RF,0,0,TN,4
+(sd-executor),prctl,RF,1,1,FN,4
+(sd-executor),getdents64,RF,1,1,FN,4
+30-systemd-envi,access,RF,1,0,FN,4
+(ystemctl),getdents64,RF,1,1,FN,4
+systemctl,access,RF,1,1,FN,4
+run-parts,access,RF,1,0,TP,4
+00-header,security_file_open,RF,0,0,TN,4
+00-header,openat,RF,0,0,TN,4
+bc,security_file_open,RF,1,1,FN,4
+bc,openat,RF,1,1,FN,4
+bc,close,RF,1,1,FN,4
+date,access,RF,1,1,FN,4
+date,sched_process_exit,RF,1,1,TP,4
+landscape-sysin,lstat,RF,1,0,FN,4
+50-motd-news,security_file_open,RF,0,0,TN,4
+50-motd-news,openat,RF,0,0,TN,4
+50-motd-news,clone,RF,0,0,TN,4
+50-motd-news,execve,RF,0,0,TN,4
+50-motd-news,security_bprm_check,RF,0,0,TN,4
+90-updates-avai,security_file_open,RF,0,0,TN,4
+90-updates-avai,openat,RF,0,0,TN,4
+find,access,RF,1,1,FN,4
+91-release-upgr,clone,RF,0,0,TN,4
+91-release-upgr,dup2,RF,0,0,TN,4
+91-release-upgr,execve,RF,0,0,TN,4
+lsb_release,socket,RF,0,0,TN,4
+lsb_release,connect,RF,0,0,TN,4
+release-upgrade,security_file_open,RF,0,0,TN,4
+release-upgrade,openat,RF,0,0,TN,4
+date,stat,RF,1,1,FN,4
+stat,access,RF,1,1,FN,4
+expr,close,RF,0,0,TN,4
+systemd-detect-,access,RF,0,0,TN,4
+mktemp,security_file_open,RF,1,1,FN,4
+mktemp,openat,RF,1,1,FN,4
+mv,access,RF,1,1,FN,4
+97-overlayroot,security_file_open,RF,0,0,TN,4
+97-overlayroot,openat,RF,0,0,TN,4
+ls,socket,RF,1,1,FN,4
+ls,connect,RF,1,1,FN,4
+top,getdents64,RF,1,1,FN,4
+sleep,access,RF,1,1,FN,4
+gzip,close,RF,1,1,FN,4
+tar,socket,RF,1,1,FN,4
+tar,connect,RF,1,1,FN,4
+bash,dup2,RF,1,1,FN,4
+tsm,dup2,RF,1,1,FN,4
+tsm,execve,RF,1,1,FN,4
+tsm,security_bprm_check,RF,1,1,FN,4
+sshd,security_inode_unlink,RF,1,1,TP,3
+sshd,unlink,RF,1,1,TP,3
+sshd,sched_process_exit,RF,1,1,TP,3
+systemd,clone,RF,0,0,TN,3
+ssm-agent-worke,security_file_open,RF,0,0,TN,3
+ssm-agent-worke,openat,RF,0,0,TN,3
+ssm-agent-worke,fstat,RF,0,0,TN,3
+systemd,symlink,RF,0,0,TN,3
+systemd-user-ru,socket,RF,0,0,TN,3
+systemd-user-ru,connect,RF,0,0,TN,3
+systemd,socket,RF,0,0,TN,3
+systemd,connect,RF,0,0,TN,3
+(systemd),access,RF,0,0,TN,3
+systemd,connect,RF,1,0,FN,3
+systemd,clone,RF,1,0,FN,3
+systemd,getsockname,RF,1,0,FN,3
+systemctl,cap_capable,RF,1,1,FN,3
+sh,security_file_open,RF,1,0,TP,3
+sh,openat,RF,1,0,TP,3
+run-parts,security_file_open,RF,1,0,TP,3
+run-parts,openat,RF,1,0,TP,3
+run-parts,fstat,RF,1,0,TP,3
+run-parts,close,RF,1,0,TP,3
+run-parts,stat,RF,1,0,TP,3
+run-parts,clone,RF,1,0,TP,3
+run-parts,execve,RF,1,0,TP,3
+00-header,clone,RF,0,0,TN,3
+00-header,dup2,RF,0,0,TN,3
+00-header,execve,RF,0,0,TN,3
+00-header,security_bprm_check,RF,0,0,TN,3
+10-help-text,security_file_open,RF,0,0,TN,3
+10-help-text,openat,RF,0,0,TN,3
+10-help-text,close,RF,0,0,TN,3
+cut,access,RF,1,1,FN,3
+cut,sched_process_exit,RF,1,1,TP,3
+50-landscape-sy,sched_process_exit,RF,0,0,FP,3
+landscape-sysin,access,RF,1,0,FN,3
+landscape-sysin,dup,RF,1,0,FN,3
+landscape-sysin,clone,RF,1,0,FN,3
+85-fwupd,security_file_open,RF,0,0,TN,3
+85-fwupd,openat,RF,0,0,TN,3
+85-fwupd,close,RF,0,0,TN,3
+90-updates-avai,clone,RF,0,0,TN,3
+90-updates-avai,execve,RF,0,0,TN,3
+90-updates-avai,security_bprm_check,RF,0,0,TN,3
+90-updates-avai,dup2,RF,0,0,TN,3
+91-release-upgr,security_file_open,RF,0,0,TN,3
+91-release-upgr,openat,RF,0,0,TN,3
+id,sched_process_exit,RF,1,1,TP,3
+release-upgrade,clone,RF,0,0,TN,3
+release-upgrade,execve,RF,0,0,TN,3
+release-upgrade,security_bprm_check,RF,0,0,TN,3
+expr,fstat,RF,0,0,TN,3
+92-unattended-u,security_file_open,RF,0,0,TN,3
+92-unattended-u,openat,RF,0,0,TN,3
+92-unattended-u,close,RF,0,0,TN,3
+update-motd-una,security_file_open,RF,0,0,TN,3
+update-motd-una,openat,RF,0,0,TN,3
+update-motd-una,close,RF,0,0,TN,3
+update-motd-una,stat,RF,0,0,TN,3
+95-hwe-eol,security_file_open,RF,0,0,TN,3
+95-hwe-eol,openat,RF,0,0,TN,3
+95-hwe-eol,close,RF,0,0,TN,3
+mktemp,fstat,RF,1,1,FN,3
+hwe-support-sta,dup,RF,0,0,TN,3
+hwe-support-sta,lstat,RF,0,0,TN,3
+hwe-support-sta,security_bprm_check,RF,0,0,TN,3
+97-overlayroot,clone,RF,0,0,TN,3
+97-overlayroot,dup2,RF,0,0,TN,3
+97-overlayroot,security_bprm_check,RF,0,0,TN,3
+egrep,security_file_open,RF,1,1,FN,3
+egrep,openat,RF,1,1,FN,3
+egrep,close,RF,1,1,FN,3
+sort,security_file_open,RF,1,1,FN,3
+sort,openat,RF,1,1,FN,3
+98-fsck-at-rebo,security_file_open,RF,0,0,TN,3
+98-fsck-at-rebo,openat,RF,0,0,TN,3
+98-fsck-at-rebo,close,RF,0,0,TN,3
+update-motd-fsc,security_file_open,RF,0,0,TN,3
+update-motd-fsc,openat,RF,0,0,TN,3
+98-reboot-requi,security_file_open,RF,0,0,TN,3
+98-reboot-requi,openat,RF,0,0,TN,3
+98-reboot-requi,close,RF,0,0,TN,3
+update-motd-reb,security_file_open,RF,0,0,TN,3
+update-motd-reb,openat,RF,0,0,TN,3
+update-motd-reb,close,RF,0,0,TN,3
+update-motd-reb,stat,RF,0,0,TN,3
+which,security_file_open,RF,1,1,FN,3
+which,openat,RF,1,1,FN,3
+which,close,RF,1,1,FN,3
+crontab,access,RF,1,1,FN,3
+crontab,socket,RF,1,1,FN,3
+crontab,connect,RF,1,1,FN,3
+w,access,RF,1,1,FN,3
+lscpu,getdents64,RF,1,1,FN,3
+gzip,fstat,RF,1,1,FN,3
+(time-dir),socket,RF,0,0,TN,2
+(time-dir),connect,RF,0,0,TN,2
+(time-dir),dup2,RF,0,0,TN,2
+(time-dir),execve,RF,0,0,TN,2
+(time-dir),security_bprm_check,RF,0,0,TN,2
+systemd,prctl,RF,0,0,TN,2
+systemd-user-ru,sched_process_exit,RF,0,0,FP,2
+snapd,socket,RF,0,0,TN,2
+snapd,connect,RF,0,0,TN,2
+snapd,getsockname,RF,0,0,TN,2
+systemd-journal,clone,RF,0,0,TN,2
+journal-offline,prctl,RF,0,0,TN,2
+journal-offline,sched_process_exit,RF,0,0,TN,2
+systemd-resolve,connect,RF,0,0,TN,2
+systemd-logind,connect,RF,0,0,TN,2
+(systemd),dup3,RF,0,0,TN,2
+(sd-pam),prctl,RF,0,0,TN,2
+(sd-pam),close,RF,0,0,TN,2
+systemd,bpf,RF,1,0,FN,2
+(sd-executor),security_file_open,RF,1,1,FN,2
+(direxec),prctl,RF,1,1,FN,2
+30-systemd-envi,cap_capable,RF,1,0,FN,2
+30-systemd-envi,getdents64,RF,1,0,FN,2
+(sd-executor),sched_process_exit,RF,1,1,TP,2
+systemd,unlink,RF,1,0,FN,2
+dbus-daemon,socket,RF,0,0,TN,2
+dbus-daemon,connect,RF,0,0,TN,2
+dbus-daemon,getdents64,RF,0,0,TN,2
+(ystemctl),dup3,RF,1,1,FN,2
+sh,fstat,RF,1,0,TP,2
+sh,dup2,RF,1,0,TP,2
+run-parts,getdents64,RF,1,0,TP,2
+00-header,fstat,RF,0,0,TN,2
+10-help-text,fstat,RF,0,0,TN,2
+50-landscape-sy,fstat,RF,0,0,TN,2
+landscape-sysin,connect,RF,1,0,FN,2
+landscape-sysin,security_bprm_check,RF,1,0,FN,2
+landscape-sysin,sched_process_exit,RF,1,0,TP,2
+who,access,RF,1,1,FN,2
+50-motd-news,fstat,RF,0,0,TN,2
+50-motd-news,faccessat,RF,0,0,TN,2
+head,access,RF,1,1,FN,2
+tr,security_file_open,RF,1,1,FN,2
+tr,openat,RF,1,1,FN,2
+tr,fstat,RF,1,1,FN,2
+head,sched_process_exit,RF,1,1,TP,2
+85-fwupd,fstat,RF,0,0,TN,2
+90-updates-avai,fstat,RF,0,0,TN,2
+find,stat,RF,1,1,FN,2
+find,sched_process_exit,RF,1,1,TP,2
+91-release-upgr,fstat,RF,0,0,TN,2
+lsb_release,access,RF,0,0,TN,2
+lsb_release,sched_process_exit,RF,0,0,FP,2
+release-upgrade,fstat,RF,0,0,TN,2
+stat,lstat,RF,1,1,FN,2
+stat,sched_process_exit,RF,1,1,TP,2
+expr,security_file_open,RF,0,0,TN,2
+expr,openat,RF,0,0,TN,2
+92-unattended-u,fstat,RF,0,0,TN,2
+92-unattended-u,security_bprm_check,RF,0,0,TN,2
+update-motd-una,fstat,RF,0,0,TN,2
+95-hwe-eol,fstat,RF,0,0,TN,2
+95-hwe-eol,security_bprm_check,RF,0,0,TN,2
+update-motd-hwe,fstat,RF,0,0,TN,2
+dirname,access,RF,1,1,FN,2
+dirname,sched_process_exit,RF,1,1,TP,2
+hwe-support-sta,socket,RF,0,0,TN,2
+hwe-support-sta,connect,RF,0,0,TN,2
+hwe-support-sta,clone,RF,0,0,TN,2
+hwe-support-sta,dup2,RF,0,0,TN,2
+mv,sched_process_exit,RF,1,1,TP,2
+97-overlayroot,fstat,RF,0,0,TN,2
+97-overlayroot,execve,RF,0,0,TN,2
+egrep,fstat,RF,1,1,FN,2
+egrep,stat,RF,1,1,FN,2
+97-overlayroot,sched_process_exit,RF,0,0,FP,2
+98-fsck-at-rebo,fstat,RF,0,0,TN,2
+98-fsck-at-rebo,security_bprm_check,RF,0,0,TN,2
+update-motd-fsc,fstat,RF,0,0,TN,2
+98-reboot-requi,fstat,RF,0,0,TN,2
+98-reboot-requi,security_bprm_check,RF,0,0,TN,2
+update-motd-reb,fstat,RF,0,0,TN,2
+wc,access,RF,1,1,FN,2
+wc,sched_process_exit,RF,1,1,TP,2
+passwd,cap_capable,RF,1,1,FN,2
+awk,access,RF,1,1,FN,2
+awk,dup2,RF,1,1,FN,2
+awk,sched_process_exit,RF,1,1,TP,2
+which,fstat,RF,1,1,FN,2
+ls,access,RF,1,1,FN,2
+crontab,stat,RF,1,1,FN,2
+w,getdents64,RF,1,1,FN,2
+w,socket,RF,1,1,FN,2
+w,connect,RF,1,1,FN,2
+whoami,socket,RF,1,1,FN,2
+whoami,connect,RF,1,1,FN,2
+sleep,sched_process_exit,RF,1,1,TP,2
+bash,getdents64,RF,1,1,FN,2
+mkdir,access,RF,1,1,FN,2
+tar,access,RF,1,1,FN,2
+tar,dup,RF,1,1,FN,2
+gzip,security_file_open,RF,1,1,FN,2
+gzip,openat,RF,1,1,FN,2
+nohup,security_bprm_check,RF,1,1,FN,2
+docker,clone,RF,0,0,TN,1
+systemd,security_inode_unlink,RF,1,0,TP,1
+systemd,unlink,RF,1,0,TP,1
+systemd,sched_process_exit,RF,1,0,TP,1
+(sd-pam),sched_process_exit,RF,1,1,TP,1
+systemd-user-ru,umount,RF,0,0,TN,1
+containerd-shim,close,RF,0,0,TN,1
+ssm-agent-worke,stat,RF,0,0,TN,1
+ssm-agent-worke,clone,RF,0,0,TN,1
+packagekitd,close,RF,0,0,TN,1
+gmain,sched_process_exit,RF,0,0,FP,1
+gdbus,sched_process_exit,RF,0,0,FP,1
+packagekitd,sched_process_exit,RF,0,0,FP,1
+sshd,setreuid,RF,1,1,FN,1
+systemd-logind,bind,RF,0,0,TN,1
+systemd-user-ru,getsockname,RF,0,0,TN,1
+systemd-user-ru,lstat,RF,0,0,TN,1
+systemd-user-ru,mount,RF,0,0,TN,1
+(systemd),dup2,RF,0,0,TN,1
+(systemd),bind,RF,0,0,TN,1
+(systemd),lstat,RF,0,0,TN,1
+(systemd),clone,RF,0,0,TN,1
+(sd-pam),security_file_open,RF,0,0,TN,1
+(sd-pam),openat,RF,0,0,TN,1
+(sd-pam),fstat,RF,0,0,TN,1
+(sd-pam),prctl,RF,1,1,FN,1
+(systemd),prctl,RF,1,0,FN,1
+(systemd),execve,RF,1,0,FN,1
+(systemd),security_bprm_check,RF,1,0,FN,1
+systemd,memfd_create,RF,1,0,FN,1
+(sd-executor),memfd_create,RF,1,1,FN,1
+(sd-executor),stat,RF,1,1,FN,1
+(sd-executor),clone,RF,1,1,FN,1
+(direxec),dup2,RF,1,1,FN,1
+(direxec),close,RF,1,1,FN,1
+(direxec),execve,RF,1,1,FN,1
+(direxec),security_bprm_check,RF,1,1,FN,1
+30-systemd-envi,sched_process_exit,RF,1,0,TP,1
+systemd,symlink,RF,1,0,FN,1
+(ystemctl),socket,RF,1,1,FN,1
+(ystemctl),connect,RF,1,1,FN,1
+(ystemctl),dup2,RF,1,1,FN,1
+(ystemctl),execve,RF,1,1,FN,1
+(ystemctl),security_bprm_check,RF,1,1,FN,1
+systemctl,socket,RF,1,1,FN,1
+systemctl,connect,RF,1,1,FN,1
+systemd,accept4,RF,1,0,FN,1
+systemctl,getsockname,RF,1,1,FN,1
+systemctl,sched_process_exit,RF,1,1,TP,1
+systemd-logind,mknod,RF,0,0,TN,1
+sh,access,RF,1,0,TP,1
+sh,clone,RF,1,0,TP,1
+sh,execve,RF,1,0,TP,1
+sh,security_bprm_check,RF,1,0,TP,1
+env,access,RF,1,0,FN,1
+env,security_bprm_check,RF,1,0,FN,1
+00-header,access,RF,0,0,TN,1
+00-header,faccessat,RF,0,0,TN,1
+00-header,sched_process_exit,RF,0,0,FP,1
+10-help-text,access,RF,0,0,TN,1
+10-help-text,sched_process_exit,RF,0,0,FP,1
+50-landscape-sy,access,RF,0,0,TN,1
+bc,access,RF,1,1,FN,1
+bc,sched_process_exit,RF,1,1,TP,1
+who,sched_process_exit,RF,1,1,TP,1
+50-motd-news,access,RF,0,0,TN,1
+tr,access,RF,1,1,FN,1
+tr,sched_process_exit,RF,1,1,TP,1
+50-motd-news,sched_process_exit,RF,0,0,FP,1
+85-fwupd,access,RF,0,0,TN,1
+85-fwupd,stat,RF,0,0,TN,1
+85-fwupd,sched_process_exit,RF,0,0,FP,1
+90-updates-avai,access,RF,0,0,TN,1
+90-updates-avai,faccessat,RF,0,0,TN,1
+90-updates-avai,sched_process_exit,RF,0,0,FP,1
+91-release-upgr,access,RF,0,0,TN,1
+91-release-upgr,sched_process_exit,RF,0,0,FP,1
+91-release-upgr,faccessat,RF,0,0,TN,1
+release-upgrade,access,RF,0,0,TN,1
+expr,access,RF,0,0,TN,1
+expr,sched_process_exit,RF,0,0,FP,1
+release-upgrade,sched_process_exit,RF,0,0,FP,1
+92-unattended-u,access,RF,0,0,TN,1
+92-unattended-u,faccessat,RF,0,0,TN,1
+92-unattended-u,execve,RF,0,0,TN,1
+update-motd-una,access,RF,0,0,TN,1
+update-motd-una,sched_process_exit,RF,0,0,FP,1
+95-hwe-eol,access,RF,0,0,TN,1
+95-hwe-eol,faccessat,RF,0,0,TN,1
+95-hwe-eol,execve,RF,0,0,TN,1
+update-motd-hwe,access,RF,0,0,TN,1
+systemd-detect-,sched_process_exit,RF,0,0,FP,1
+find,cap_capable,RF,1,1,FN,1
+mktemp,access,RF,1,1,FN,1
+mktemp,sched_process_exit,RF,1,1,TP,1
+hwe-support-sta,access,RF,0,0,TN,1
+hwe-support-sta,sched_process_exit,RF,0,0,FP,1
+mv,stat,RF,1,1,FN,1
+mv,lstat,RF,1,1,FN,1
+update-motd-hwe,sched_process_exit,RF,0,0,FP,1
+97-overlayroot,access,RF,0,0,TN,1
+egrep,access,RF,1,1,FN,1
+egrep,security_bprm_check,RF,1,1,FN,1
+sort,access,RF,1,1,FN,1
+sort,sched_process_exit,RF,1,1,TP,1
+98-fsck-at-rebo,access,RF,0,0,TN,1
+98-fsck-at-rebo,faccessat,RF,0,0,TN,1
+98-fsck-at-rebo,execve,RF,0,0,TN,1
+update-motd-fsc,access,RF,0,0,TN,1
+awk,access,RF,0,0,TN,1
+awk,sched_process_exit,RF,0,0,FP,1
+update-motd-fsc,sched_process_exit,RF,0,0,FP,1
+98-reboot-requi,access,RF,0,0,TN,1
+98-reboot-requi,faccessat,RF,0,0,TN,1
+98-reboot-requi,execve,RF,0,0,TN,1
+update-motd-reb,access,RF,0,0,TN,1
+update-motd-reb,sched_process_exit,RF,0,0,FP,1
+run-parts,sched_process_exit,RF,0,0,FP,1
+sh,sched_process_exit,RF,1,0,TP,1
+sshd,setuid,RF,1,1,FN,1
+free,access,RF,1,1,FN,1
+free,sched_process_exit,RF,1,1,TP,1
+which,access,RF,1,1,FN,1
+which,faccessat,RF,1,1,FN,1
+which,sched_process_exit,RF,1,1,TP,1
+ls,lstat,RF,1,1,FN,1
+ls,sched_process_exit,RF,1,1,TP,1
+crontab,sched_process_exit,RF,1,1,TP,1
+w,sched_process_exit,RF,1,1,TP,1
+top,access,RF,1,1,FN,1
+top,sched_process_exit,RF,1,1,TP,1
+lscpu,access,RF,1,1,FN,1
+sftp-server,close,RF,1,1,FN,1
+sftp-server,sched_process_exit,RF,1,1,TP,1
+whoami,access,RF,1,1,FN,1
+sshd,sched_process_exit,RF,1,1,FN,1
+whoami,sched_process_exit,RF,1,1,TP,1
+base64,access,RF,1,1,FN,1
+base64,sched_process_exit,RF,1,1,TP,1
+mkdir,sched_process_exit,RF,1,1,TP,1
+tar,clone,RF,1,1,FN,1
+tar,stat,RF,1,1,FN,1
+tar,security_bprm_check,RF,1,1,FN,1
+gzip,access,RF,1,1,FN,1
+gzip,sched_process_exit,RF,1,1,TP,1
+tar,sched_process_exit,RF,1,1,TP,1
+nohup,access,RF,1,1,FN,1
+nohup,execve,RF,1,1,FN,1
+readlink,access,RF,1,1,FN,1
+readlink,sched_process_exit,RF,1,1,TP,1
+thread-pool-4,prctl,RF,1,1,FN,1
+thread-pool-5,prctl,RF,1,1,FN,1
+thread-pool-3,prctl,RF,1,1,FN,1
+thread-pool-6,prctl,RF,1,1,FN,1
+thread-pool-2,prctl,RF,1,1,FN,1
+thread-pool-7,prctl,RF,1,1,FN,1
+thread-pool-1,prctl,RF,1,1,FN,1
+thread-pool-8,prctl,RF,1,1,FN,1
+thread-pool-9,prctl,RF,1,1,FN,1
+thread-pool-10,prctl,RF,1,1,FN,1
+thread-pool-11,prctl,RF,1,1,FN,1
+thread-pool-12,prctl,RF,1,1,FN,1
+thread-pool-13,prctl,RF,1,1,FN,1
+thread-pool-14,prctl,RF,1,1,FN,1
+thread-pool-15,prctl,RF,1,1,FN,1
+thread-pool-16,prctl,RF,1,1,FN,1
+thread-pool-0,prctl,RF,1,1,FN,1
+thread-pool-17,prctl,RF,1,1,FN,1
+thread-pool-18,prctl,RF,1,1,FN,1
+thread-pool-19,prctl,RF,1,1,FN,1
+thread-pool-20,prctl,RF,1,1,FN,1
+thread-pool-21,prctl,RF,1,1,FN,1
+thread-pool-22,prctl,RF,1,1,FN,1
+thread-pool-23,prctl,RF,1,1,FN,1
+thread-pool-24,prctl,RF,1,1,FN,1
+thread-pool-25,prctl,RF,1,1,FN,1
+thread-pool-26,prctl,RF,1,1,FN,1
+thread-pool-27,prctl,RF,1,1,FN,1
+thread-pool-28,prctl,RF,1,1,FN,1
+thread-pool-29,prctl,RF,1,1,FN,1
+thread-pool-30,prctl,RF,1,1,FN,1
+thread-pool-31,prctl,RF,1,1,FN,1
+thread-pool-32,prctl,RF,1,1,FN,1
+thread-pool-33,prctl,RF,1,1,FN,1
+thread-pool-34,prctl,RF,1,1,FN,1
+thread-pool-35,prctl,RF,1,1,FN,1
+thread-pool-36,prctl,RF,1,1,FN,1
+thread-pool-37,prctl,RF,1,1,FN,1
+thread-pool-38,prctl,RF,1,1,FN,1
+thread-pool-43,prctl,RF,1,1,FN,1
+thread-pool-42,prctl,RF,1,1,FN,1
+thread-pool-44,prctl,RF,1,1,FN,1
+thread-pool-45,prctl,RF,1,1,FN,1
+thread-pool-41,prctl,RF,1,1,FN,1
+thread-pool-46,prctl,RF,1,1,FN,1
+thread-pool-40,prctl,RF,1,1,FN,1
+thread-pool-47,prctl,RF,1,1,FN,1
+thread-pool-48,prctl,RF,1,1,FN,1
+thread-pool-49,prctl,RF,1,1,FN,1
+thread-pool-50,prctl,RF,1,1,FN,1
+thread-pool-51,prctl,RF,1,1,FN,1
+thread-pool-52,prctl,RF,1,1,FN,1
+thread-pool-53,prctl,RF,1,1,FN,1
+thread-pool-54,prctl,RF,1,1,FN,1
+thread-pool-55,prctl,RF,1,1,FN,1
+thread-pool-39,prctl,RF,1,1,FN,1
+thread-pool-56,prctl,RF,1,1,FN,1
+thread-pool-57,prctl,RF,1,1,FN,1
+thread-pool-58,prctl,RF,1,1,FN,1
+thread-pool-59,prctl,RF,1,1,FN,1
+thread-pool-60,prctl,RF,1,1,FN,1
+thread-pool-61,prctl,RF,1,1,FN,1
+thread-pool-62,prctl,RF,1,1,FN,1
+thread-pool-63,prctl,RF,1,1,FN,1
+thread-pool-64,prctl,RF,1,1,FN,1
+thread-pool-65,prctl,RF,1,1,FN,1
+thread-pool-66,prctl,RF,1,1,FN,1
+thread-pool-67,prctl,RF,1,1,FN,1
+thread-pool-68,prctl,RF,1,1,FN,1
+thread-pool-69,prctl,RF,1,1,FN,1
+thread-pool-70,prctl,RF,1,1,FN,1
+thread-pool-71,prctl,RF,1,1,FN,1
+thread-pool-72,prctl,RF,1,1,FN,1
+thread-pool-73,prctl,RF,1,1,FN,1
+thread-pool-74,prctl,RF,1,1,FN,1
+thread-pool-75,prctl,RF,1,1,FN,1
+thread-pool-76,prctl,RF,1,1,FN,1
+thread-pool-77,prctl,RF,1,1,FN,1
+thread-pool-78,prctl,RF,1,1,FN,1
+thread-pool-79,prctl,RF,1,1,FN,1
+thread-pool-80,prctl,RF,1,1,FN,1
+thread-pool-81,prctl,RF,1,1,FN,1
+thread-pool-82,prctl,RF,1,1,FN,1
+thread-pool-83,prctl,RF,1,1,FN,1
+thread-pool-84,prctl,RF,1,1,FN,1
+thread-pool-85,prctl,RF,1,1,FN,1
+thread-pool-86,prctl,RF,1,1,FN,1
+thread-pool-87,prctl,RF,1,1,FN,1
+thread-pool-88,prctl,RF,1,1,FN,1
+thread-pool-89,prctl,RF,1,1,FN,1
+thread-pool-90,prctl,RF,1,1,FN,1
+thread-pool-91,prctl,RF,1,1,FN,1
+thread-pool-92,prctl,RF,1,1,FN,1
+thread-pool-93,prctl,RF,1,1,FN,1
+thread-pool-94,prctl,RF,1,1,FN,1
+thread-pool-95,prctl,RF,1,1,FN,1
+thread-pool-96,prctl,RF,1,1,FN,1
+thread-pool-97,prctl,RF,1,1,FN,1
+thread-pool-98,prctl,RF,1,1,FN,1
+thread-pool-99,prctl,RF,1,1,FN,1
+thread-pool-100,prctl,RF,1,1,FN,1
+thread-pool-101,prctl,RF,1,1,FN,1
+thread-pool-106,prctl,RF,1,1,FN,1
+thread-pool-105,prctl,RF,1,1,FN,1
+thread-pool-107,prctl,RF,1,1,FN,1
+thread-pool-108,prctl,RF,1,1,FN,1
+thread-pool-104,prctl,RF,1,1,FN,1
+thread-pool-109,prctl,RF,1,1,FN,1
+thread-pool-110,prctl,RF,1,1,FN,1
+thread-pool-103,prctl,RF,1,1,FN,1
+thread-pool-111,prctl,RF,1,1,FN,1
+thread-pool-112,prctl,RF,1,1,FN,1
+thread-pool-113,prctl,RF,1,1,FN,1
+thread-pool-114,prctl,RF,1,1,FN,1
+thread-pool-115,prctl,RF,1,1,FN,1
+thread-pool-116,prctl,RF,1,1,FN,1
+thread-pool-117,prctl,RF,1,1,FN,1
+thread-pool-118,prctl,RF,1,1,FN,1
+thread-pool-102,prctl,RF,1,1,FN,1
+thread-pool-119,prctl,RF,1,1,FN,1
+thread-pool-120,prctl,RF,1,1,FN,1
+thread-pool-121,prctl,RF,1,1,FN,1
+thread-pool-122,prctl,RF,1,1,FN,1
+thread-pool-123,prctl,RF,1,1,FN,1
+thread-pool-124,prctl,RF,1,1,FN,1
+thread-pool-125,prctl,RF,1,1,FN,1
+thread-pool-126,prctl,RF,1,1,FN,1
+thread-pool-127,prctl,RF,1,1,FN,1
+thread-pool-128,prctl,RF,1,1,FN,1
+thread-pool-129,prctl,RF,1,1,FN,1
+thread-pool-130,prctl,RF,1,1,FN,1
+thread-pool-131,prctl,RF,1,1,FN,1
+thread-pool-132,prctl,RF,1,1,FN,1
+thread-pool-133,prctl,RF,1,1,FN,1
+thread-pool-134,prctl,RF,1,1,FN,1
+thread-pool-135,prctl,RF,1,1,FN,1
+thread-pool-136,prctl,RF,1,1,FN,1
+thread-pool-137,prctl,RF,1,1,FN,1
+thread-pool-138,prctl,RF,1,1,FN,1
+thread-pool-139,prctl,RF,1,1,FN,1
+thread-pool-140,prctl,RF,1,1,FN,1
+thread-pool-141,prctl,RF,1,1,FN,1
+thread-pool-142,prctl,RF,1,1,FN,1
+thread-pool-143,prctl,RF,1,1,FN,1
+thread-pool-144,prctl,RF,1,1,FN,1
+thread-pool-145,prctl,RF,1,1,FN,1
+thread-pool-146,prctl,RF,1,1,FN,1
+thread-pool-147,prctl,RF,1,1,FN,1
+thread-pool-148,prctl,RF,1,1,FN,1
+thread-pool-149,prctl,RF,1,1,FN,1
+tsm,unlink,RF,1,1,FN,1
+tsm,connect,IF,1,1,TP,144801
+tsm,socket,IF,1,1,TP,2400
+ps,openat,IF,0,0,TN,2013
+ps,security_file_open,IF,0,0,TN,1977
+ps,close,IF,0,0,TN,1971
+tsm,close,IF,1,1,FN,1642
+landscape-sysin,stat,IF,1,0,FN,1495
+landscape-sysin,fstat,IF,1,0,FN,1316
+landscape-sysin,close,IF,1,0,FN,925
+landscape-sysin,openat,IF,1,0,FN,881
+landscape-sysin,security_file_open,IF,1,0,FN,878
+sshd,close,IF,1,0,FN,852
+systemd,stat,IF,1,0,TP,758
+systemd,close,IF,1,0,FN,670
+systemd,openat,IF,1,0,FN,628
+systemd,fstat,IF,1,0,FN,623
+ps,stat,IF,0,0,TN,589
+hwe-support-sta,stat,IF,0,0,TN,583
+sshd,openat,IF,1,0,FN,547
+sshd,security_file_open,IF,1,0,FN,541
+sshd,fstat,IF,1,0,FN,541
+systemd,close,IF,0,0,TN,491
+lsb_release,stat,IF,0,0,TN,484
+systemd,openat,IF,0,0,TN,456
+systemd,stat,IF,1,0,FN,411
+sshd,close,IF,1,1,FN,406
+systemd,fstat,IF,0,0,TN,399
+systemd-journal,openat,IF,0,0,TN,359
+systemd-journal,cap_capable,IF,0,0,TN,310
+hwe-support-sta,fstat,IF,0,0,TN,293
+w,openat,IF,1,1,FN,282
+w,close,IF,1,1,FN,278
+w,security_file_open,IF,1,1,FN,276
+lsb_release,fstat,IF,0,0,TN,274
+systemd,security_file_open,IF,0,0,TN,271
+systemd,security_file_open,IF,1,0,TP,229
+hwe-support-sta,close,IF,0,0,TN,223
+systemd-journal,close,IF,0,0,TN,217
+systemd-journal,security_file_open,IF,0,0,TN,213
+hwe-support-sta,openat,IF,0,0,TN,206
+apt-config,close,IF,0,0,TN,205
+hwe-support-sta,security_file_open,IF,0,0,TN,204
+grep,openat,IF,1,1,FN,201
+systemd-journal,fstat,IF,0,0,TN,198
+ps,fstat,IF,0,0,TN,198
+apt-config,security_file_open,IF,0,0,TN,195
+apt-config,openat,IF,0,0,TN,195
+grep,fstat,IF,1,1,FN,180
+grep,close,IF,1,1,FN,175
+(time-dir),close,IF,0,0,TN,174
+lsb_release,close,IF,0,0,TN,172
+(systemd),close,IF,0,0,TN,168
+lsb_release,openat,IF,0,0,TN,166
+lsb_release,security_file_open,IF,0,0,TN,162
+grep,security_file_open,IF,1,1,FN,159
+sshd,socket,IF,1,0,TP,157
+tsm,clone,IF,1,1,TP,154
+passwd,openat,IF,1,1,FN,134
+sh,close,IF,1,1,FN,133
+rm,close,IF,1,1,FN,131
+sh,stat,IF,1,1,FN,128
+passwd,close,IF,1,1,FN,128
+systemd,stat,IF,0,0,TN,124
+cat,close,IF,1,1,FN,124
+passwd,fstat,IF,1,1,FN,124
+passwd,security_file_open,IF,1,1,FN,122
+apt-config,fstat,IF,0,0,TN,120
+systemd,openat,IF,1,0,TP,117
+cat,fstat,IF,1,1,FN,115
+w,stat,IF,1,1,FN,115
+landscape-sysin,getdents64,IF,1,0,FN,113
+cat,openat,IF,1,1,FN,113
+uname,close,IF,1,1,FN,112
+systemd-user-ru,openat,IF,0,0,TN,110
+rm,security_file_open,IF,1,1,FN,110
+rm,openat,IF,1,1,FN,110
+rm,fstat,IF,1,1,FN,110
+systemd-user-ru,cap_capable,IF,0,0,FP,107
+cat,security_file_open,IF,1,1,FN,106
+uname,fstat,IF,1,1,FN,104
+uname,security_file_open,IF,1,1,FN,96
+uname,openat,IF,1,1,FN,96
+bash,stat,IF,1,1,FN,94
+systemd-user-ru,close,IF,0,0,TN,93
+sshd,cap_capable,IF,1,0,FN,92
+systemd-user-ru,fstat,IF,0,0,TN,90
+systemd-user-ru,security_file_open,IF,0,0,TN,89
+systemd,lstat,IF,1,0,TP,86
+(time-dir),prctl,IF,0,0,TN,86
+top,openat,IF,1,1,FN,84
+tar,close,IF,1,1,FN,81
+sshd,cap_capable,IF,1,1,TP,78
+sleep,close,IF,1,1,FN,76
+(systemd),openat,IF,0,0,TN,75
+tar,openat,IF,1,1,FN,75
+30-systemd-envi,openat,IF,1,0,FN,74
+sleep,security_file_open,IF,1,1,FN,72
+sleep,openat,IF,1,1,FN,72
+sleep,fstat,IF,1,1,FN,72
+apt-config,stat,IF,0,0,TN,70
+tar,security_file_open,IF,1,1,FN,69
+sshd,connect,IF,1,0,FN,68
+systemd,getdents64,IF,0,0,FP,67
+systemd,getdents64,IF,0,0,TN,67
+dpkg,openat,IF,0,0,TN,64
+sshd,getsockname,IF,1,0,FN,62
+sshd,stat,IF,1,0,FN,62
+update-motd-hwe,close,IF,0,0,TN,62
+(systemd),security_file_open,IF,0,0,TN,61
+(systemd),fstat,IF,0,0,TN,58
+dpkg,security_file_open,IF,0,0,TN,58
+dpkg,fstat,IF,0,0,TN,58
+dpkg,close,IF,0,0,TN,58
+30-systemd-envi,close,IF,1,0,FN,55
+update-motd-hwe,stat,IF,0,0,TN,55
+30-systemd-envi,fstat,IF,1,0,FN,53
+lscpu,openat,IF,1,1,FN,50
+systemctl,openat,IF,1,1,FN,49
+systemd-detect-,openat,IF,0,0,TN,49
+wc,openat,IF,1,1,FN,48
+awk,fstat,IF,1,1,FN,48
+systemd,lstat,IF,0,0,TN,47
+systemd-logind,close,IF,0,0,TN,47
+sshd,connect,IF,1,0,TP,47
+bash,security_file_open,IF,1,1,FN,47
+bash,openat,IF,1,1,FN,47
+hwe-support-sta,getdents64,IF,0,0,TN,45
+bash,close,IF,1,1,FN,45
+w,fstat,IF,1,1,FN,45
+systemd,access,IF,1,0,FN,44
+(sd-executor),openat,IF,1,1,FN,44
+top,close,IF,1,1,FN,44
+bash,fstat,IF,1,1,FN,43
+lscpu,security_file_open,IF,1,1,FN,43
+(systemd),prctl,IF,0,0,TN,42
+lsb_release,getdents64,IF,0,0,TN,42
+wc,close,IF,1,1,FN,42
+top,security_file_open,IF,1,1,FN,42
+sshd,getdents64,IF,1,0,TP,41
+sshd,getdents64,IF,1,0,FN,41
+systemd,getdents64,IF,1,0,TP,41
+30-systemd-envi,security_file_open,IF,1,0,FN,41
+(ystemctl),prctl,IF,1,1,FN,41
+tsm,stat,IF,1,1,FN,41
+mv,close,IF,1,1,FN,40
+awk,security_file_open,IF,1,1,FN,40
+awk,openat,IF,1,1,FN,40
+awk,close,IF,1,1,FN,40
+top,fstat,IF,1,1,FN,40
+lscpu,close,IF,1,1,FN,40
+systemd-detect-,security_file_open,IF,0,0,TN,39
+systemd-detect-,fstat,IF,0,0,TN,39
+systemd-detect-,close,IF,0,0,TN,39
+sh,security_file_open,IF,1,1,FN,39
+sh,openat,IF,1,1,FN,39
+free,openat,IF,1,1,FN,39
+sshd,dup2,IF,1,1,TP,38
+sshd,security_file_open,IF,1,1,FN,38
+sshd,openat,IF,1,1,FN,38
+sshd,fstat,IF,1,1,FN,38
+sshd,getdents64,IF,1,1,TP,38
+sshd,getdents64,IF,1,1,FN,38
+sshd,stat,IF,1,1,TP,38
+sh,fstat,IF,1,1,FN,38
+wc,fstat,IF,1,1,FN,38
+systemd-journal,kill,IF,0,0,FP,37
+cron,stat,IF,0,0,TN,36
+date,fstat,IF,1,1,FN,36
+date,close,IF,1,1,FN,36
+sh,clone,IF,1,1,TP,36
+wc,security_file_open,IF,1,1,FN,36
+systemd-logind,security_file_open,IF,0,0,TN,35
+systemd-logind,openat,IF,0,0,TN,35
+sshd,dup2,IF,1,0,FN,35
+ls,close,IF,1,1,FN,35
+systemd,accept4,IF,0,0,TN,34
+systemd,cap_capable,IF,0,0,TN,34
+(sd-executor),close,IF,1,1,FN,34
+mv,security_file_open,IF,1,1,FN,34
+mv,openat,IF,1,1,FN,34
+mv,fstat,IF,1,1,FN,34
+sh,security_bprm_check,IF,1,1,FN,34
+bash,access,IF,1,1,FN,34
+free,close,IF,1,1,FN,34
+systemd,lstat,IF,0,0,FP,33
+systemd-logind,fstat,IF,0,0,TN,33
+(systemd),cap_capable,IF,0,0,TN,33
+systemctl,fstat,IF,1,1,FN,33
+systemctl,close,IF,1,1,FN,33
+sh,execve,IF,1,1,FN,33
+free,security_file_open,IF,1,1,FN,33
+(time-dir),openat,IF,0,0,TN,32
+(ystemctl),openat,IF,1,1,FN,32
+systemctl,security_file_open,IF,1,1,FN,32
+find,close,IF,1,1,FN,32
+free,fstat,IF,1,1,FN,32
+ls,openat,IF,1,1,FN,32
+top,stat,IF,1,1,FN,32
+(ystemctl),close,IF,1,1,FN,31
+cut,close,IF,1,1,FN,31
+ls,fstat,IF,1,1,FN,31
+lscpu,fstat,IF,1,1,FN,31
+tar,fstat,IF,1,1,FN,31
+systemd-journal,kill,IF,0,0,TN,30
+amazon-ssm-agen,close,IF,0,0,TN,30
+apt-config,getdents64,IF,0,0,TN,30
+50-landscape-sy,close,IF,0,0,TN,29
+ls,security_file_open,IF,1,1,FN,29
+tsm,security_file_open,IF,1,1,FN,29
+date,security_file_open,IF,1,1,FN,28
+date,openat,IF,1,1,FN,28
+update-motd-fsc,close,IF,0,0,TN,28
+tsm,fstat,IF,1,1,FN,28
+(sd-executor),fstat,IF,1,1,FN,27
+cut,fstat,IF,1,1,FN,27
+id,close,IF,1,1,FN,27
+update-motd-fsc,stat,IF,0,0,TN,27
+head,openat,IF,1,1,FN,26
+head,close,IF,1,1,FN,26
+crontab,openat,IF,1,1,FN,26
+whoami,close,IF,1,1,FN,26
+who,openat,IF,1,1,FN,25
+50-motd-news,close,IF,0,0,TN,25
+crontab,close,IF,1,1,FN,25
+mkdir,close,IF,1,1,FN,25
+dbus-daemon,close,IF,0,0,TN,24
+id,fstat,IF,1,1,FN,24
+dirname,close,IF,1,1,FN,24
+crontab,fstat,IF,1,1,FN,24
+sshd,bind,IF,1,0,FN,23
+cut,security_file_open,IF,1,1,FN,23
+cut,openat,IF,1,1,FN,23
+find,fstat,IF,1,1,FN,23
+crontab,security_file_open,IF,1,1,FN,23
+whoami,fstat,IF,1,1,FN,23
+mkdir,security_file_open,IF,1,1,FN,23
+mkdir,openat,IF,1,1,FN,23
+mkdir,fstat,IF,1,1,FN,23
+systemd-resolve,fstat,IF,0,0,FP,22
+head,fstat,IF,1,1,FN,22
+find,security_file_open,IF,1,1,FN,22
+find,openat,IF,1,1,FN,22
+dirname,fstat,IF,1,1,FN,22
+whoami,security_file_open,IF,1,1,FN,22
+whoami,openat,IF,1,1,FN,22
+tsm,openat,IF,1,1,FN,22
+systemd-logind,lstat,IF,0,0,TN,21
+who,close,IF,1,1,FN,21
+id,security_file_open,IF,1,1,FN,21
+id,openat,IF,1,1,FN,21
+release-upgrade,close,IF,0,0,TN,21
+base64,close,IF,1,1,FN,21
+systemd-logind,fchmod,IF,0,0,TN,20
+sshd,cap_capable,IF,1,0,TP,20
+(time-dir),security_file_open,IF,0,0,TN,20
+systemd-user-ru,unlinkat,IF,0,0,TN,20
+00-header,close,IF,0,0,TN,20
+head,security_file_open,IF,1,1,FN,20
+dirname,security_file_open,IF,1,1,FN,20
+dirname,openat,IF,1,1,FN,20
+sshd,getsockname,IF,1,1,TP,20
+base64,fstat,IF,1,1,FN,20
+readlink,close,IF,1,1,FN,20
+systemd,access,IF,1,0,TP,19
+systemd,socket,IF,1,0,TP,19
+who,security_file_open,IF,1,1,FN,19
+who,fstat,IF,1,1,FN,19
+91-release-upgr,close,IF,0,0,TN,19
+sshd,clone,IF,1,1,TP,19
+sshd,dup2,IF,1,1,FN,19
+sshd,execve,IF,1,1,FN,19
+sshd,security_bprm_check,IF,1,1,FN,19
+sh,access,IF,1,1,FN,19
+sh,dup2,IF,1,1,TP,19
+sh,sched_process_exit,IF,1,1,TP,19
+readlink,fstat,IF,1,1,FN,19
+sshd,access,IF,1,0,FN,18
+amazon-ssm-agen,dup2,IF,0,0,FP,18
+env,security_file_open,IF,1,0,FN,18
+env,openat,IF,1,0,FN,18
+env,fstat,IF,1,0,FN,18
+env,close,IF,1,0,FN,18
+run-parts,security_bprm_check,IF,0,0,TN,18
+stat,close,IF,1,1,FN,18
+base64,security_file_open,IF,1,1,FN,18
+base64,openat,IF,1,1,FN,18
+nohup,security_file_open,IF,1,1,FN,18
+nohup,openat,IF,1,1,FN,18
+nohup,fstat,IF,1,1,FN,18
+nohup,close,IF,1,1,FN,18
+readlink,security_file_open,IF,1,1,FN,18
+readlink,openat,IF,1,1,FN,18
+systemd-resolve,close,IF,0,0,FP,17
+dbus-daemon,openat,IF,0,0,TN,17
+50-motd-news,stat,IF,0,0,TN,16
+release-upgrade,stat,IF,0,0,TN,16
+stat,fstat,IF,1,1,FN,16
+update-motd-hwe,dup2,IF,0,0,TN,16
+sh,dup2,IF,1,1,FN,16
+systemd-user-ru,security_inode_unlink,IF,0,0,TN,15
+systemd,cap_capable,IF,1,0,TP,15
+(ystemctl),cap_capable,IF,1,1,FN,15
+update-motd-hwe,security_bprm_check,IF,0,0,TN,15
+apt-config,dup2,IF,0,0,TN,15
+awk,fstat,IF,0,0,TN,15
+tsm,access,IF,1,1,FN,15
+systemd-logind,access,IF,0,0,TN,14
+systemd-user-ru,stat,IF,0,0,FP,14
+(systemd),socket,IF,0,0,TN,14
+landscape-sysin,execve,IF,1,0,FN,14
+90-updates-avai,close,IF,0,0,TN,14
+stat,security_file_open,IF,1,1,FN,14
+stat,openat,IF,1,1,FN,14
+update-motd-hwe,clone,IF,0,0,TN,14
+update-motd-hwe,execve,IF,0,0,TN,14
+hwe-support-sta,execve,IF,0,0,TN,14
+bash,clone,IF,1,1,TP,14
+systemd-resolve,stat,IF,0,0,FP,13
+50-landscape-sy,stat,IF,0,0,TN,13
+bash,execve,IF,1,1,FN,13
+bash,security_bprm_check,IF,1,1,FN,13
+sshd,clone,IF,1,0,TP,12
+systemd-user-ru,prctl,IF,0,0,FP,12
+ps,getdents64,IF,0,0,TN,12
+snapd,close,IF,0,0,TN,12
+00-header,stat,IF,0,0,TN,12
+90-updates-avai,stat,IF,0,0,TN,12
+91-release-upgr,stat,IF,0,0,TN,12
+dpkg,access,IF,0,0,TN,12
+dpkg,getdents64,IF,0,0,TN,12
+97-overlayroot,close,IF,0,0,TN,12
+sshd,setfsgid,IF,1,0,FN,12
+sshd,setfsuid,IF,1,0,FN,12
+passwd,stat,IF,1,1,FN,12
+systemd-resolve,security_file_open,IF,0,0,FP,11
+systemd-resolve,openat,IF,0,0,FP,11
+dbus-daemon,security_file_open,IF,0,0,TN,11
+systemd,bind,IF,1,0,FN,11
+landscape-sysin,socket,IF,1,0,FN,11
+awk,security_file_open,IF,0,0,TN,11
+awk,openat,IF,0,0,TN,11
+awk,close,IF,0,0,TN,11
+sshd,setregid,IF,1,0,FN,10
+sshd,dup,IF,1,0,FN,10
+sshd,prctl,IF,1,0,TP,10
+systemd-user-ru,access,IF,0,0,FP,10
+systemd,access,IF,0,0,TN,10
+snapd,security_file_open,IF,0,0,TN,10
+snapd,openat,IF,0,0,TN,10
+(systemd),getdents64,IF,0,0,TN,10
+(systemd),connect,IF,0,0,TN,10
+tsm,open,IF,1,1,FN,10
+systemd,security_inode_unlink,IF,0,0,TN,9
+systemd,unlink,IF,0,0,TN,9
+systemd,listen,IF,1,0,FN,9
+grep,access,IF,1,1,FN,9
+run-parts,stat,IF,0,0,TN,9
+run-parts,access,IF,0,0,TN,9
+run-parts,clone,IF,0,0,TN,9
+run-parts,execve,IF,0,0,TN,9
+cat,access,IF,1,1,FN,9
+sshd,sched_process_exit,IF,1,0,FN,8
+systemd-logind,security_inode_unlink,IF,0,0,TN,8
+systemd-logind,unlink,IF,0,0,TN,8
+(time-dir),cap_capable,IF,0,0,TN,8
+(time-dir),fstat,IF,0,0,TN,8
+(time-dir),getdents64,IF,0,0,TN,8
+(systemd),fchownat,IF,0,0,TN,8
+(systemd),chmod,IF,0,0,TN,8
+systemd,prctl,IF,1,0,TP,8
+30-systemd-envi,stat,IF,1,0,FN,8
+systemctl,stat,IF,1,1,FN,8
+uname,access,IF,1,1,FN,8
+systemd-detect-,stat,IF,0,0,TN,8
+97-overlayroot,stat,IF,0,0,TN,8
+passwd,access,IF,1,1,FN,8
+passwd,socket,IF,1,1,TP,8
+lscpu,faccessat,IF,1,1,FN,8
+dbus-daemon,accept4,IF,0,0,FP,7
+dbus-daemon,getsockname,IF,0,0,TN,7
+dbus-daemon,access,IF,0,0,TN,7
+systemd-user-ru,getdents64,IF,0,0,FP,7
+systemd-user-ru,getdents64,IF,0,0,TN,7
+ssm-agent-worke,close,IF,0,0,TN,7
+systemd-user-ru,lchown,IF,0,0,TN,7
+(systemd),stat,IF,0,0,TN,7
+(ystemctl),security_file_open,IF,1,1,FN,7
+env,execve,IF,1,0,FN,7
+50-landscape-sy,clone,IF,0,0,TN,7
+rm,access,IF,1,1,FN,7
+rm,unlinkat,IF,1,1,FN,7
+egrep,execve,IF,1,1,FN,7
+tar,execve,IF,1,1,FN,7
+systemd-resolve,socket,IF,0,0,FP,6
+sshd,execve,IF,1,0,FN,6
+sshd,security_bprm_check,IF,1,0,FN,6
+sshd,lstat,IF,1,0,FN,6
+amazon-ssm-agen,security_file_open,IF,0,0,TN,6
+amazon-ssm-agen,openat,IF,0,0,TN,6
+amazon-ssm-agen,execve,IF,0,0,TN,6
+amazon-ssm-agen,security_bprm_check,IF,0,0,TN,6
+amazon-ssm-agen,clone,IF,0,0,FP,6
+ps,access,IF,0,0,TN,6
+ps,sched_process_exit,IF,0,0,TN,6
+systemd-logind,socket,IF,0,0,FP,6
+30-systemd-envi,prctl,IF,1,0,TP,6
+(ystemctl),fstat,IF,1,1,FN,6
+run-parts,security_bprm_check,IF,1,0,FN,6
+50-landscape-sy,dup2,IF,0,0,TN,6
+50-landscape-sy,security_bprm_check,IF,0,0,TN,6
+landscape-sysin,getsockname,IF,1,0,FN,6
+50-motd-news,dup2,IF,0,0,TN,6
+91-release-upgr,security_bprm_check,IF,0,0,TN,6
+lsb_release,dup,IF,0,0,TN,6
+lsb_release,lstat,IF,0,0,TN,6
+id,access,IF,1,1,FN,6
+update-motd-hwe,security_file_open,IF,0,0,TN,6
+update-motd-hwe,openat,IF,0,0,TN,6
+systemd-detect-,prctl,IF,0,0,TN,6
+dpkg,cap_capable,IF,0,0,TN,6
+dpkg,setgid,IF,0,0,TN,6
+dpkg,sched_process_exit,IF,0,0,TN,6
+find,getdents64,IF,1,1,FN,6
+mktemp,close,IF,1,1,FN,6
+sort,close,IF,1,1,FN,6
+update-motd-fsc,clone,IF,0,0,TN,6
+update-motd-fsc,execve,IF,0,0,TN,6
+update-motd-fsc,security_bprm_check,IF,0,0,TN,6
+which,stat,IF,1,1,FN,6
+rm,lstat,IF,1,1,FN,6
+rm,sched_process_exit,IF,1,1,TP,6
+systemd-network,socket,IF,0,0,FP,5
+systemd-network,close,IF,0,0,FP,5
+sshd,setreuid,IF,1,0,FN,5
+sshd,accept,IF,1,0,FN,5
+sshd,setgid,IF,1,0,TP,5
+sshd,setuid,IF,1,0,TP,5
+sshd,sched_process_exit,IF,1,0,TP,5
+systemd,kill,IF,0,0,TN,5
+systemd-journal,security_inode_unlink,IF,0,0,TN,5
+systemd-journal,unlink,IF,0,0,TN,5
+snapd,getdents64,IF,0,0,FP,5
+snapd,getdents64,IF,0,0,TN,5
+snapd,fstat,IF,0,0,TN,5
+ssm-agent-worke,socket,IF,0,0,FP,5
+systemd-user-ru,mknod,IF,0,0,TN,5
+dbus-daemon,fstat,IF,0,0,TN,5
+sh,close,IF,1,0,FN,5
+50-landscape-sy,security_file_open,IF,0,0,TN,5
+50-landscape-sy,openat,IF,0,0,TN,5
+50-landscape-sy,execve,IF,0,0,TN,5
+bc,fstat,IF,1,1,FN,5
+landscape-sysin,dup2,IF,1,0,FN,5
+landscape-sysin,bind,IF,1,0,FN,5
+tr,close,IF,1,1,FN,5
+release-upgrade,dup2,IF,0,0,TN,5
+apt-config,access,IF,0,0,TN,5
+apt-config,clone,IF,0,0,TN,5
+apt-config,execve,IF,0,0,TN,5
+apt-config,security_bprm_check,IF,0,0,TN,5
+apt-config,sched_process_exit,IF,0,0,TN,5
+sort,fstat,IF,1,1,FN,5
+update-motd-fsc,dup2,IF,0,0,TN,5
+cat,sched_process_exit,IF,1,1,TP,5
+grep,sched_process_exit,IF,1,1,TP,5
+readlink,lstat,IF,1,1,FN,5
+sshd,sched_process_exit,IF,1,1,TP,4
+systemd-journal,getdents64,IF,0,0,FP,4
+systemd-journal,getdents64,IF,0,0,TN,4
+sshd,kill,IF,1,0,FN,4
+(time-dir),dup3,IF,0,0,TN,4
+systemd-logind,getdents64,IF,0,0,FP,4
+systemd-logind,getdents64,IF,0,0,TN,4
+systemd-journal,accept4,IF,0,0,FP,4
+systemd-journal,stat,IF,0,0,TN,4
+kworker/dying,sched_process_exit,IF,0,0,TN,4
+ssm-agent-worke,connect,IF,0,0,FP,4
+ssm-agent-worke,getsockname,IF,0,0,FP,4
+(sd-pam),cap_capable,IF,0,0,TN,4
+(sd-executor),prctl,IF,1,1,FN,4
+30-systemd-envi,access,IF,1,0,FN,4
+systemctl,access,IF,1,1,FN,4
+run-parts,access,IF,1,0,FN,4
+00-header,security_file_open,IF,0,0,TN,4
+00-header,openat,IF,0,0,TN,4
+uname,sched_process_exit,IF,1,1,FN,4
+bc,security_file_open,IF,1,1,FN,4
+bc,openat,IF,1,1,FN,4
+bc,close,IF,1,1,FN,4
+date,access,IF,1,1,FN,4
+date,sched_process_exit,IF,1,1,FN,4
+landscape-sysin,lstat,IF,1,0,FN,4
+50-motd-news,security_file_open,IF,0,0,TN,4
+50-motd-news,openat,IF,0,0,TN,4
+50-motd-news,clone,IF,0,0,TN,4
+50-motd-news,execve,IF,0,0,TN,4
+50-motd-news,security_bprm_check,IF,0,0,TN,4
+cat,sched_process_exit,IF,1,1,FN,4
+90-updates-avai,security_file_open,IF,0,0,TN,4
+90-updates-avai,openat,IF,0,0,TN,4
+find,access,IF,1,1,FN,4
+91-release-upgr,clone,IF,0,0,TN,4
+91-release-upgr,dup2,IF,0,0,TN,4
+91-release-upgr,execve,IF,0,0,TN,4
+lsb_release,socket,IF,0,0,TN,4
+lsb_release,connect,IF,0,0,TN,4
+release-upgrade,security_file_open,IF,0,0,TN,4
+release-upgrade,openat,IF,0,0,TN,4
+date,stat,IF,1,1,FN,4
+stat,access,IF,1,1,FN,4
+expr,close,IF,0,0,TN,4
+systemd-detect-,access,IF,0,0,TN,4
+mktemp,security_file_open,IF,1,1,FN,4
+mktemp,openat,IF,1,1,FN,4
+mv,access,IF,1,1,FN,4
+97-overlayroot,security_file_open,IF,0,0,TN,4
+97-overlayroot,openat,IF,0,0,TN,4
+passwd,connect,IF,1,1,TP,4
+ls,socket,IF,1,1,TP,4
+ls,connect,IF,1,1,TP,4
+uname,sched_process_exit,IF,1,1,TP,4
+sleep,access,IF,1,1,FN,4
+gzip,close,IF,1,1,FN,4
+tar,socket,IF,1,1,TP,4
+tar,connect,IF,1,1,TP,4
+tsm,dup2,IF,1,1,TP,4
+tsm,execve,IF,1,1,FN,4
+tsm,security_bprm_check,IF,1,1,FN,4
+sshd,security_inode_unlink,IF,1,1,FN,3
+sshd,unlink,IF,1,1,FN,3
+systemd,unlink,IF,1,0,TP,3
+systemd,clone,IF,0,0,FP,3
+ssm-agent-worke,security_file_open,IF,0,0,TN,3
+ssm-agent-worke,openat,IF,0,0,TN,3
+ssm-agent-worke,fstat,IF,0,0,TN,3
+systemd,symlink,IF,0,0,TN,3
+systemd-user-ru,socket,IF,0,0,FP,3
+systemd-user-ru,connect,IF,0,0,FP,3
+systemd,socket,IF,0,0,FP,3
+systemd,connect,IF,0,0,FP,3
+(systemd),access,IF,0,0,TN,3
+systemd,connect,IF,1,0,TP,3
+systemd,clone,IF,1,0,TP,3
+systemd,getsockname,IF,1,0,TP,3
+systemctl,cap_capable,IF,1,1,FN,3
+sh,security_file_open,IF,1,0,FN,3
+sh,openat,IF,1,0,FN,3
+run-parts,security_file_open,IF,1,0,FN,3
+run-parts,openat,IF,1,0,FN,3
+run-parts,fstat,IF,1,0,FN,3
+run-parts,close,IF,1,0,FN,3
+run-parts,stat,IF,1,0,FN,3
+run-parts,clone,IF,1,0,FN,3
+run-parts,execve,IF,1,0,FN,3
+00-header,clone,IF,0,0,TN,3
+00-header,dup2,IF,0,0,TN,3
+00-header,execve,IF,0,0,TN,3
+00-header,security_bprm_check,IF,0,0,TN,3
+10-help-text,security_file_open,IF,0,0,TN,3
+10-help-text,openat,IF,0,0,TN,3
+10-help-text,close,IF,0,0,TN,3
+grep,sched_process_exit,IF,1,1,FN,3
+cut,access,IF,1,1,FN,3
+cut,sched_process_exit,IF,1,1,FN,3
+50-landscape-sy,sched_process_exit,IF,0,0,TN,3
+landscape-sysin,access,IF,1,0,FN,3
+landscape-sysin,dup,IF,1,0,FN,3
+landscape-sysin,clone,IF,1,0,FN,3
+85-fwupd,security_file_open,IF,0,0,TN,3
+85-fwupd,openat,IF,0,0,TN,3
+85-fwupd,close,IF,0,0,TN,3
+90-updates-avai,clone,IF,0,0,TN,3
+90-updates-avai,execve,IF,0,0,TN,3
+90-updates-avai,security_bprm_check,IF,0,0,TN,3
+90-updates-avai,dup2,IF,0,0,TN,3
+91-release-upgr,security_file_open,IF,0,0,TN,3
+91-release-upgr,openat,IF,0,0,TN,3
+id,sched_process_exit,IF,1,1,FN,3
+release-upgrade,clone,IF,0,0,TN,3
+release-upgrade,execve,IF,0,0,TN,3
+release-upgrade,security_bprm_check,IF,0,0,TN,3
+expr,fstat,IF,0,0,TN,3
+92-unattended-u,security_file_open,IF,0,0,TN,3
+92-unattended-u,openat,IF,0,0,TN,3
+92-unattended-u,close,IF,0,0,TN,3
+update-motd-una,security_file_open,IF,0,0,TN,3
+update-motd-una,openat,IF,0,0,TN,3
+update-motd-una,close,IF,0,0,TN,3
+update-motd-una,stat,IF,0,0,TN,3
+95-hwe-eol,security_file_open,IF,0,0,TN,3
+95-hwe-eol,openat,IF,0,0,TN,3
+95-hwe-eol,close,IF,0,0,TN,3
+mktemp,fstat,IF,1,1,FN,3
+hwe-support-sta,dup,IF,0,0,TN,3
+hwe-support-sta,lstat,IF,0,0,TN,3
+hwe-support-sta,security_bprm_check,IF,0,0,TN,3
+97-overlayroot,clone,IF,0,0,TN,3
+97-overlayroot,dup2,IF,0,0,TN,3
+97-overlayroot,security_bprm_check,IF,0,0,TN,3
+egrep,security_file_open,IF,1,1,FN,3
+egrep,openat,IF,1,1,FN,3
+egrep,close,IF,1,1,FN,3
+sort,security_file_open,IF,1,1,FN,3
+sort,openat,IF,1,1,FN,3
+98-fsck-at-rebo,security_file_open,IF,0,0,TN,3
+98-fsck-at-rebo,openat,IF,0,0,TN,3
+98-fsck-at-rebo,close,IF,0,0,TN,3
+update-motd-fsc,security_file_open,IF,0,0,TN,3
+update-motd-fsc,openat,IF,0,0,TN,3
+98-reboot-requi,security_file_open,IF,0,0,TN,3
+98-reboot-requi,openat,IF,0,0,TN,3
+98-reboot-requi,close,IF,0,0,TN,3
+update-motd-reb,security_file_open,IF,0,0,TN,3
+update-motd-reb,openat,IF,0,0,TN,3
+update-motd-reb,close,IF,0,0,TN,3
+update-motd-reb,stat,IF,0,0,TN,3
+which,security_file_open,IF,1,1,FN,3
+which,openat,IF,1,1,FN,3
+which,close,IF,1,1,FN,3
+crontab,access,IF,1,1,FN,3
+crontab,socket,IF,1,1,TP,3
+w,access,IF,1,1,FN,3
+gzip,fstat,IF,1,1,FN,3
+(time-dir),socket,IF,0,0,FP,2
+(time-dir),connect,IF,0,0,TN,2
+(time-dir),dup2,IF,0,0,TN,2
+(time-dir),execve,IF,0,0,TN,2
+(time-dir),security_bprm_check,IF,0,0,TN,2
+systemd-user-ru,stat,IF,0,0,TN,2
+systemd,prctl,IF,0,0,TN,2
+systemd-user-ru,sched_process_exit,IF,0,0,FP,2
+snapd,socket,IF,0,0,FP,2
+snapd,connect,IF,0,0,FP,2
+snapd,getsockname,IF,0,0,FP,2
+systemd-journal,clone,IF,0,0,FP,2
+journal-offline,prctl,IF,0,0,TN,2
+journal-offline,sched_process_exit,IF,0,0,TN,2
+systemd-resolve,connect,IF,0,0,FP,2
+(systemd),dup3,IF,0,0,TN,2
+(sd-pam),prctl,IF,0,0,TN,2
+(sd-pam),close,IF,0,0,TN,2
+systemd,bpf,IF,1,0,FN,2
+(sd-executor),security_file_open,IF,1,1,FN,2
+(sd-executor),getdents64,IF,1,1,TP,2
+(sd-executor),getdents64,IF,1,1,FN,2
+(direxec),prctl,IF,1,1,FN,2
+30-systemd-envi,cap_capable,IF,1,0,FN,2
+(sd-executor),sched_process_exit,IF,1,1,TP,2
+dbus-daemon,socket,IF,0,0,FP,2
+(ystemctl),getdents64,IF,1,1,TP,2
+(ystemctl),getdents64,IF,1,1,FN,2
+(ystemctl),dup3,IF,1,1,FN,2
+sh,fstat,IF,1,0,FN,2
+sh,dup2,IF,1,0,FN,2
+run-parts,getdents64,IF,1,0,FN,2
+00-header,fstat,IF,0,0,TN,2
+10-help-text,fstat,IF,0,0,TN,2
+50-landscape-sy,fstat,IF,0,0,TN,2
+landscape-sysin,connect,IF,1,0,FN,2
+landscape-sysin,security_bprm_check,IF,1,0,FN,2
+landscape-sysin,sched_process_exit,IF,1,0,FN,2
+who,access,IF,1,1,FN,2
+50-motd-news,fstat,IF,0,0,TN,2
+50-motd-news,faccessat,IF,0,0,TN,2
+head,access,IF,1,1,FN,2
+tr,security_file_open,IF,1,1,FN,2
+tr,openat,IF,1,1,FN,2
+tr,fstat,IF,1,1,FN,2
+85-fwupd,fstat,IF,0,0,TN,2
+90-updates-avai,fstat,IF,0,0,TN,2
+find,stat,IF,1,1,FN,2
+find,sched_process_exit,IF,1,1,FN,2
+91-release-upgr,fstat,IF,0,0,TN,2
+lsb_release,access,IF,0,0,TN,2
+lsb_release,sched_process_exit,IF,0,0,TN,2
+release-upgrade,fstat,IF,0,0,TN,2
+stat,lstat,IF,1,1,FN,2
+stat,sched_process_exit,IF,1,1,FN,2
+expr,security_file_open,IF,0,0,TN,2
+expr,openat,IF,0,0,TN,2
+92-unattended-u,fstat,IF,0,0,TN,2
+92-unattended-u,security_bprm_check,IF,0,0,TN,2
+update-motd-una,fstat,IF,0,0,TN,2
+95-hwe-eol,fstat,IF,0,0,TN,2
+95-hwe-eol,security_bprm_check,IF,0,0,TN,2
+update-motd-hwe,fstat,IF,0,0,TN,2
+dirname,access,IF,1,1,FN,2
+hwe-support-sta,socket,IF,0,0,TN,2
+hwe-support-sta,connect,IF,0,0,TN,2
+hwe-support-sta,clone,IF,0,0,TN,2
+hwe-support-sta,dup2,IF,0,0,TN,2
+97-overlayroot,fstat,IF,0,0,TN,2
+97-overlayroot,execve,IF,0,0,TN,2
+egrep,fstat,IF,1,1,FN,2
+egrep,stat,IF,1,1,FN,2
+97-overlayroot,sched_process_exit,IF,0,0,TN,2
+98-fsck-at-rebo,fstat,IF,0,0,TN,2
+98-fsck-at-rebo,security_bprm_check,IF,0,0,TN,2
+update-motd-fsc,fstat,IF,0,0,TN,2
+98-reboot-requi,fstat,IF,0,0,TN,2
+98-reboot-requi,security_bprm_check,IF,0,0,TN,2
+update-motd-reb,fstat,IF,0,0,TN,2
+wc,access,IF,1,1,FN,2
+wc,sched_process_exit,IF,1,1,TP,2
+passwd,connect,IF,1,1,FN,2
+passwd,cap_capable,IF,1,1,FN,2
+awk,access,IF,1,1,FN,2
+awk,dup2,IF,1,1,FN,2
+awk,sched_process_exit,IF,1,1,TP,2
+which,fstat,IF,1,1,FN,2
+ls,access,IF,1,1,FN,2
+crontab,connect,IF,1,1,TP,2
+crontab,stat,IF,1,1,FN,2
+w,socket,IF,1,1,TP,2
+w,connect,IF,1,1,TP,2
+top,getdents64,IF,1,1,TP,2
+top,getdents64,IF,1,1,FN,2
+lscpu,getdents64,IF,1,1,TP,2
+whoami,socket,IF,1,1,TP,2
+whoami,connect,IF,1,1,TP,2
+sleep,sched_process_exit,IF,1,1,TP,2
+mkdir,access,IF,1,1,FN,2
+tar,access,IF,1,1,FN,2
+gzip,security_file_open,IF,1,1,FN,2
+gzip,openat,IF,1,1,FN,2
+bash,dup2,IF,1,1,FN,2
+bash,dup2,IF,1,1,TP,2
+nohup,security_bprm_check,IF,1,1,FN,2
+docker,clone,IF,0,0,TN,1
+systemd,security_inode_unlink,IF,1,0,FN,1
+systemd,sched_process_exit,IF,1,0,TP,1
+(sd-pam),sched_process_exit,IF,1,1,TP,1
+systemd-user-ru,umount,IF,0,0,TN,1
+containerd-shim,close,IF,0,0,TN,1
+ssm-agent-worke,stat,IF,0,0,TN,1
+ssm-agent-worke,connect,IF,0,0,TN,1
+ssm-agent-worke,clone,IF,0,0,FP,1
+packagekitd,close,IF,0,0,TN,1
+gmain,sched_process_exit,IF,0,0,TN,1
+gdbus,sched_process_exit,IF,0,0,TN,1
+packagekitd,sched_process_exit,IF,0,0,TN,1
+sshd,setreuid,IF,1,1,FN,1
+systemd-logind,connect,IF,0,0,FP,1
+systemd-logind,connect,IF,0,0,TN,1
+systemd-logind,bind,IF,0,0,TN,1
+systemd-user-ru,getsockname,IF,0,0,FP,1
+systemd-user-ru,lstat,IF,0,0,FP,1
+systemd-user-ru,mount,IF,0,0,TN,1
+(systemd),dup2,IF,0,0,TN,1
+(systemd),bind,IF,0,0,TN,1
+(systemd),lstat,IF,0,0,TN,1
+(systemd),clone,IF,0,0,TN,1
+(sd-pam),security_file_open,IF,0,0,TN,1
+(sd-pam),openat,IF,0,0,TN,1
+(sd-pam),fstat,IF,0,0,TN,1
+(sd-pam),prctl,IF,1,1,FN,1
+(systemd),prctl,IF,1,0,FN,1
+(systemd),execve,IF,1,0,FN,1
+(systemd),security_bprm_check,IF,1,0,FN,1
+systemd,memfd_create,IF,1,0,FN,1
+(sd-executor),memfd_create,IF,1,1,FN,1
+(sd-executor),stat,IF,1,1,FN,1
+(sd-executor),clone,IF,1,1,TP,1
+(direxec),dup2,IF,1,1,TP,1
+(direxec),close,IF,1,1,FN,1
+(direxec),execve,IF,1,1,FN,1
+(direxec),security_bprm_check,IF,1,1,FN,1
+30-systemd-envi,getdents64,IF,1,0,TP,1
+30-systemd-envi,getdents64,IF,1,0,FN,1
+30-systemd-envi,sched_process_exit,IF,1,0,TP,1
+dbus-daemon,connect,IF,0,0,FP,1
+dbus-daemon,getdents64,IF,0,0,FP,1
+dbus-daemon,connect,IF,0,0,TN,1
+dbus-daemon,getdents64,IF,0,0,TN,1
+systemd,symlink,IF,1,0,FN,1
+(ystemctl),socket,IF,1,1,TP,1
+(ystemctl),connect,IF,1,1,FN,1
+(ystemctl),dup2,IF,1,1,TP,1
+(ystemctl),execve,IF,1,1,FN,1
+(ystemctl),security_bprm_check,IF,1,1,FN,1
+systemctl,socket,IF,1,1,TP,1
+systemctl,connect,IF,1,1,FN,1
+systemd,accept4,IF,1,0,TP,1
+systemctl,getsockname,IF,1,1,FN,1
+systemctl,sched_process_exit,IF,1,1,TP,1
+systemd-logind,mknod,IF,0,0,TN,1
+sh,access,IF,1,0,FN,1
+sh,clone,IF,1,0,FN,1
+sh,execve,IF,1,0,FN,1
+sh,security_bprm_check,IF,1,0,FN,1
+env,access,IF,1,0,FN,1
+env,security_bprm_check,IF,1,0,FN,1
+00-header,access,IF,0,0,TN,1
+00-header,faccessat,IF,0,0,TN,1
+00-header,sched_process_exit,IF,0,0,TN,1
+10-help-text,access,IF,0,0,TN,1
+10-help-text,sched_process_exit,IF,0,0,TN,1
+50-landscape-sy,access,IF,0,0,TN,1
+bc,access,IF,1,1,FN,1
+bc,sched_process_exit,IF,1,1,FN,1
+who,sched_process_exit,IF,1,1,FN,1
+50-motd-news,access,IF,0,0,TN,1
+tr,access,IF,1,1,FN,1
+head,sched_process_exit,IF,1,1,FN,1
+tr,sched_process_exit,IF,1,1,FN,1
+50-motd-news,sched_process_exit,IF,0,0,TN,1
+85-fwupd,access,IF,0,0,TN,1
+85-fwupd,stat,IF,0,0,TN,1
+85-fwupd,sched_process_exit,IF,0,0,TN,1
+90-updates-avai,access,IF,0,0,TN,1
+90-updates-avai,faccessat,IF,0,0,TN,1
+90-updates-avai,sched_process_exit,IF,0,0,TN,1
+91-release-upgr,access,IF,0,0,TN,1
+91-release-upgr,sched_process_exit,IF,0,0,TN,1
+91-release-upgr,faccessat,IF,0,0,TN,1
+release-upgrade,access,IF,0,0,TN,1
+expr,access,IF,0,0,TN,1
+expr,sched_process_exit,IF,0,0,TN,1
+release-upgrade,sched_process_exit,IF,0,0,TN,1
+92-unattended-u,access,IF,0,0,TN,1
+92-unattended-u,faccessat,IF,0,0,TN,1
+92-unattended-u,execve,IF,0,0,TN,1
+update-motd-una,access,IF,0,0,TN,1
+update-motd-una,sched_process_exit,IF,0,0,TN,1
+95-hwe-eol,access,IF,0,0,TN,1
+95-hwe-eol,faccessat,IF,0,0,TN,1
+95-hwe-eol,execve,IF,0,0,TN,1
+update-motd-hwe,access,IF,0,0,TN,1
+systemd-detect-,sched_process_exit,IF,0,0,TN,1
+find,cap_capable,IF,1,1,FN,1
+dirname,sched_process_exit,IF,1,1,FN,1
+mktemp,access,IF,1,1,FN,1
+mktemp,sched_process_exit,IF,1,1,FN,1
+hwe-support-sta,access,IF,0,0,TN,1
+hwe-support-sta,sched_process_exit,IF,0,0,TN,1
+mv,stat,IF,1,1,FN,1
+mv,lstat,IF,1,1,FN,1
+mv,sched_process_exit,IF,1,1,FN,1
+rm,sched_process_exit,IF,1,1,FN,1
+update-motd-hwe,sched_process_exit,IF,0,0,TN,1
+97-overlayroot,access,IF,0,0,TN,1
+egrep,access,IF,1,1,FN,1
+egrep,security_bprm_check,IF,1,1,FN,1
+sort,access,IF,1,1,FN,1
+sort,sched_process_exit,IF,1,1,FN,1
+98-fsck-at-rebo,access,IF,0,0,TN,1
+98-fsck-at-rebo,faccessat,IF,0,0,TN,1
+98-fsck-at-rebo,execve,IF,0,0,TN,1
+update-motd-fsc,access,IF,0,0,TN,1
+awk,access,IF,0,0,TN,1
+awk,sched_process_exit,IF,0,0,TN,1
+update-motd-fsc,sched_process_exit,IF,0,0,TN,1
+98-reboot-requi,access,IF,0,0,TN,1
+98-reboot-requi,faccessat,IF,0,0,TN,1
+98-reboot-requi,execve,IF,0,0,TN,1
+update-motd-reb,access,IF,0,0,TN,1
+update-motd-reb,sched_process_exit,IF,0,0,TN,1
+run-parts,sched_process_exit,IF,0,0,TN,1
+sh,sched_process_exit,IF,1,0,FN,1
+sshd,setgid,IF,1,0,FN,1
+sshd,setuid,IF,1,1,TP,1
+head,sched_process_exit,IF,1,1,TP,1
+free,access,IF,1,1,FN,1
+free,sched_process_exit,IF,1,1,TP,1
+which,access,IF,1,1,FN,1
+which,faccessat,IF,1,1,FN,1
+which,sched_process_exit,IF,1,1,TP,1
+ls,lstat,IF,1,1,FN,1
+ls,sched_process_exit,IF,1,1,TP,1
+crontab,connect,IF,1,1,FN,1
+crontab,sched_process_exit,IF,1,1,TP,1
+w,getdents64,IF,1,1,TP,1
+w,getdents64,IF,1,1,FN,1
+w,sched_process_exit,IF,1,1,TP,1
+top,access,IF,1,1,FN,1
+top,sched_process_exit,IF,1,1,TP,1
+lscpu,access,IF,1,1,FN,1
+lscpu,getdents64,IF,1,1,FN,1
+sftp-server,close,IF,1,1,FN,1
+sftp-server,sched_process_exit,IF,1,1,TP,1
+whoami,access,IF,1,1,FN,1
+whoami,sched_process_exit,IF,1,1,TP,1
+base64,access,IF,1,1,FN,1
+base64,sched_process_exit,IF,1,1,TP,1
+bash,getdents64,IF,1,1,TP,1
+bash,getdents64,IF,1,1,FN,1
+mkdir,sched_process_exit,IF,1,1,TP,1
+mv,sched_process_exit,IF,1,1,TP,1
+tar,clone,IF,1,1,TP,1
+tar,dup,IF,1,1,TP,1
+tar,stat,IF,1,1,FN,1
+tar,dup,IF,1,1,FN,1
+tar,security_bprm_check,IF,1,1,FN,1
+gzip,access,IF,1,1,FN,1
+gzip,sched_process_exit,IF,1,1,TP,1
+tar,sched_process_exit,IF,1,1,TP,1
+nohup,access,IF,1,1,FN,1
+nohup,execve,IF,1,1,FN,1
+readlink,access,IF,1,1,FN,1
+readlink,sched_process_exit,IF,1,1,TP,1
+dirname,sched_process_exit,IF,1,1,TP,1
+thread-pool-4,prctl,IF,1,1,FN,1
+thread-pool-5,prctl,IF,1,1,FN,1
+thread-pool-3,prctl,IF,1,1,FN,1
+thread-pool-6,prctl,IF,1,1,FN,1
+thread-pool-2,prctl,IF,1,1,FN,1
+thread-pool-7,prctl,IF,1,1,FN,1
+thread-pool-1,prctl,IF,1,1,FN,1
+thread-pool-8,prctl,IF,1,1,FN,1
+thread-pool-9,prctl,IF,1,1,FN,1
+thread-pool-10,prctl,IF,1,1,FN,1
+thread-pool-11,prctl,IF,1,1,FN,1
+thread-pool-12,prctl,IF,1,1,FN,1
+thread-pool-13,prctl,IF,1,1,FN,1
+thread-pool-14,prctl,IF,1,1,FN,1
+thread-pool-15,prctl,IF,1,1,FN,1
+thread-pool-16,prctl,IF,1,1,FN,1
+thread-pool-0,prctl,IF,1,1,FN,1
+thread-pool-17,prctl,IF,1,1,FN,1
+thread-pool-18,prctl,IF,1,1,FN,1
+thread-pool-19,prctl,IF,1,1,FN,1
+thread-pool-20,prctl,IF,1,1,FN,1
+thread-pool-21,prctl,IF,1,1,FN,1
+thread-pool-22,prctl,IF,1,1,FN,1
+thread-pool-23,prctl,IF,1,1,FN,1
+thread-pool-24,prctl,IF,1,1,FN,1
+thread-pool-25,prctl,IF,1,1,FN,1
+thread-pool-26,prctl,IF,1,1,FN,1
+thread-pool-27,prctl,IF,1,1,FN,1
+thread-pool-28,prctl,IF,1,1,FN,1
+thread-pool-29,prctl,IF,1,1,FN,1
+thread-pool-30,prctl,IF,1,1,FN,1
+thread-pool-31,prctl,IF,1,1,FN,1
+thread-pool-32,prctl,IF,1,1,FN,1
+thread-pool-33,prctl,IF,1,1,FN,1
+thread-pool-34,prctl,IF,1,1,FN,1
+thread-pool-35,prctl,IF,1,1,FN,1
+thread-pool-36,prctl,IF,1,1,FN,1
+thread-pool-37,prctl,IF,1,1,FN,1
+thread-pool-38,prctl,IF,1,1,FN,1
+thread-pool-43,prctl,IF,1,1,FN,1
+thread-pool-42,prctl,IF,1,1,FN,1
+thread-pool-44,prctl,IF,1,1,FN,1
+thread-pool-45,prctl,IF,1,1,FN,1
+thread-pool-41,prctl,IF,1,1,FN,1
+thread-pool-46,prctl,IF,1,1,FN,1
+thread-pool-40,prctl,IF,1,1,FN,1
+thread-pool-47,prctl,IF,1,1,FN,1
+thread-pool-48,prctl,IF,1,1,FN,1
+thread-pool-49,prctl,IF,1,1,FN,1
+thread-pool-50,prctl,IF,1,1,FN,1
+thread-pool-51,prctl,IF,1,1,FN,1
+thread-pool-52,prctl,IF,1,1,FN,1
+thread-pool-53,prctl,IF,1,1,FN,1
+thread-pool-54,prctl,IF,1,1,FN,1
+thread-pool-55,prctl,IF,1,1,FN,1
+thread-pool-39,prctl,IF,1,1,FN,1
+thread-pool-56,prctl,IF,1,1,FN,1
+thread-pool-57,prctl,IF,1,1,FN,1
+thread-pool-58,prctl,IF,1,1,FN,1
+thread-pool-59,prctl,IF,1,1,FN,1
+thread-pool-60,prctl,IF,1,1,FN,1
+thread-pool-61,prctl,IF,1,1,FN,1
+thread-pool-62,prctl,IF,1,1,FN,1
+thread-pool-63,prctl,IF,1,1,FN,1
+thread-pool-64,prctl,IF,1,1,FN,1
+thread-pool-65,prctl,IF,1,1,FN,1
+thread-pool-66,prctl,IF,1,1,FN,1
+thread-pool-67,prctl,IF,1,1,FN,1
+thread-pool-68,prctl,IF,1,1,FN,1
+thread-pool-69,prctl,IF,1,1,FN,1
+thread-pool-70,prctl,IF,1,1,FN,1
+thread-pool-71,prctl,IF,1,1,FN,1
+thread-pool-72,prctl,IF,1,1,FN,1
+thread-pool-73,prctl,IF,1,1,FN,1
+thread-pool-74,prctl,IF,1,1,FN,1
+thread-pool-75,prctl,IF,1,1,FN,1
+thread-pool-76,prctl,IF,1,1,FN,1
+thread-pool-77,prctl,IF,1,1,FN,1
+thread-pool-78,prctl,IF,1,1,FN,1
+thread-pool-79,prctl,IF,1,1,FN,1
+thread-pool-80,prctl,IF,1,1,FN,1
+thread-pool-81,prctl,IF,1,1,FN,1
+thread-pool-82,prctl,IF,1,1,FN,1
+thread-pool-83,prctl,IF,1,1,FN,1
+thread-pool-84,prctl,IF,1,1,FN,1
+thread-pool-85,prctl,IF,1,1,FN,1
+thread-pool-86,prctl,IF,1,1,FN,1
+thread-pool-87,prctl,IF,1,1,FN,1
+thread-pool-88,prctl,IF,1,1,FN,1
+thread-pool-89,prctl,IF,1,1,FN,1
+thread-pool-90,prctl,IF,1,1,FN,1
+thread-pool-91,prctl,IF,1,1,FN,1
+thread-pool-92,prctl,IF,1,1,FN,1
+thread-pool-93,prctl,IF,1,1,FN,1
+thread-pool-94,prctl,IF,1,1,FN,1
+thread-pool-95,prctl,IF,1,1,FN,1
+thread-pool-96,prctl,IF,1,1,FN,1
+thread-pool-97,prctl,IF,1,1,FN,1
+thread-pool-98,prctl,IF,1,1,FN,1
+thread-pool-99,prctl,IF,1,1,FN,1
+thread-pool-100,prctl,IF,1,1,FN,1
+thread-pool-101,prctl,IF,1,1,FN,1
+thread-pool-106,prctl,IF,1,1,FN,1
+thread-pool-105,prctl,IF,1,1,FN,1
+thread-pool-107,prctl,IF,1,1,FN,1
+thread-pool-108,prctl,IF,1,1,FN,1
+thread-pool-104,prctl,IF,1,1,FN,1
+thread-pool-109,prctl,IF,1,1,FN,1
+thread-pool-110,prctl,IF,1,1,FN,1
+thread-pool-103,prctl,IF,1,1,FN,1
+thread-pool-111,prctl,IF,1,1,FN,1
+thread-pool-112,prctl,IF,1,1,FN,1
+thread-pool-113,prctl,IF,1,1,FN,1
+thread-pool-114,prctl,IF,1,1,FN,1
+thread-pool-115,prctl,IF,1,1,FN,1
+thread-pool-116,prctl,IF,1,1,FN,1
+thread-pool-117,prctl,IF,1,1,FN,1
+thread-pool-118,prctl,IF,1,1,FN,1
+thread-pool-102,prctl,IF,1,1,FN,1
+thread-pool-119,prctl,IF,1,1,FN,1
+thread-pool-120,prctl,IF,1,1,FN,1
+thread-pool-121,prctl,IF,1,1,FN,1
+thread-pool-122,prctl,IF,1,1,FN,1
+thread-pool-123,prctl,IF,1,1,FN,1
+thread-pool-124,prctl,IF,1,1,FN,1
+thread-pool-125,prctl,IF,1,1,FN,1
+thread-pool-126,prctl,IF,1,1,FN,1
+thread-pool-127,prctl,IF,1,1,FN,1
+thread-pool-128,prctl,IF,1,1,FN,1
+thread-pool-129,prctl,IF,1,1,FN,1
+thread-pool-130,prctl,IF,1,1,FN,1
+thread-pool-131,prctl,IF,1,1,FN,1
+thread-pool-132,prctl,IF,1,1,FN,1
+thread-pool-133,prctl,IF,1,1,FN,1
+thread-pool-134,prctl,IF,1,1,FN,1
+thread-pool-135,prctl,IF,1,1,FN,1
+thread-pool-136,prctl,IF,1,1,FN,1
+thread-pool-137,prctl,IF,1,1,FN,1
+thread-pool-138,prctl,IF,1,1,FN,1
+thread-pool-139,prctl,IF,1,1,FN,1
+thread-pool-140,prctl,IF,1,1,FN,1
+thread-pool-141,prctl,IF,1,1,FN,1
+thread-pool-142,prctl,IF,1,1,FN,1
+thread-pool-143,prctl,IF,1,1,FN,1
+thread-pool-144,prctl,IF,1,1,FN,1
+thread-pool-145,prctl,IF,1,1,FN,1
+thread-pool-146,prctl,IF,1,1,FN,1
+thread-pool-147,prctl,IF,1,1,FN,1
+thread-pool-148,prctl,IF,1,1,FN,1
+thread-pool-149,prctl,IF,1,1,FN,1
+tsm,unlink,IF,1,1,TP,1
+tsm,connect,High,1,1,FN,144801
+tsm,socket,High,1,1,FN,2400
+ps,openat,High,0,0,TN,2013
+ps,security_file_open,High,0,0,TN,1977
+ps,close,High,0,0,TN,1971
+tsm,close,High,1,1,FN,1642
+landscape-sysin,stat,High,1,0,FN,1495
+landscape-sysin,fstat,High,1,0,FN,1316
+systemd,stat,High,1,0,FN,1155
+landscape-sysin,close,High,1,0,FN,925
+landscape-sysin,openat,High,1,0,FN,881
+landscape-sysin,security_file_open,High,1,0,FN,878
+sshd,close,High,1,0,FN,852
+systemd,openat,High,1,0,FN,694
+systemd,close,High,1,0,FN,670
+systemd,fstat,High,1,0,FN,623
+ps,stat,High,0,0,TN,589
+hwe-support-sta,stat,High,0,0,TN,583
+sshd,openat,High,1,0,FN,547
+sshd,security_file_open,High,1,0,FN,541
+sshd,fstat,High,1,0,FN,541
+systemd,close,High,0,0,TN,491
+lsb_release,stat,High,0,0,TN,484
+systemd,openat,High,0,0,TN,456
+sshd,close,High,1,1,FN,406
+systemd,fstat,High,0,0,TN,399
+systemd-journal,openat,High,0,0,TN,359
+systemd-journal,cap_capable,High,0,0,TN,310
+hwe-support-sta,fstat,High,0,0,TN,293
+w,openat,High,1,1,FN,282
+w,close,High,1,1,FN,278
+w,security_file_open,High,1,1,FN,276
+lsb_release,fstat,High,0,0,TN,274
+systemd,security_file_open,High,0,0,TN,271
+hwe-support-sta,close,High,0,0,TN,223
+systemd-journal,close,High,0,0,TN,217
+systemd,security_file_open,High,1,0,FN,214
+systemd-journal,security_file_open,High,0,0,TN,213
+hwe-support-sta,openat,High,0,0,TN,206
+apt-config,close,High,0,0,TN,205
+hwe-support-sta,security_file_open,High,0,0,TN,204
+grep,openat,High,1,1,FN,201
+systemd-journal,fstat,High,0,0,TN,198
+ps,fstat,High,0,0,TN,198
+apt-config,security_file_open,High,0,0,TN,195
+apt-config,openat,High,0,0,TN,195
+grep,fstat,High,1,1,FN,180
+grep,close,High,1,1,FN,175
+(time-dir),close,High,0,0,TN,174
+lsb_release,close,High,0,0,TN,172
+(systemd),close,High,0,0,TN,168
+lsb_release,openat,High,0,0,TN,166
+lsb_release,security_file_open,High,0,0,TN,162
+grep,security_file_open,High,1,1,FN,159
+sshd,socket,High,1,0,FN,157
+tsm,clone,High,1,1,FN,154
+systemd,getdents64,High,0,0,TN,134
+passwd,openat,High,1,1,FN,134
+sh,close,High,1,1,FN,133
+rm,close,High,1,1,FN,131
+sh,stat,High,1,1,FN,128
+passwd,close,High,1,1,FN,128
+systemd,stat,High,0,0,TN,124
+cat,close,High,1,1,FN,124
+passwd,fstat,High,1,1,FN,124
+passwd,security_file_open,High,1,1,FN,122
+apt-config,fstat,High,0,0,TN,120
+sshd,connect,High,1,0,FN,115
+cat,fstat,High,1,1,FN,115
+w,stat,High,1,1,FN,115
+landscape-sysin,getdents64,High,1,0,FN,113
+cat,openat,High,1,1,FN,113
+sshd,cap_capable,High,1,0,FN,112
+uname,close,High,1,1,FN,112
+systemd-user-ru,openat,High,0,0,TN,110
+rm,security_file_open,High,1,1,FN,110
+rm,openat,High,1,1,FN,110
+rm,fstat,High,1,1,FN,110
+systemd-user-ru,cap_capable,High,0,0,TN,107
+cat,security_file_open,High,1,1,FN,106
+uname,fstat,High,1,1,FN,104
+uname,security_file_open,High,1,1,FN,96
+uname,openat,High,1,1,FN,96
+bash,stat,High,1,1,FN,94
+systemd-user-ru,close,High,0,0,TN,93
+systemd-user-ru,fstat,High,0,0,TN,90
+systemd-user-ru,security_file_open,High,0,0,TN,89
+(time-dir),prctl,High,0,0,TN,86
+top,openat,High,1,1,FN,84
+sshd,getdents64,High,1,0,FN,82
+tar,close,High,1,1,FN,81
+systemd,lstat,High,0,0,TN,80
+sshd,cap_capable,High,1,1,FN,78
+sshd,getdents64,High,1,1,FN,76
+sleep,close,High,1,1,FN,76
+(systemd),openat,High,0,0,TN,75
+tar,openat,High,1,1,FN,75
+30-systemd-envi,openat,High,1,0,FN,74
+sleep,security_file_open,High,1,1,FN,72
+sleep,openat,High,1,1,FN,72
+sleep,fstat,High,1,1,FN,72
+systemd,lstat,High,1,0,TP,71
+apt-config,stat,High,0,0,TN,70
+tar,security_file_open,High,1,1,FN,69
+systemd-journal,kill,High,0,0,TN,67
+dpkg,openat,High,0,0,TN,64
+systemd,access,High,1,0,FN,63
+sshd,getsockname,High,1,0,FN,62
+sshd,stat,High,1,0,FN,62
+update-motd-hwe,close,High,0,0,TN,62
+(systemd),security_file_open,High,0,0,TN,61
+(systemd),fstat,High,0,0,TN,58
+dpkg,security_file_open,High,0,0,TN,58
+dpkg,fstat,High,0,0,TN,58
+dpkg,close,High,0,0,TN,58
+sshd,dup2,High,1,1,FN,57
+30-systemd-envi,close,High,1,0,FN,55
+update-motd-hwe,stat,High,0,0,TN,55
+30-systemd-envi,fstat,High,1,0,FN,53
+systemd,openat,High,1,0,TP,51
+lscpu,openat,High,1,1,FN,50
+systemctl,openat,High,1,1,FN,49
+systemd-detect-,openat,High,0,0,TN,49
+wc,openat,High,1,1,FN,48
+awk,fstat,High,1,1,FN,48
+systemd-logind,close,High,0,0,TN,47
+bash,security_file_open,High,1,1,FN,47
+bash,openat,High,1,1,FN,47
+hwe-support-sta,getdents64,High,0,0,TN,45
+bash,close,High,1,1,FN,45
+w,fstat,High,1,1,FN,45
+(sd-executor),openat,High,1,1,FN,44
+top,close,High,1,1,FN,44
+bash,fstat,High,1,1,FN,43
+lscpu,security_file_open,High,1,1,FN,43
+(systemd),prctl,High,0,0,TN,42
+lsb_release,getdents64,High,0,0,TN,42
+wc,close,High,1,1,FN,42
+top,security_file_open,High,1,1,FN,42
+30-systemd-envi,security_file_open,High,1,0,FN,41
+(ystemctl),prctl,High,1,1,FN,41
+tsm,stat,High,1,1,FN,41
+mv,close,High,1,1,FN,40
+awk,security_file_open,High,1,1,FN,40
+awk,openat,High,1,1,FN,40
+awk,close,High,1,1,FN,40
+top,fstat,High,1,1,FN,40
+lscpu,close,High,1,1,FN,40
+systemd-detect-,security_file_open,High,0,0,TN,39
+systemd-detect-,fstat,High,0,0,TN,39
+systemd-detect-,close,High,0,0,TN,39
+sh,security_file_open,High,1,1,FN,39
+sh,openat,High,1,1,FN,39
+free,openat,High,1,1,FN,39
+sshd,security_file_open,High,1,1,FN,38
+sshd,openat,High,1,1,FN,38
+sshd,fstat,High,1,1,FN,38
+sshd,stat,High,1,1,FN,38
+sh,fstat,High,1,1,FN,38
+wc,fstat,High,1,1,FN,38
+cron,stat,High,0,0,TN,36
+date,fstat,High,1,1,FN,36
+date,close,High,1,1,FN,36
+sh,clone,High,1,1,TP,36
+wc,security_file_open,High,1,1,FN,36
+systemd-logind,security_file_open,High,0,0,TN,35
+systemd-logind,openat,High,0,0,TN,35
+sshd,dup2,High,1,0,FN,35
+sh,dup2,High,1,1,FN,35
+ls,close,High,1,1,FN,35
+systemd,accept4,High,0,0,TN,34
+systemd,cap_capable,High,0,0,TN,34
+(sd-executor),close,High,1,1,FN,34
+mv,security_file_open,High,1,1,FN,34
+mv,openat,High,1,1,FN,34
+mv,fstat,High,1,1,FN,34
+sh,security_bprm_check,High,1,1,FN,34
+bash,access,High,1,1,FN,34
+free,close,High,1,1,FN,34
+systemd-logind,fstat,High,0,0,TN,33
+(systemd),cap_capable,High,0,0,TN,33
+systemctl,fstat,High,1,1,FN,33
+systemctl,close,High,1,1,FN,33
+sh,execve,High,1,1,FN,33
+free,security_file_open,High,1,1,FN,33
+(time-dir),openat,High,0,0,TN,32
+(ystemctl),openat,High,1,1,FN,32
+systemctl,security_file_open,High,1,1,FN,32
+find,close,High,1,1,FN,32
+free,fstat,High,1,1,FN,32
+ls,openat,High,1,1,FN,32
+top,stat,High,1,1,FN,32
+(ystemctl),close,High,1,1,FN,31
+cut,close,High,1,1,FN,31
+ls,fstat,High,1,1,FN,31
+lscpu,fstat,High,1,1,FN,31
+tar,fstat,High,1,1,FN,31
+amazon-ssm-agen,close,High,0,0,TN,30
+apt-config,getdents64,High,0,0,TN,30
+50-landscape-sy,close,High,0,0,TN,29
+ls,security_file_open,High,1,1,FN,29
+tsm,security_file_open,High,1,1,FN,29
+systemd,getdents64,High,1,0,TP,28
+date,security_file_open,High,1,1,FN,28
+date,openat,High,1,1,FN,28
+update-motd-fsc,close,High,0,0,TN,28
+tsm,fstat,High,1,1,FN,28
+(sd-executor),fstat,High,1,1,FN,27
+cut,fstat,High,1,1,FN,27
+id,close,High,1,1,FN,27
+update-motd-fsc,stat,High,0,0,TN,27
+head,openat,High,1,1,FN,26
+head,close,High,1,1,FN,26
+crontab,openat,High,1,1,FN,26
+whoami,close,High,1,1,FN,26
+who,openat,High,1,1,FN,25
+50-motd-news,close,High,0,0,TN,25
+crontab,close,High,1,1,FN,25
+mkdir,close,High,1,1,FN,25
+dbus-daemon,close,High,0,0,TN,24
+id,fstat,High,1,1,FN,24
+dirname,close,High,1,1,FN,24
+crontab,fstat,High,1,1,FN,24
+sshd,bind,High,1,0,FN,23
+cut,security_file_open,High,1,1,FN,23
+cut,openat,High,1,1,FN,23
+find,fstat,High,1,1,FN,23
+crontab,security_file_open,High,1,1,FN,23
+whoami,fstat,High,1,1,FN,23
+mkdir,security_file_open,High,1,1,FN,23
+mkdir,openat,High,1,1,FN,23
+mkdir,fstat,High,1,1,FN,23
+systemd-resolve,fstat,High,0,0,TN,22
+head,fstat,High,1,1,FN,22
+find,security_file_open,High,1,1,FN,22
+find,openat,High,1,1,FN,22
+dirname,fstat,High,1,1,FN,22
+whoami,security_file_open,High,1,1,FN,22
+whoami,openat,High,1,1,FN,22
+tsm,openat,High,1,1,FN,22
+systemd-logind,lstat,High,0,0,TN,21
+who,close,High,1,1,FN,21
+id,security_file_open,High,1,1,FN,21
+id,openat,High,1,1,FN,21
+release-upgrade,close,High,0,0,TN,21
+base64,close,High,1,1,FN,21
+systemd-logind,fchmod,High,0,0,TN,20
+(time-dir),security_file_open,High,0,0,TN,20
+systemd-user-ru,unlinkat,High,0,0,TN,20
+00-header,close,High,0,0,TN,20
+head,security_file_open,High,1,1,FN,20
+dirname,security_file_open,High,1,1,FN,20
+dirname,openat,High,1,1,FN,20
+sshd,getsockname,High,1,1,FN,20
+base64,fstat,High,1,1,FN,20
+readlink,close,High,1,1,FN,20
+systemd,socket,High,1,0,FN,19
+who,security_file_open,High,1,1,FN,19
+who,fstat,High,1,1,FN,19
+91-release-upgr,close,High,0,0,TN,19
+sshd,clone,High,1,1,FN,19
+sshd,execve,High,1,1,FN,19
+sshd,security_bprm_check,High,1,1,FN,19
+sh,access,High,1,1,FN,19
+sh,sched_process_exit,High,1,1,TP,19
+readlink,fstat,High,1,1,FN,19
+sshd,access,High,1,0,FN,18
+amazon-ssm-agen,dup2,High,0,0,TN,18
+env,security_file_open,High,1,0,FN,18
+env,openat,High,1,0,FN,18
+env,fstat,High,1,0,FN,18
+env,close,High,1,0,FN,18
+run-parts,security_bprm_check,High,0,0,TN,18
+stat,close,High,1,1,FN,18
+base64,security_file_open,High,1,1,FN,18
+base64,openat,High,1,1,FN,18
+nohup,security_file_open,High,1,1,FN,18
+nohup,openat,High,1,1,FN,18
+nohup,fstat,High,1,1,FN,18
+nohup,close,High,1,1,FN,18
+readlink,security_file_open,High,1,1,FN,18
+readlink,openat,High,1,1,FN,18
+systemd-resolve,close,High,0,0,TN,17
+dbus-daemon,openat,High,0,0,TN,17
+systemd-user-ru,stat,High,0,0,TN,16
+50-motd-news,stat,High,0,0,TN,16
+release-upgrade,stat,High,0,0,TN,16
+stat,fstat,High,1,1,FN,16
+update-motd-hwe,dup2,High,0,0,TN,16
+systemd,security_file_open,High,1,0,TP,15
+systemd-user-ru,security_inode_unlink,High,0,0,TN,15
+systemd,cap_capable,High,1,0,FN,15
+systemd,lstat,High,1,0,FN,15
+(ystemctl),cap_capable,High,1,1,FN,15
+update-motd-hwe,security_bprm_check,High,0,0,TN,15
+apt-config,dup2,High,0,0,TN,15
+awk,fstat,High,0,0,TN,15
+tsm,access,High,1,1,FN,15
+systemd-logind,access,High,0,0,TN,14
+systemd,stat,High,1,0,TP,14
+systemd-user-ru,getdents64,High,0,0,TN,14
+(systemd),socket,High,0,0,TN,14
+landscape-sysin,execve,High,1,0,FN,14
+90-updates-avai,close,High,0,0,TN,14
+stat,security_file_open,High,1,1,FN,14
+stat,openat,High,1,1,FN,14
+update-motd-hwe,clone,High,0,0,TN,14
+update-motd-hwe,execve,High,0,0,TN,14
+hwe-support-sta,execve,High,0,0,TN,14
+bash,clone,High,1,1,FN,14
+sshd,sched_process_exit,High,1,0,FN,13
+systemd-resolve,stat,High,0,0,TN,13
+systemd,getdents64,High,1,0,FN,13
+50-landscape-sy,stat,High,0,0,TN,13
+bash,execve,High,1,1,FN,13
+bash,security_bprm_check,High,1,1,FN,13
+sshd,clone,High,1,0,FN,12
+systemd-user-ru,prctl,High,0,0,TN,12
+ps,getdents64,High,0,0,TN,12
+snapd,close,High,0,0,TN,12
+00-header,stat,High,0,0,TN,12
+90-updates-avai,stat,High,0,0,TN,12
+91-release-upgr,stat,High,0,0,TN,12
+dpkg,access,High,0,0,TN,12
+dpkg,getdents64,High,0,0,TN,12
+97-overlayroot,close,High,0,0,TN,12
+sshd,setfsgid,High,1,0,FN,12
+sshd,setfsuid,High,1,0,FN,12
+passwd,stat,High,1,1,FN,12
+systemd-resolve,security_file_open,High,0,0,TN,11
+systemd-resolve,openat,High,0,0,TN,11
+dbus-daemon,security_file_open,High,0,0,TN,11
+systemd,bind,High,1,0,FN,11
+landscape-sysin,socket,High,1,0,FN,11
+awk,security_file_open,High,0,0,TN,11
+awk,openat,High,0,0,TN,11
+awk,close,High,0,0,TN,11
+sshd,setregid,High,1,0,FN,10
+sshd,dup,High,1,0,FN,10
+sshd,prctl,High,1,0,FN,10
+systemd-user-ru,access,High,0,0,TN,10
+systemd,access,High,0,0,TN,10
+snapd,security_file_open,High,0,0,TN,10
+snapd,openat,High,0,0,TN,10
+snapd,getdents64,High,0,0,TN,10
+(systemd),getdents64,High,0,0,TN,10
+(systemd),connect,High,0,0,TN,10
+tsm,open,High,1,1,FN,10
+systemd,security_inode_unlink,High,0,0,TN,9
+systemd,unlink,High,0,0,TN,9
+systemd,listen,High,1,0,FN,9
+grep,access,High,1,1,FN,9
+run-parts,stat,High,0,0,TN,9
+run-parts,access,High,0,0,TN,9
+run-parts,clone,High,0,0,TN,9
+run-parts,execve,High,0,0,TN,9
+cat,access,High,1,1,FN,9
+systemd-logind,security_inode_unlink,High,0,0,TN,8
+systemd-logind,unlink,High,0,0,TN,8
+systemd-journal,getdents64,High,0,0,TN,8
+(time-dir),cap_capable,High,0,0,TN,8
+(time-dir),fstat,High,0,0,TN,8
+(time-dir),getdents64,High,0,0,TN,8
+systemd-logind,getdents64,High,0,0,TN,8
+(systemd),fchownat,High,0,0,TN,8
+(systemd),chmod,High,0,0,TN,8
+systemd,prctl,High,1,0,FN,8
+30-systemd-envi,stat,High,1,0,FN,8
+systemctl,stat,High,1,1,FN,8
+uname,access,High,1,1,FN,8
+systemd-detect-,stat,High,0,0,TN,8
+97-overlayroot,stat,High,0,0,TN,8
+passwd,access,High,1,1,FN,8
+passwd,socket,High,1,1,FN,8
+lscpu,faccessat,High,1,1,FN,8
+dbus-daemon,accept4,High,0,0,TN,7
+dbus-daemon,getsockname,High,0,0,TN,7
+dbus-daemon,access,High,0,0,TN,7
+ssm-agent-worke,close,High,0,0,TN,7
+systemd-user-ru,lchown,High,0,0,TN,7
+(systemd),stat,High,0,0,TN,7
+(ystemctl),security_file_open,High,1,1,FN,7
+env,execve,High,1,0,FN,7
+50-landscape-sy,clone,High,0,0,TN,7
+rm,access,High,1,1,FN,7
+rm,unlinkat,High,1,1,FN,7
+egrep,execve,High,1,1,FN,7
+tar,execve,High,1,1,FN,7
+systemd-resolve,socket,High,0,0,TN,6
+sshd,execve,High,1,0,FN,6
+sshd,security_bprm_check,High,1,0,FN,6
+sshd,lstat,High,1,0,FN,6
+sshd,setgid,High,1,0,FN,6
+amazon-ssm-agen,security_file_open,High,0,0,TN,6
+amazon-ssm-agen,openat,High,0,0,TN,6
+amazon-ssm-agen,execve,High,0,0,TN,6
+amazon-ssm-agen,security_bprm_check,High,0,0,TN,6
+amazon-ssm-agen,clone,High,0,0,TN,6
+ps,access,High,0,0,TN,6
+ps,sched_process_exit,High,0,0,TN,6
+systemd-logind,socket,High,0,0,TN,6
+30-systemd-envi,prctl,High,1,0,FN,6
+(ystemctl),fstat,High,1,1,FN,6
+run-parts,security_bprm_check,High,1,0,FN,6
+50-landscape-sy,dup2,High,0,0,TN,6
+50-landscape-sy,security_bprm_check,High,0,0,TN,6
+landscape-sysin,getsockname,High,1,0,FN,6
+50-motd-news,dup2,High,0,0,TN,6
+91-release-upgr,security_bprm_check,High,0,0,TN,6
+lsb_release,dup,High,0,0,TN,6
+lsb_release,lstat,High,0,0,TN,6
+id,access,High,1,1,FN,6
+update-motd-hwe,security_file_open,High,0,0,TN,6
+update-motd-hwe,openat,High,0,0,TN,6
+systemd-detect-,prctl,High,0,0,TN,6
+dpkg,cap_capable,High,0,0,TN,6
+dpkg,setgid,High,0,0,TN,6
+dpkg,sched_process_exit,High,0,0,TN,6
+find,getdents64,High,1,1,FN,6
+mktemp,close,High,1,1,FN,6
+sort,close,High,1,1,FN,6
+update-motd-fsc,clone,High,0,0,TN,6
+update-motd-fsc,execve,High,0,0,TN,6
+update-motd-fsc,security_bprm_check,High,0,0,TN,6
+passwd,connect,High,1,1,FN,6
+which,stat,High,1,1,FN,6
+rm,lstat,High,1,1,FN,6
+rm,sched_process_exit,High,1,1,TP,6
+systemd-network,socket,High,0,0,TN,5
+systemd-network,close,High,0,0,TN,5
+sshd,setreuid,High,1,0,FN,5
+sshd,accept,High,1,0,FN,5
+sshd,setuid,High,1,0,FN,5
+systemd,kill,High,0,0,TN,5
+systemd-journal,security_inode_unlink,High,0,0,TN,5
+systemd-journal,unlink,High,0,0,TN,5
+snapd,fstat,High,0,0,TN,5
+ssm-agent-worke,socket,High,0,0,TN,5
+ssm-agent-worke,connect,High,0,0,TN,5
+systemd-user-ru,mknod,High,0,0,TN,5
+dbus-daemon,fstat,High,0,0,TN,5
+sh,close,High,1,0,FN,5
+50-landscape-sy,security_file_open,High,0,0,TN,5
+50-landscape-sy,openat,High,0,0,TN,5
+50-landscape-sy,execve,High,0,0,TN,5
+bc,fstat,High,1,1,FN,5
+landscape-sysin,dup2,High,1,0,FN,5
+landscape-sysin,bind,High,1,0,FN,5
+tr,close,High,1,1,FN,5
+release-upgrade,dup2,High,0,0,TN,5
+apt-config,access,High,0,0,TN,5
+apt-config,clone,High,0,0,TN,5
+apt-config,execve,High,0,0,TN,5
+apt-config,security_bprm_check,High,0,0,TN,5
+apt-config,sched_process_exit,High,0,0,TN,5
+sort,fstat,High,1,1,FN,5
+update-motd-fsc,dup2,High,0,0,TN,5
+cat,sched_process_exit,High,1,1,TP,5
+grep,sched_process_exit,High,1,1,TP,5
+readlink,lstat,High,1,1,FN,5
+sshd,kill,High,1,0,FN,4
+(time-dir),dup3,High,0,0,TN,4
+systemd-journal,accept4,High,0,0,TN,4
+systemd-journal,stat,High,0,0,TN,4
+kworker/dying,sched_process_exit,High,0,0,TN,4
+ssm-agent-worke,getsockname,High,0,0,TN,4
+(sd-pam),cap_capable,High,0,0,TN,4
+(sd-executor),prctl,High,1,1,FN,4
+(sd-executor),getdents64,High,1,1,FN,4
+30-systemd-envi,access,High,1,0,FN,4
+(ystemctl),getdents64,High,1,1,FN,4
+systemctl,access,High,1,1,FN,4
+run-parts,access,High,1,0,FN,4
+00-header,security_file_open,High,0,0,TN,4
+00-header,openat,High,0,0,TN,4
+uname,sched_process_exit,High,1,1,FN,4
+bc,security_file_open,High,1,1,FN,4
+bc,openat,High,1,1,FN,4
+bc,close,High,1,1,FN,4
+date,access,High,1,1,FN,4
+date,sched_process_exit,High,1,1,FN,4
+landscape-sysin,lstat,High,1,0,FN,4
+50-motd-news,security_file_open,High,0,0,TN,4
+50-motd-news,openat,High,0,0,TN,4
+50-motd-news,clone,High,0,0,TN,4
+50-motd-news,execve,High,0,0,TN,4
+50-motd-news,security_bprm_check,High,0,0,TN,4
+cat,sched_process_exit,High,1,1,FN,4
+90-updates-avai,security_file_open,High,0,0,TN,4
+90-updates-avai,openat,High,0,0,TN,4
+find,access,High,1,1,FN,4
+91-release-upgr,clone,High,0,0,TN,4
+91-release-upgr,dup2,High,0,0,TN,4
+91-release-upgr,execve,High,0,0,TN,4
+lsb_release,socket,High,0,0,TN,4
+lsb_release,connect,High,0,0,TN,4
+release-upgrade,security_file_open,High,0,0,TN,4
+release-upgrade,openat,High,0,0,TN,4
+date,stat,High,1,1,FN,4
+stat,access,High,1,1,FN,4
+expr,close,High,0,0,TN,4
+systemd-detect-,access,High,0,0,TN,4
+mktemp,security_file_open,High,1,1,FN,4
+mktemp,openat,High,1,1,FN,4
+mv,access,High,1,1,FN,4
+97-overlayroot,security_file_open,High,0,0,TN,4
+97-overlayroot,openat,High,0,0,TN,4
+ls,socket,High,1,1,FN,4
+ls,connect,High,1,1,FN,4
+uname,sched_process_exit,High,1,1,TP,4
+top,getdents64,High,1,1,FN,4
+sleep,access,High,1,1,FN,4
+gzip,close,High,1,1,FN,4
+tar,socket,High,1,1,FN,4
+tar,connect,High,1,1,FN,4
+bash,dup2,High,1,1,FN,4
+tsm,dup2,High,1,1,FN,4
+tsm,execve,High,1,1,FN,4
+tsm,security_bprm_check,High,1,1,FN,4
+sshd,security_inode_unlink,High,1,1,FN,3
+sshd,unlink,High,1,1,FN,3
+sshd,sched_process_exit,High,1,1,TP,3
+systemd,clone,High,0,0,TN,3
+ssm-agent-worke,security_file_open,High,0,0,TN,3
+ssm-agent-worke,openat,High,0,0,TN,3
+ssm-agent-worke,fstat,High,0,0,TN,3
+systemd,symlink,High,0,0,TN,3
+systemd-user-ru,socket,High,0,0,TN,3
+systemd-user-ru,connect,High,0,0,TN,3
+systemd,socket,High,0,0,TN,3
+systemd,connect,High,0,0,TN,3
+(systemd),access,High,0,0,TN,3
+systemd,connect,High,1,0,FN,3
+systemd,clone,High,1,0,FN,3
+systemd,getsockname,High,1,0,FN,3
+systemctl,cap_capable,High,1,1,FN,3
+sh,security_file_open,High,1,0,FN,3
+sh,openat,High,1,0,FN,3
+run-parts,security_file_open,High,1,0,FN,3
+run-parts,openat,High,1,0,FN,3
+run-parts,fstat,High,1,0,FN,3
+run-parts,close,High,1,0,FN,3
+run-parts,stat,High,1,0,FN,3
+run-parts,clone,High,1,0,FN,3
+run-parts,execve,High,1,0,FN,3
+00-header,clone,High,0,0,TN,3
+00-header,dup2,High,0,0,TN,3
+00-header,execve,High,0,0,TN,3
+00-header,security_bprm_check,High,0,0,TN,3
+10-help-text,security_file_open,High,0,0,TN,3
+10-help-text,openat,High,0,0,TN,3
+10-help-text,close,High,0,0,TN,3
+grep,sched_process_exit,High,1,1,FN,3
+cut,access,High,1,1,FN,3
+cut,sched_process_exit,High,1,1,FN,3
+50-landscape-sy,sched_process_exit,High,0,0,TN,3
+landscape-sysin,access,High,1,0,FN,3
+landscape-sysin,dup,High,1,0,FN,3
+landscape-sysin,clone,High,1,0,FN,3
+85-fwupd,security_file_open,High,0,0,TN,3
+85-fwupd,openat,High,0,0,TN,3
+85-fwupd,close,High,0,0,TN,3
+90-updates-avai,clone,High,0,0,TN,3
+90-updates-avai,execve,High,0,0,TN,3
+90-updates-avai,security_bprm_check,High,0,0,TN,3
+90-updates-avai,dup2,High,0,0,TN,3
+91-release-upgr,security_file_open,High,0,0,TN,3
+91-release-upgr,openat,High,0,0,TN,3
+id,sched_process_exit,High,1,1,FN,3
+release-upgrade,clone,High,0,0,TN,3
+release-upgrade,execve,High,0,0,TN,3
+release-upgrade,security_bprm_check,High,0,0,TN,3
+expr,fstat,High,0,0,TN,3
+92-unattended-u,security_file_open,High,0,0,TN,3
+92-unattended-u,openat,High,0,0,TN,3
+92-unattended-u,close,High,0,0,TN,3
+update-motd-una,security_file_open,High,0,0,TN,3
+update-motd-una,openat,High,0,0,TN,3
+update-motd-una,close,High,0,0,TN,3
+update-motd-una,stat,High,0,0,TN,3
+95-hwe-eol,security_file_open,High,0,0,TN,3
+95-hwe-eol,openat,High,0,0,TN,3
+95-hwe-eol,close,High,0,0,TN,3
+mktemp,fstat,High,1,1,FN,3
+hwe-support-sta,dup,High,0,0,TN,3
+hwe-support-sta,lstat,High,0,0,TN,3
+hwe-support-sta,security_bprm_check,High,0,0,TN,3
+97-overlayroot,clone,High,0,0,TN,3
+97-overlayroot,dup2,High,0,0,TN,3
+97-overlayroot,security_bprm_check,High,0,0,TN,3
+egrep,security_file_open,High,1,1,FN,3
+egrep,openat,High,1,1,FN,3
+egrep,close,High,1,1,FN,3
+sort,security_file_open,High,1,1,FN,3
+sort,openat,High,1,1,FN,3
+98-fsck-at-rebo,security_file_open,High,0,0,TN,3
+98-fsck-at-rebo,openat,High,0,0,TN,3
+98-fsck-at-rebo,close,High,0,0,TN,3
+update-motd-fsc,security_file_open,High,0,0,TN,3
+update-motd-fsc,openat,High,0,0,TN,3
+98-reboot-requi,security_file_open,High,0,0,TN,3
+98-reboot-requi,openat,High,0,0,TN,3
+98-reboot-requi,close,High,0,0,TN,3
+update-motd-reb,security_file_open,High,0,0,TN,3
+update-motd-reb,openat,High,0,0,TN,3
+update-motd-reb,close,High,0,0,TN,3
+update-motd-reb,stat,High,0,0,TN,3
+which,security_file_open,High,1,1,FN,3
+which,openat,High,1,1,FN,3
+which,close,High,1,1,FN,3
+crontab,access,High,1,1,FN,3
+crontab,socket,High,1,1,FN,3
+crontab,connect,High,1,1,FN,3
+w,access,High,1,1,FN,3
+lscpu,getdents64,High,1,1,FN,3
+gzip,fstat,High,1,1,FN,3
+(time-dir),socket,High,0,0,TN,2
+(time-dir),connect,High,0,0,TN,2
+(time-dir),dup2,High,0,0,TN,2
+(time-dir),execve,High,0,0,TN,2
+(time-dir),security_bprm_check,High,0,0,TN,2
+systemd,prctl,High,0,0,TN,2
+systemd-user-ru,sched_process_exit,High,0,0,FP,2
+snapd,socket,High,0,0,TN,2
+snapd,connect,High,0,0,TN,2
+snapd,getsockname,High,0,0,TN,2
+systemd-journal,clone,High,0,0,TN,2
+journal-offline,prctl,High,0,0,TN,2
+journal-offline,sched_process_exit,High,0,0,TN,2
+systemd-resolve,connect,High,0,0,TN,2
+systemd-logind,connect,High,0,0,TN,2
+(systemd),dup3,High,0,0,TN,2
+(sd-pam),prctl,High,0,0,TN,2
+(sd-pam),close,High,0,0,TN,2
+systemd,bpf,High,1,0,FN,2
+(sd-executor),security_file_open,High,1,1,FN,2
+(direxec),prctl,High,1,1,FN,2
+30-systemd-envi,cap_capable,High,1,0,FN,2
+30-systemd-envi,getdents64,High,1,0,FN,2
+(sd-executor),sched_process_exit,High,1,1,TP,2
+systemd,unlink,High,1,0,FN,2
+dbus-daemon,socket,High,0,0,TN,2
+dbus-daemon,connect,High,0,0,TN,2
+dbus-daemon,getdents64,High,0,0,TN,2
+(ystemctl),dup3,High,1,1,FN,2
+sh,fstat,High,1,0,FN,2
+sh,dup2,High,1,0,FN,2
+run-parts,getdents64,High,1,0,FN,2
+00-header,fstat,High,0,0,TN,2
+10-help-text,fstat,High,0,0,TN,2
+50-landscape-sy,fstat,High,0,0,TN,2
+landscape-sysin,connect,High,1,0,FN,2
+landscape-sysin,security_bprm_check,High,1,0,FN,2
+landscape-sysin,sched_process_exit,High,1,0,FN,2
+who,access,High,1,1,FN,2
+50-motd-news,fstat,High,0,0,TN,2
+50-motd-news,faccessat,High,0,0,TN,2
+head,access,High,1,1,FN,2
+tr,security_file_open,High,1,1,FN,2
+tr,openat,High,1,1,FN,2
+tr,fstat,High,1,1,FN,2
+85-fwupd,fstat,High,0,0,TN,2
+90-updates-avai,fstat,High,0,0,TN,2
+find,stat,High,1,1,FN,2
+find,sched_process_exit,High,1,1,FN,2
+91-release-upgr,fstat,High,0,0,TN,2
+lsb_release,access,High,0,0,TN,2
+lsb_release,sched_process_exit,High,0,0,TN,2
+release-upgrade,fstat,High,0,0,TN,2
+stat,lstat,High,1,1,FN,2
+stat,sched_process_exit,High,1,1,FN,2
+expr,security_file_open,High,0,0,TN,2
+expr,openat,High,0,0,TN,2
+92-unattended-u,fstat,High,0,0,TN,2
+92-unattended-u,security_bprm_check,High,0,0,TN,2
+update-motd-una,fstat,High,0,0,TN,2
+95-hwe-eol,fstat,High,0,0,TN,2
+95-hwe-eol,security_bprm_check,High,0,0,TN,2
+update-motd-hwe,fstat,High,0,0,TN,2
+dirname,access,High,1,1,FN,2
+hwe-support-sta,socket,High,0,0,TN,2
+hwe-support-sta,connect,High,0,0,TN,2
+hwe-support-sta,clone,High,0,0,TN,2
+hwe-support-sta,dup2,High,0,0,TN,2
+97-overlayroot,fstat,High,0,0,TN,2
+97-overlayroot,execve,High,0,0,TN,2
+egrep,fstat,High,1,1,FN,2
+egrep,stat,High,1,1,FN,2
+97-overlayroot,sched_process_exit,High,0,0,TN,2
+98-fsck-at-rebo,fstat,High,0,0,TN,2
+98-fsck-at-rebo,security_bprm_check,High,0,0,TN,2
+update-motd-fsc,fstat,High,0,0,TN,2
+98-reboot-requi,fstat,High,0,0,TN,2
+98-reboot-requi,security_bprm_check,High,0,0,TN,2
+update-motd-reb,fstat,High,0,0,TN,2
+wc,access,High,1,1,FN,2
+wc,sched_process_exit,High,1,1,TP,2
+passwd,cap_capable,High,1,1,FN,2
+awk,access,High,1,1,FN,2
+awk,dup2,High,1,1,FN,2
+awk,sched_process_exit,High,1,1,TP,2
+which,fstat,High,1,1,FN,2
+ls,access,High,1,1,FN,2
+crontab,stat,High,1,1,FN,2
+w,getdents64,High,1,1,FN,2
+w,socket,High,1,1,FN,2
+w,connect,High,1,1,FN,2
+whoami,socket,High,1,1,FN,2
+whoami,connect,High,1,1,FN,2
+sleep,sched_process_exit,High,1,1,TP,2
+bash,getdents64,High,1,1,FN,2
+mkdir,access,High,1,1,FN,2
+tar,access,High,1,1,FN,2
+tar,dup,High,1,1,FN,2
+gzip,security_file_open,High,1,1,FN,2
+gzip,openat,High,1,1,FN,2
+nohup,security_bprm_check,High,1,1,FN,2
+docker,clone,High,0,0,TN,1
+systemd,security_inode_unlink,High,1,0,FN,1
+systemd,unlink,High,1,0,TP,1
+systemd,sched_process_exit,High,1,0,TP,1
+(sd-pam),sched_process_exit,High,1,1,TP,1
+systemd-user-ru,umount,High,0,0,TN,1
+containerd-shim,close,High,0,0,TN,1
+ssm-agent-worke,stat,High,0,0,TN,1
+ssm-agent-worke,clone,High,0,0,TN,1
+packagekitd,close,High,0,0,TN,1
+gmain,sched_process_exit,High,0,0,TN,1
+gdbus,sched_process_exit,High,0,0,TN,1
+packagekitd,sched_process_exit,High,0,0,TN,1
+sshd,setreuid,High,1,1,FN,1
+systemd-logind,bind,High,0,0,TN,1
+systemd-user-ru,getsockname,High,0,0,TN,1
+systemd-user-ru,lstat,High,0,0,TN,1
+systemd-user-ru,mount,High,0,0,TN,1
+(systemd),dup2,High,0,0,TN,1
+(systemd),bind,High,0,0,TN,1
+(systemd),lstat,High,0,0,TN,1
+(systemd),clone,High,0,0,TN,1
+(sd-pam),security_file_open,High,0,0,TN,1
+(sd-pam),openat,High,0,0,TN,1
+(sd-pam),fstat,High,0,0,TN,1
+(sd-pam),prctl,High,1,1,FN,1
+(systemd),prctl,High,1,0,FN,1
+(systemd),execve,High,1,0,FN,1
+(systemd),security_bprm_check,High,1,0,FN,1
+systemd,memfd_create,High,1,0,FN,1
+(sd-executor),memfd_create,High,1,1,FN,1
+(sd-executor),stat,High,1,1,FN,1
+(sd-executor),clone,High,1,1,FN,1
+(direxec),dup2,High,1,1,FN,1
+(direxec),close,High,1,1,FN,1
+(direxec),execve,High,1,1,FN,1
+(direxec),security_bprm_check,High,1,1,FN,1
+30-systemd-envi,sched_process_exit,High,1,0,TP,1
+systemd,symlink,High,1,0,FN,1
+(ystemctl),socket,High,1,1,FN,1
+(ystemctl),connect,High,1,1,FN,1
+(ystemctl),dup2,High,1,1,FN,1
+(ystemctl),execve,High,1,1,FN,1
+(ystemctl),security_bprm_check,High,1,1,FN,1
+systemctl,socket,High,1,1,FN,1
+systemctl,connect,High,1,1,FN,1
+systemd,accept4,High,1,0,FN,1
+systemctl,getsockname,High,1,1,FN,1
+systemctl,sched_process_exit,High,1,1,TP,1
+systemd-logind,mknod,High,0,0,TN,1
+sh,access,High,1,0,FN,1
+sh,clone,High,1,0,FN,1
+sh,execve,High,1,0,FN,1
+sh,security_bprm_check,High,1,0,FN,1
+env,access,High,1,0,FN,1
+env,security_bprm_check,High,1,0,FN,1
+00-header,access,High,0,0,TN,1
+00-header,faccessat,High,0,0,TN,1
+00-header,sched_process_exit,High,0,0,TN,1
+10-help-text,access,High,0,0,TN,1
+10-help-text,sched_process_exit,High,0,0,TN,1
+50-landscape-sy,access,High,0,0,TN,1
+bc,access,High,1,1,FN,1
+bc,sched_process_exit,High,1,1,FN,1
+who,sched_process_exit,High,1,1,FN,1
+50-motd-news,access,High,0,0,TN,1
+tr,access,High,1,1,FN,1
+head,sched_process_exit,High,1,1,FN,1
+tr,sched_process_exit,High,1,1,FN,1
+50-motd-news,sched_process_exit,High,0,0,TN,1
+85-fwupd,access,High,0,0,TN,1
+85-fwupd,stat,High,0,0,TN,1
+85-fwupd,sched_process_exit,High,0,0,TN,1
+90-updates-avai,access,High,0,0,TN,1
+90-updates-avai,faccessat,High,0,0,TN,1
+90-updates-avai,sched_process_exit,High,0,0,TN,1
+91-release-upgr,access,High,0,0,TN,1
+91-release-upgr,sched_process_exit,High,0,0,TN,1
+91-release-upgr,faccessat,High,0,0,TN,1
+release-upgrade,access,High,0,0,TN,1
+expr,access,High,0,0,TN,1
+expr,sched_process_exit,High,0,0,TN,1
+release-upgrade,sched_process_exit,High,0,0,TN,1
+92-unattended-u,access,High,0,0,TN,1
+92-unattended-u,faccessat,High,0,0,TN,1
+92-unattended-u,execve,High,0,0,TN,1
+update-motd-una,access,High,0,0,TN,1
+update-motd-una,sched_process_exit,High,0,0,TN,1
+95-hwe-eol,access,High,0,0,TN,1
+95-hwe-eol,faccessat,High,0,0,TN,1
+95-hwe-eol,execve,High,0,0,TN,1
+update-motd-hwe,access,High,0,0,TN,1
+systemd-detect-,sched_process_exit,High,0,0,TN,1
+find,cap_capable,High,1,1,FN,1
+dirname,sched_process_exit,High,1,1,FN,1
+mktemp,access,High,1,1,FN,1
+mktemp,sched_process_exit,High,1,1,FN,1
+hwe-support-sta,access,High,0,0,TN,1
+hwe-support-sta,sched_process_exit,High,0,0,TN,1
+mv,stat,High,1,1,FN,1
+mv,lstat,High,1,1,FN,1
+mv,sched_process_exit,High,1,1,FN,1
+rm,sched_process_exit,High,1,1,FN,1
+update-motd-hwe,sched_process_exit,High,0,0,TN,1
+97-overlayroot,access,High,0,0,TN,1
+egrep,access,High,1,1,FN,1
+egrep,security_bprm_check,High,1,1,FN,1
+sort,access,High,1,1,FN,1
+sort,sched_process_exit,High,1,1,FN,1
+98-fsck-at-rebo,access,High,0,0,TN,1
+98-fsck-at-rebo,faccessat,High,0,0,TN,1
+98-fsck-at-rebo,execve,High,0,0,TN,1
+update-motd-fsc,access,High,0,0,TN,1
+awk,access,High,0,0,TN,1
+awk,sched_process_exit,High,0,0,TN,1
+update-motd-fsc,sched_process_exit,High,0,0,TN,1
+98-reboot-requi,access,High,0,0,TN,1
+98-reboot-requi,faccessat,High,0,0,TN,1
+98-reboot-requi,execve,High,0,0,TN,1
+update-motd-reb,access,High,0,0,TN,1
+update-motd-reb,sched_process_exit,High,0,0,TN,1
+run-parts,sched_process_exit,High,0,0,TN,1
+sh,sched_process_exit,High,1,0,FN,1
+sshd,setuid,High,1,1,FN,1
+head,sched_process_exit,High,1,1,TP,1
+free,access,High,1,1,FN,1
+free,sched_process_exit,High,1,1,TP,1
+which,access,High,1,1,FN,1
+which,faccessat,High,1,1,FN,1
+which,sched_process_exit,High,1,1,TP,1
+ls,lstat,High,1,1,FN,1
+ls,sched_process_exit,High,1,1,TP,1
+crontab,sched_process_exit,High,1,1,TP,1
+w,sched_process_exit,High,1,1,TP,1
+top,access,High,1,1,FN,1
+top,sched_process_exit,High,1,1,TP,1
+lscpu,access,High,1,1,FN,1
+sftp-server,close,High,1,1,FN,1
+sftp-server,sched_process_exit,High,1,1,TP,1
+whoami,access,High,1,1,FN,1
+sshd,sched_process_exit,High,1,1,FN,1
+whoami,sched_process_exit,High,1,1,TP,1
+base64,access,High,1,1,FN,1
+base64,sched_process_exit,High,1,1,TP,1
+mkdir,sched_process_exit,High,1,1,TP,1
+mv,sched_process_exit,High,1,1,TP,1
+tar,clone,High,1,1,FN,1
+tar,stat,High,1,1,FN,1
+tar,security_bprm_check,High,1,1,FN,1
+gzip,access,High,1,1,FN,1
+gzip,sched_process_exit,High,1,1,TP,1
+tar,sched_process_exit,High,1,1,TP,1
+nohup,access,High,1,1,FN,1
+nohup,execve,High,1,1,FN,1
+readlink,access,High,1,1,FN,1
+readlink,sched_process_exit,High,1,1,TP,1
+dirname,sched_process_exit,High,1,1,TP,1
+thread-pool-4,prctl,High,1,1,FN,1
+thread-pool-5,prctl,High,1,1,FN,1
+thread-pool-3,prctl,High,1,1,FN,1
+thread-pool-6,prctl,High,1,1,FN,1
+thread-pool-2,prctl,High,1,1,FN,1
+thread-pool-7,prctl,High,1,1,FN,1
+thread-pool-1,prctl,High,1,1,FN,1
+thread-pool-8,prctl,High,1,1,FN,1
+thread-pool-9,prctl,High,1,1,FN,1
+thread-pool-10,prctl,High,1,1,FN,1
+thread-pool-11,prctl,High,1,1,FN,1
+thread-pool-12,prctl,High,1,1,FN,1
+thread-pool-13,prctl,High,1,1,FN,1
+thread-pool-14,prctl,High,1,1,FN,1
+thread-pool-15,prctl,High,1,1,FN,1
+thread-pool-16,prctl,High,1,1,FN,1
+thread-pool-0,prctl,High,1,1,FN,1
+thread-pool-17,prctl,High,1,1,FN,1
+thread-pool-18,prctl,High,1,1,FN,1
+thread-pool-19,prctl,High,1,1,FN,1
+thread-pool-20,prctl,High,1,1,FN,1
+thread-pool-21,prctl,High,1,1,FN,1
+thread-pool-22,prctl,High,1,1,FN,1
+thread-pool-23,prctl,High,1,1,FN,1
+thread-pool-24,prctl,High,1,1,FN,1
+thread-pool-25,prctl,High,1,1,FN,1
+thread-pool-26,prctl,High,1,1,FN,1
+thread-pool-27,prctl,High,1,1,FN,1
+thread-pool-28,prctl,High,1,1,FN,1
+thread-pool-29,prctl,High,1,1,FN,1
+thread-pool-30,prctl,High,1,1,FN,1
+thread-pool-31,prctl,High,1,1,FN,1
+thread-pool-32,prctl,High,1,1,FN,1
+thread-pool-33,prctl,High,1,1,FN,1
+thread-pool-34,prctl,High,1,1,FN,1
+thread-pool-35,prctl,High,1,1,FN,1
+thread-pool-36,prctl,High,1,1,FN,1
+thread-pool-37,prctl,High,1,1,FN,1
+thread-pool-38,prctl,High,1,1,FN,1
+thread-pool-43,prctl,High,1,1,FN,1
+thread-pool-42,prctl,High,1,1,FN,1
+thread-pool-44,prctl,High,1,1,FN,1
+thread-pool-45,prctl,High,1,1,FN,1
+thread-pool-41,prctl,High,1,1,FN,1
+thread-pool-46,prctl,High,1,1,FN,1
+thread-pool-40,prctl,High,1,1,FN,1
+thread-pool-47,prctl,High,1,1,FN,1
+thread-pool-48,prctl,High,1,1,FN,1
+thread-pool-49,prctl,High,1,1,FN,1
+thread-pool-50,prctl,High,1,1,FN,1
+thread-pool-51,prctl,High,1,1,FN,1
+thread-pool-52,prctl,High,1,1,FN,1
+thread-pool-53,prctl,High,1,1,FN,1
+thread-pool-54,prctl,High,1,1,FN,1
+thread-pool-55,prctl,High,1,1,FN,1
+thread-pool-39,prctl,High,1,1,FN,1
+thread-pool-56,prctl,High,1,1,FN,1
+thread-pool-57,prctl,High,1,1,FN,1
+thread-pool-58,prctl,High,1,1,FN,1
+thread-pool-59,prctl,High,1,1,FN,1
+thread-pool-60,prctl,High,1,1,FN,1
+thread-pool-61,prctl,High,1,1,FN,1
+thread-pool-62,prctl,High,1,1,FN,1
+thread-pool-63,prctl,High,1,1,FN,1
+thread-pool-64,prctl,High,1,1,FN,1
+thread-pool-65,prctl,High,1,1,FN,1
+thread-pool-66,prctl,High,1,1,FN,1
+thread-pool-67,prctl,High,1,1,FN,1
+thread-pool-68,prctl,High,1,1,FN,1
+thread-pool-69,prctl,High,1,1,FN,1
+thread-pool-70,prctl,High,1,1,FN,1
+thread-pool-71,prctl,High,1,1,FN,1
+thread-pool-72,prctl,High,1,1,FN,1
+thread-pool-73,prctl,High,1,1,FN,1
+thread-pool-74,prctl,High,1,1,FN,1
+thread-pool-75,prctl,High,1,1,FN,1
+thread-pool-76,prctl,High,1,1,FN,1
+thread-pool-77,prctl,High,1,1,FN,1
+thread-pool-78,prctl,High,1,1,FN,1
+thread-pool-79,prctl,High,1,1,FN,1
+thread-pool-80,prctl,High,1,1,FN,1
+thread-pool-81,prctl,High,1,1,FN,1
+thread-pool-82,prctl,High,1,1,FN,1
+thread-pool-83,prctl,High,1,1,FN,1
+thread-pool-84,prctl,High,1,1,FN,1
+thread-pool-85,prctl,High,1,1,FN,1
+thread-pool-86,prctl,High,1,1,FN,1
+thread-pool-87,prctl,High,1,1,FN,1
+thread-pool-88,prctl,High,1,1,FN,1
+thread-pool-89,prctl,High,1,1,FN,1
+thread-pool-90,prctl,High,1,1,FN,1
+thread-pool-91,prctl,High,1,1,FN,1
+thread-pool-92,prctl,High,1,1,FN,1
+thread-pool-93,prctl,High,1,1,FN,1
+thread-pool-94,prctl,High,1,1,FN,1
+thread-pool-95,prctl,High,1,1,FN,1
+thread-pool-96,prctl,High,1,1,FN,1
+thread-pool-97,prctl,High,1,1,FN,1
+thread-pool-98,prctl,High,1,1,FN,1
+thread-pool-99,prctl,High,1,1,FN,1
+thread-pool-100,prctl,High,1,1,FN,1
+thread-pool-101,prctl,High,1,1,FN,1
+thread-pool-106,prctl,High,1,1,FN,1
+thread-pool-105,prctl,High,1,1,FN,1
+thread-pool-107,prctl,High,1,1,FN,1
+thread-pool-108,prctl,High,1,1,FN,1
+thread-pool-104,prctl,High,1,1,FN,1
+thread-pool-109,prctl,High,1,1,FN,1
+thread-pool-110,prctl,High,1,1,FN,1
+thread-pool-103,prctl,High,1,1,FN,1
+thread-pool-111,prctl,High,1,1,FN,1
+thread-pool-112,prctl,High,1,1,FN,1
+thread-pool-113,prctl,High,1,1,FN,1
+thread-pool-114,prctl,High,1,1,FN,1
+thread-pool-115,prctl,High,1,1,FN,1
+thread-pool-116,prctl,High,1,1,FN,1
+thread-pool-117,prctl,High,1,1,FN,1
+thread-pool-118,prctl,High,1,1,FN,1
+thread-pool-102,prctl,High,1,1,FN,1
+thread-pool-119,prctl,High,1,1,FN,1
+thread-pool-120,prctl,High,1,1,FN,1
+thread-pool-121,prctl,High,1,1,FN,1
+thread-pool-122,prctl,High,1,1,FN,1
+thread-pool-123,prctl,High,1,1,FN,1
+thread-pool-124,prctl,High,1,1,FN,1
+thread-pool-125,prctl,High,1,1,FN,1
+thread-pool-126,prctl,High,1,1,FN,1
+thread-pool-127,prctl,High,1,1,FN,1
+thread-pool-128,prctl,High,1,1,FN,1
+thread-pool-129,prctl,High,1,1,FN,1
+thread-pool-130,prctl,High,1,1,FN,1
+thread-pool-131,prctl,High,1,1,FN,1
+thread-pool-132,prctl,High,1,1,FN,1
+thread-pool-133,prctl,High,1,1,FN,1
+thread-pool-134,prctl,High,1,1,FN,1
+thread-pool-135,prctl,High,1,1,FN,1
+thread-pool-136,prctl,High,1,1,FN,1
+thread-pool-137,prctl,High,1,1,FN,1
+thread-pool-138,prctl,High,1,1,FN,1
+thread-pool-139,prctl,High,1,1,FN,1
+thread-pool-140,prctl,High,1,1,FN,1
+thread-pool-141,prctl,High,1,1,FN,1
+thread-pool-142,prctl,High,1,1,FN,1
+thread-pool-143,prctl,High,1,1,FN,1
+thread-pool-144,prctl,High,1,1,FN,1
+thread-pool-145,prctl,High,1,1,FN,1
+thread-pool-146,prctl,High,1,1,FN,1
+thread-pool-147,prctl,High,1,1,FN,1
+thread-pool-148,prctl,High,1,1,FN,1
+thread-pool-149,prctl,High,1,1,FN,1
+tsm,unlink,High,1,1,FN,1
+tsm,connect,Medium or High,1,1,TP,144801
+tsm,socket,Medium or High,1,1,TP,2400
+ps,openat,Medium or High,0,0,TN,2013
+ps,security_file_open,Medium or High,0,0,TN,1977
+ps,close,Medium or High,0,0,TN,1971
+tsm,close,Medium or High,1,1,FN,1642
+landscape-sysin,stat,Medium or High,1,0,FN,1495
+landscape-sysin,fstat,Medium or High,1,0,FN,1316
+landscape-sysin,close,Medium or High,1,0,FN,925
+landscape-sysin,openat,Medium or High,1,0,FN,881
+landscape-sysin,security_file_open,Medium or High,1,0,FN,878
+sshd,close,Medium or High,1,0,FN,852
+systemd,stat,Medium or High,1,0,TP,764
+systemd,close,Medium or High,1,0,FN,626
+systemd,openat,Medium or High,1,0,FN,613
+systemd,fstat,Medium or High,1,0,FN,604
+ps,stat,Medium or High,0,0,TN,589
+hwe-support-sta,stat,Medium or High,0,0,TN,583
+sshd,openat,Medium or High,1,0,FN,547
+sshd,security_file_open,Medium or High,1,0,FN,541
+sshd,fstat,Medium or High,1,0,FN,541
+systemd,close,Medium or High,0,0,TN,491
+lsb_release,stat,Medium or High,0,0,TN,484
+systemd,openat,Medium or High,0,0,TN,456
+systemd,stat,Medium or High,1,0,FN,405
+sshd,close,Medium or High,1,1,FN,400
+systemd,fstat,Medium or High,0,0,TN,399
+systemd-journal,openat,Medium or High,0,0,TN,359
+systemd-journal,cap_capable,Medium or High,0,0,TN,310
+hwe-support-sta,fstat,Medium or High,0,0,TN,293
+w,openat,Medium or High,1,1,FN,282
+w,close,Medium or High,1,1,FN,278
+w,security_file_open,Medium or High,1,1,FN,276
+lsb_release,fstat,Medium or High,0,0,TN,274
+systemd,security_file_open,Medium or High,0,0,TN,271
+systemd,security_file_open,Medium or High,1,0,TP,229
+hwe-support-sta,close,Medium or High,0,0,TN,223
+systemd-journal,close,Medium or High,0,0,TN,217
+systemd-journal,security_file_open,Medium or High,0,0,TN,213
+hwe-support-sta,openat,Medium or High,0,0,TN,206
+apt-config,close,Medium or High,0,0,TN,205
+hwe-support-sta,security_file_open,Medium or High,0,0,TN,204
+grep,openat,Medium or High,1,1,FN,201
+systemd-journal,fstat,Medium or High,0,0,TN,198
+ps,fstat,Medium or High,0,0,TN,198
+apt-config,security_file_open,Medium or High,0,0,TN,195
+apt-config,openat,Medium or High,0,0,TN,195
+grep,fstat,Medium or High,1,1,FN,180
+grep,close,Medium or High,1,1,FN,175
+(time-dir),close,Medium or High,0,0,TN,174
+lsb_release,close,Medium or High,0,0,TN,172
+(systemd),close,Medium or High,0,0,TN,168
+lsb_release,openat,Medium or High,0,0,TN,166
+lsb_release,security_file_open,Medium or High,0,0,TN,162
+grep,security_file_open,Medium or High,1,1,FN,159
+sshd,socket,Medium or High,1,0,TP,157
+tsm,clone,Medium or High,1,1,TP,154
+passwd,openat,Medium or High,1,1,FN,134
+sh,close,Medium or High,1,1,TP,133
+systemd,openat,Medium or High,1,0,TP,132
+rm,close,Medium or High,1,1,FN,131
+sh,stat,Medium or High,1,1,TP,128
+passwd,close,Medium or High,1,1,FN,128
+systemd,stat,Medium or High,0,0,TN,124
+cat,close,Medium or High,1,1,FN,124
+passwd,fstat,Medium or High,1,1,FN,124
+passwd,security_file_open,Medium or High,1,1,FN,122
+apt-config,fstat,Medium or High,0,0,TN,120
+cat,fstat,Medium or High,1,1,FN,115
+w,stat,Medium or High,1,1,FN,115
+landscape-sysin,getdents64,Medium or High,1,0,FN,113
+cat,openat,Medium or High,1,1,FN,113
+uname,close,Medium or High,1,1,FN,112
+systemd-user-ru,openat,Medium or High,0,0,TN,110
+rm,security_file_open,Medium or High,1,1,FN,110
+rm,openat,Medium or High,1,1,FN,110
+rm,fstat,Medium or High,1,1,FN,110
+systemd-user-ru,cap_capable,Medium or High,0,0,FP,107
+cat,security_file_open,Medium or High,1,1,FN,106
+uname,fstat,Medium or High,1,1,FN,104
+uname,security_file_open,Medium or High,1,1,FN,96
+uname,openat,Medium or High,1,1,FN,96
+bash,stat,Medium or High,1,1,FN,94
+systemd-user-ru,close,Medium or High,0,0,TN,93
+sshd,cap_capable,Medium or High,1,0,FN,92
+systemd-user-ru,fstat,Medium or High,0,0,TN,90
+systemd-user-ru,security_file_open,Medium or High,0,0,TN,89
+systemd,lstat,Medium or High,1,0,TP,86
+(time-dir),prctl,Medium or High,0,0,TN,86
+top,openat,Medium or High,1,1,FN,84
+tar,close,Medium or High,1,1,FN,81
+sshd,cap_capable,Medium or High,1,1,TP,78
+sleep,close,Medium or High,1,1,FN,76
+(systemd),openat,Medium or High,0,0,TN,75
+tar,openat,Medium or High,1,1,FN,75
+30-systemd-envi,openat,Medium or High,1,0,FN,74
+sleep,security_file_open,Medium or High,1,1,FN,72
+sleep,openat,Medium or High,1,1,FN,72
+sleep,fstat,Medium or High,1,1,FN,72
+apt-config,stat,Medium or High,0,0,TN,70
+tar,security_file_open,Medium or High,1,1,FN,69
+sshd,connect,Medium or High,1,0,FN,68
+systemd,getdents64,Medium or High,0,0,FP,67
+systemd,getdents64,Medium or High,0,0,TN,67
+dpkg,openat,Medium or High,0,0,TN,64
+sshd,getsockname,Medium or High,1,0,FN,62
+sshd,stat,Medium or High,1,0,FN,62
+update-motd-hwe,close,Medium or High,0,0,TN,62
+(systemd),security_file_open,Medium or High,0,0,TN,61
+(systemd),fstat,Medium or High,0,0,TN,58
+dpkg,security_file_open,Medium or High,0,0,TN,58
+dpkg,fstat,Medium or High,0,0,TN,58
+dpkg,close,Medium or High,0,0,TN,58
+30-systemd-envi,close,Medium or High,1,0,FN,55
+update-motd-hwe,stat,Medium or High,0,0,TN,55
+30-systemd-envi,fstat,Medium or High,1,0,FN,53
+lscpu,openat,Medium or High,1,1,FN,50
+systemctl,openat,Medium or High,1,1,FN,49
+systemd-detect-,openat,Medium or High,0,0,TN,49
+wc,openat,Medium or High,1,1,FN,48
+awk,fstat,Medium or High,1,1,FN,48
+systemd,lstat,Medium or High,0,0,TN,47
+systemd-logind,close,Medium or High,0,0,TN,47
+sshd,connect,Medium or High,1,0,TP,47
+bash,security_file_open,Medium or High,1,1,FN,47
+bash,openat,Medium or High,1,1,FN,47
+hwe-support-sta,getdents64,Medium or High,0,0,TN,45
+bash,close,Medium or High,1,1,FN,45
+w,fstat,Medium or High,1,1,FN,45
+systemd,close,Medium or High,1,0,TP,44
+systemd,access,Medium or High,1,0,FN,44
+(sd-executor),openat,Medium or High,1,1,FN,44
+top,close,Medium or High,1,1,FN,44
+bash,fstat,Medium or High,1,1,FN,43
+lscpu,security_file_open,Medium or High,1,1,FN,43
+(systemd),prctl,Medium or High,0,0,TN,42
+lsb_release,getdents64,Medium or High,0,0,TN,42
+wc,close,Medium or High,1,1,FN,42
+top,security_file_open,Medium or High,1,1,FN,42
+sshd,getdents64,Medium or High,1,0,TP,41
+sshd,getdents64,Medium or High,1,0,FN,41
+systemd,getdents64,Medium or High,1,0,TP,41
+30-systemd-envi,security_file_open,Medium or High,1,0,FN,41
+(ystemctl),prctl,Medium or High,1,1,FN,41
+tsm,stat,Medium or High,1,1,FN,41
+mv,close,Medium or High,1,1,FN,40
+awk,security_file_open,Medium or High,1,1,FN,40
+awk,openat,Medium or High,1,1,FN,40
+awk,close,Medium or High,1,1,FN,40
+top,fstat,Medium or High,1,1,FN,40
+lscpu,close,Medium or High,1,1,FN,40
+systemd-detect-,security_file_open,Medium or High,0,0,TN,39
+systemd-detect-,fstat,Medium or High,0,0,TN,39
+systemd-detect-,close,Medium or High,0,0,TN,39
+sh,security_file_open,Medium or High,1,1,TP,39
+sh,openat,Medium or High,1,1,FN,39
+free,openat,Medium or High,1,1,FN,39
+sshd,dup2,Medium or High,1,1,TP,38
+sshd,security_file_open,Medium or High,1,1,FN,38
+sshd,openat,Medium or High,1,1,FN,38
+sshd,fstat,Medium or High,1,1,FN,38
+sshd,getdents64,Medium or High,1,1,TP,38
+sshd,getdents64,Medium or High,1,1,FN,38
+sshd,stat,Medium or High,1,1,TP,38
+sh,fstat,Medium or High,1,1,TP,38
+wc,fstat,Medium or High,1,1,FN,38
+systemd-journal,kill,Medium or High,0,0,FP,37
+cron,stat,Medium or High,0,0,TN,36
+date,fstat,Medium or High,1,1,FN,36
+date,close,Medium or High,1,1,FN,36
+sh,clone,Medium or High,1,1,TP,36
+wc,security_file_open,Medium or High,1,1,FN,36
+systemd-logind,security_file_open,Medium or High,0,0,TN,35
+systemd-logind,openat,Medium or High,0,0,TN,35
+sshd,dup2,Medium or High,1,0,FN,35
+sh,dup2,Medium or High,1,1,TP,35
+ls,close,Medium or High,1,1,FN,35
+systemd,accept4,Medium or High,0,0,TN,34
+systemd,cap_capable,Medium or High,0,0,TN,34
+(sd-executor),close,Medium or High,1,1,FN,34
+mv,security_file_open,Medium or High,1,1,FN,34
+mv,openat,Medium or High,1,1,FN,34
+mv,fstat,Medium or High,1,1,FN,34
+sh,security_bprm_check,Medium or High,1,1,TP,34
+bash,access,Medium or High,1,1,FN,34
+free,close,Medium or High,1,1,FN,34
+systemd,lstat,Medium or High,0,0,FP,33
+systemd-logind,fstat,Medium or High,0,0,TN,33
+(systemd),cap_capable,Medium or High,0,0,TN,33
+systemctl,fstat,Medium or High,1,1,FN,33
+systemctl,close,Medium or High,1,1,FN,33
+sh,execve,Medium or High,1,1,TP,33
+free,security_file_open,Medium or High,1,1,FN,33
+(time-dir),openat,Medium or High,0,0,TN,32
+(ystemctl),openat,Medium or High,1,1,FN,32
+systemctl,security_file_open,Medium or High,1,1,FN,32
+find,close,Medium or High,1,1,FN,32
+free,fstat,Medium or High,1,1,FN,32
+ls,openat,Medium or High,1,1,FN,32
+top,stat,Medium or High,1,1,FN,32
+(ystemctl),close,Medium or High,1,1,FN,31
+cut,close,Medium or High,1,1,FN,31
+ls,fstat,Medium or High,1,1,FN,31
+lscpu,fstat,Medium or High,1,1,FN,31
+tar,fstat,Medium or High,1,1,FN,31
+systemd-journal,kill,Medium or High,0,0,TN,30
+amazon-ssm-agen,close,Medium or High,0,0,TN,30
+apt-config,getdents64,Medium or High,0,0,TN,30
+50-landscape-sy,close,Medium or High,0,0,TN,29
+ls,security_file_open,Medium or High,1,1,FN,29
+tsm,security_file_open,Medium or High,1,1,FN,29
+date,security_file_open,Medium or High,1,1,FN,28
+date,openat,Medium or High,1,1,FN,28
+update-motd-fsc,close,Medium or High,0,0,TN,28
+tsm,fstat,Medium or High,1,1,FN,28
+(sd-executor),fstat,Medium or High,1,1,FN,27
+cut,fstat,Medium or High,1,1,FN,27
+id,close,Medium or High,1,1,FN,27
+update-motd-fsc,stat,Medium or High,0,0,TN,27
+head,openat,Medium or High,1,1,FN,26
+head,close,Medium or High,1,1,FN,26
+crontab,openat,Medium or High,1,1,FN,26
+whoami,close,Medium or High,1,1,FN,26
+who,openat,Medium or High,1,1,FN,25
+50-motd-news,close,Medium or High,0,0,TN,25
+crontab,close,Medium or High,1,1,FN,25
+mkdir,close,Medium or High,1,1,FN,25
+dbus-daemon,close,Medium or High,0,0,TN,24
+id,fstat,Medium or High,1,1,FN,24
+dirname,close,Medium or High,1,1,FN,24
+crontab,fstat,Medium or High,1,1,FN,24
+sshd,bind,Medium or High,1,0,FN,23
+cut,security_file_open,Medium or High,1,1,FN,23
+cut,openat,Medium or High,1,1,FN,23
+find,fstat,Medium or High,1,1,FN,23
+crontab,security_file_open,Medium or High,1,1,FN,23
+whoami,fstat,Medium or High,1,1,FN,23
+mkdir,security_file_open,Medium or High,1,1,FN,23
+mkdir,openat,Medium or High,1,1,FN,23
+mkdir,fstat,Medium or High,1,1,FN,23
+systemd-resolve,fstat,Medium or High,0,0,FP,22
+head,fstat,Medium or High,1,1,FN,22
+find,security_file_open,Medium or High,1,1,FN,22
+find,openat,Medium or High,1,1,FN,22
+dirname,fstat,Medium or High,1,1,FN,22
+whoami,security_file_open,Medium or High,1,1,FN,22
+whoami,openat,Medium or High,1,1,FN,22
+tsm,openat,Medium or High,1,1,FN,22
+systemd-logind,lstat,Medium or High,0,0,TN,21
+who,close,Medium or High,1,1,FN,21
+id,security_file_open,Medium or High,1,1,FN,21
+id,openat,Medium or High,1,1,FN,21
+release-upgrade,close,Medium or High,0,0,TN,21
+base64,close,Medium or High,1,1,FN,21
+systemd-logind,fchmod,Medium or High,0,0,TN,20
+sshd,cap_capable,Medium or High,1,0,TP,20
+(time-dir),security_file_open,Medium or High,0,0,TN,20
+systemd-user-ru,unlinkat,Medium or High,0,0,TN,20
+00-header,close,Medium or High,0,0,TN,20
+head,security_file_open,Medium or High,1,1,FN,20
+dirname,security_file_open,Medium or High,1,1,FN,20
+dirname,openat,Medium or High,1,1,FN,20
+sshd,getsockname,Medium or High,1,1,TP,20
+base64,fstat,Medium or High,1,1,FN,20
+readlink,close,Medium or High,1,1,FN,20
+systemd,fstat,Medium or High,1,0,TP,19
+systemd,access,Medium or High,1,0,TP,19
+systemd,socket,Medium or High,1,0,TP,19
+who,security_file_open,Medium or High,1,1,FN,19
+who,fstat,Medium or High,1,1,FN,19
+91-release-upgr,close,Medium or High,0,0,TN,19
+sshd,clone,Medium or High,1,1,TP,19
+sshd,dup2,Medium or High,1,1,FN,19
+sshd,execve,Medium or High,1,1,FN,19
+sshd,security_bprm_check,Medium or High,1,1,FN,19
+sh,access,Medium or High,1,1,TP,19
+sh,sched_process_exit,Medium or High,1,1,TP,19
+readlink,fstat,Medium or High,1,1,FN,19
+sshd,access,Medium or High,1,0,FN,18
+amazon-ssm-agen,dup2,Medium or High,0,0,FP,18
+env,security_file_open,Medium or High,1,0,FN,18
+env,openat,Medium or High,1,0,FN,18
+env,fstat,Medium or High,1,0,FN,18
+env,close,Medium or High,1,0,FN,18
+run-parts,security_bprm_check,Medium or High,0,0,FP,18
+stat,close,Medium or High,1,1,FN,18
+base64,security_file_open,Medium or High,1,1,FN,18
+base64,openat,Medium or High,1,1,FN,18
+nohup,security_file_open,Medium or High,1,1,FN,18
+nohup,openat,Medium or High,1,1,FN,18
+nohup,fstat,Medium or High,1,1,FN,18
+nohup,close,Medium or High,1,1,FN,18
+readlink,security_file_open,Medium or High,1,1,FN,18
+readlink,openat,Medium or High,1,1,FN,18
+systemd-resolve,close,Medium or High,0,0,FP,17
+dbus-daemon,openat,Medium or High,0,0,TN,17
+50-motd-news,stat,Medium or High,0,0,TN,16
+release-upgrade,stat,Medium or High,0,0,TN,16
+stat,fstat,Medium or High,1,1,FN,16
+update-motd-hwe,dup2,Medium or High,0,0,TN,16
+systemd-user-ru,security_inode_unlink,Medium or High,0,0,TN,15
+systemd,cap_capable,Medium or High,1,0,TP,15
+(ystemctl),cap_capable,Medium or High,1,1,FN,15
+update-motd-hwe,security_bprm_check,Medium or High,0,0,TN,15
+apt-config,dup2,Medium or High,0,0,TN,15
+awk,fstat,Medium or High,0,0,TN,15
+tsm,access,Medium or High,1,1,FN,15
+systemd-logind,access,Medium or High,0,0,TN,14
+systemd-user-ru,stat,Medium or High,0,0,FP,14
+(systemd),socket,Medium or High,0,0,TN,14
+landscape-sysin,execve,Medium or High,1,0,FN,14
+90-updates-avai,close,Medium or High,0,0,TN,14
+stat,security_file_open,Medium or High,1,1,FN,14
+stat,openat,Medium or High,1,1,FN,14
+update-motd-hwe,clone,Medium or High,0,0,TN,14
+update-motd-hwe,execve,Medium or High,0,0,TN,14
+hwe-support-sta,execve,Medium or High,0,0,TN,14
+bash,clone,Medium or High,1,1,TP,14
+systemd-resolve,stat,Medium or High,0,0,FP,13
+50-landscape-sy,stat,Medium or High,0,0,TN,13
+bash,execve,Medium or High,1,1,FN,13
+bash,security_bprm_check,Medium or High,1,1,FN,13
+sshd,clone,Medium or High,1,0,TP,12
+systemd-user-ru,prctl,Medium or High,0,0,FP,12
+ps,getdents64,Medium or High,0,0,TN,12
+snapd,close,Medium or High,0,0,TN,12
+00-header,stat,Medium or High,0,0,TN,12
+90-updates-avai,stat,Medium or High,0,0,TN,12
+91-release-upgr,stat,Medium or High,0,0,TN,12
+dpkg,access,Medium or High,0,0,TN,12
+dpkg,getdents64,Medium or High,0,0,TN,12
+97-overlayroot,close,Medium or High,0,0,TN,12
+sshd,setfsgid,Medium or High,1,0,FN,12
+sshd,setfsuid,Medium or High,1,0,FN,12
+passwd,stat,Medium or High,1,1,FN,12
+systemd-resolve,security_file_open,Medium or High,0,0,FP,11
+systemd-resolve,openat,Medium or High,0,0,FP,11
+dbus-daemon,security_file_open,Medium or High,0,0,TN,11
+systemd,bind,Medium or High,1,0,FN,11
+landscape-sysin,socket,Medium or High,1,0,FN,11
+awk,security_file_open,Medium or High,0,0,TN,11
+awk,openat,Medium or High,0,0,TN,11
+awk,close,Medium or High,0,0,TN,11
+sshd,setregid,Medium or High,1,0,FN,10
+sshd,dup,Medium or High,1,0,FN,10
+sshd,prctl,Medium or High,1,0,TP,10
+systemd-user-ru,access,Medium or High,0,0,FP,10
+systemd,access,Medium or High,0,0,TN,10
+snapd,security_file_open,Medium or High,0,0,TN,10
+snapd,openat,Medium or High,0,0,TN,10
+(systemd),getdents64,Medium or High,0,0,TN,10
+(systemd),connect,Medium or High,0,0,TN,10
+tsm,open,Medium or High,1,1,FN,10
+systemd,security_inode_unlink,Medium or High,0,0,TN,9
+systemd,unlink,Medium or High,0,0,TN,9
+systemd,listen,Medium or High,1,0,FN,9
+grep,access,Medium or High,1,1,FN,9
+run-parts,stat,Medium or High,0,0,FP,9
+run-parts,access,Medium or High,0,0,FP,9
+run-parts,clone,Medium or High,0,0,FP,9
+run-parts,execve,Medium or High,0,0,FP,9
+cat,access,Medium or High,1,1,FN,9
+cat,sched_process_exit,Medium or High,1,1,TP,9
+sshd,sched_process_exit,Medium or High,1,0,FN,8
+systemd-logind,security_inode_unlink,Medium or High,0,0,TN,8
+systemd-logind,unlink,Medium or High,0,0,TN,8
+(time-dir),cap_capable,Medium or High,0,0,TN,8
+(time-dir),fstat,Medium or High,0,0,TN,8
+(time-dir),getdents64,Medium or High,0,0,TN,8
+(systemd),fchownat,Medium or High,0,0,TN,8
+(systemd),chmod,Medium or High,0,0,TN,8
+systemd,prctl,Medium or High,1,0,TP,8
+30-systemd-envi,stat,Medium or High,1,0,FN,8
+systemctl,stat,Medium or High,1,1,FN,8
+uname,access,Medium or High,1,1,FN,8
+uname,sched_process_exit,Medium or High,1,1,TP,8
+grep,sched_process_exit,Medium or High,1,1,TP,8
+systemd-detect-,stat,Medium or High,0,0,TN,8
+97-overlayroot,stat,Medium or High,0,0,TN,8
+passwd,access,Medium or High,1,1,FN,8
+passwd,socket,Medium or High,1,1,TP,8
+lscpu,faccessat,Medium or High,1,1,FN,8
+dbus-daemon,accept4,Medium or High,0,0,FP,7
+dbus-daemon,getsockname,Medium or High,0,0,TN,7
+dbus-daemon,access,Medium or High,0,0,TN,7
+systemd-user-ru,getdents64,Medium or High,0,0,FP,7
+systemd-user-ru,getdents64,Medium or High,0,0,TN,7
+ssm-agent-worke,close,Medium or High,0,0,TN,7
+systemd-user-ru,lchown,Medium or High,0,0,TN,7
+(systemd),stat,Medium or High,0,0,TN,7
+(ystemctl),security_file_open,Medium or High,1,1,FN,7
+env,execve,Medium or High,1,0,FN,7
+50-landscape-sy,clone,Medium or High,0,0,TN,7
+rm,access,Medium or High,1,1,FN,7
+rm,unlinkat,Medium or High,1,1,FN,7
+rm,sched_process_exit,Medium or High,1,1,TP,7
+egrep,execve,Medium or High,1,1,FN,7
+tar,execve,Medium or High,1,1,FN,7
+systemd-resolve,socket,Medium or High,0,0,FP,6
+sshd,close,Medium or High,1,1,TP,6
+sshd,execve,Medium or High,1,0,FN,6
+sshd,security_bprm_check,Medium or High,1,0,FN,6
+sshd,lstat,Medium or High,1,0,FN,6
+amazon-ssm-agen,security_file_open,Medium or High,0,0,TN,6
+amazon-ssm-agen,openat,Medium or High,0,0,TN,6
+amazon-ssm-agen,execve,Medium or High,0,0,TN,6
+amazon-ssm-agen,security_bprm_check,Medium or High,0,0,TN,6
+amazon-ssm-agen,clone,Medium or High,0,0,FP,6
+ps,access,Medium or High,0,0,TN,6
+ps,sched_process_exit,Medium or High,0,0,TN,6
+systemd-logind,socket,Medium or High,0,0,FP,6
+30-systemd-envi,prctl,Medium or High,1,0,TP,6
+(ystemctl),fstat,Medium or High,1,1,FN,6
+run-parts,security_bprm_check,Medium or High,1,0,TP,6
+50-landscape-sy,dup2,Medium or High,0,0,TN,6
+50-landscape-sy,security_bprm_check,Medium or High,0,0,TN,6
+landscape-sysin,getsockname,Medium or High,1,0,FN,6
+50-motd-news,dup2,Medium or High,0,0,TN,6
+91-release-upgr,security_bprm_check,Medium or High,0,0,TN,6
+lsb_release,dup,Medium or High,0,0,TN,6
+lsb_release,lstat,Medium or High,0,0,TN,6
+id,access,Medium or High,1,1,FN,6
+update-motd-hwe,security_file_open,Medium or High,0,0,TN,6
+update-motd-hwe,openat,Medium or High,0,0,TN,6
+systemd-detect-,prctl,Medium or High,0,0,TN,6
+dpkg,cap_capable,Medium or High,0,0,TN,6
+dpkg,setgid,Medium or High,0,0,TN,6
+dpkg,sched_process_exit,Medium or High,0,0,FP,6
+find,getdents64,Medium or High,1,1,FN,6
+mktemp,close,Medium or High,1,1,FN,6
+sort,close,Medium or High,1,1,FN,6
+update-motd-fsc,clone,Medium or High,0,0,TN,6
+update-motd-fsc,execve,Medium or High,0,0,TN,6
+update-motd-fsc,security_bprm_check,Medium or High,0,0,TN,6
+which,stat,Medium or High,1,1,FN,6
+rm,lstat,Medium or High,1,1,FN,6
+systemd-network,socket,Medium or High,0,0,FP,5
+systemd-network,close,Medium or High,0,0,FP,5
+sshd,setreuid,Medium or High,1,0,FN,5
+sshd,accept,Medium or High,1,0,FN,5
+sshd,setgid,Medium or High,1,0,TP,5
+sshd,setuid,Medium or High,1,0,TP,5
+sshd,sched_process_exit,Medium or High,1,0,TP,5
+systemd,kill,Medium or High,0,0,TN,5
+systemd-journal,security_inode_unlink,Medium or High,0,0,TN,5
+systemd-journal,unlink,Medium or High,0,0,TN,5
+snapd,getdents64,Medium or High,0,0,FP,5
+snapd,getdents64,Medium or High,0,0,TN,5
+snapd,fstat,Medium or High,0,0,TN,5
+ssm-agent-worke,socket,Medium or High,0,0,FP,5
+systemd-user-ru,mknod,Medium or High,0,0,TN,5
+dbus-daemon,fstat,Medium or High,0,0,TN,5
+sh,close,Medium or High,1,0,TP,5
+50-landscape-sy,security_file_open,Medium or High,0,0,TN,5
+50-landscape-sy,openat,Medium or High,0,0,TN,5
+50-landscape-sy,execve,Medium or High,0,0,TN,5
+bc,fstat,Medium or High,1,1,FN,5
+landscape-sysin,dup2,Medium or High,1,0,FN,5
+landscape-sysin,bind,Medium or High,1,0,FN,5
+tr,close,Medium or High,1,1,FN,5
+release-upgrade,dup2,Medium or High,0,0,TN,5
+apt-config,access,Medium or High,0,0,TN,5
+apt-config,clone,Medium or High,0,0,TN,5
+apt-config,execve,Medium or High,0,0,TN,5
+apt-config,security_bprm_check,Medium or High,0,0,TN,5
+apt-config,sched_process_exit,Medium or High,0,0,FP,5
+sort,fstat,Medium or High,1,1,FN,5
+update-motd-fsc,dup2,Medium or High,0,0,TN,5
+readlink,lstat,Medium or High,1,1,FN,5
+sshd,sched_process_exit,Medium or High,1,1,TP,4
+systemd-journal,getdents64,Medium or High,0,0,FP,4
+systemd-journal,getdents64,Medium or High,0,0,TN,4
+sshd,kill,Medium or High,1,0,FN,4
+(time-dir),dup3,Medium or High,0,0,TN,4
+systemd-logind,getdents64,Medium or High,0,0,FP,4
+systemd-logind,getdents64,Medium or High,0,0,TN,4
+systemd-journal,accept4,Medium or High,0,0,FP,4
+systemd-journal,stat,Medium or High,0,0,TN,4
+kworker/dying,sched_process_exit,Medium or High,0,0,TN,4
+ssm-agent-worke,connect,Medium or High,0,0,FP,4
+ssm-agent-worke,getsockname,Medium or High,0,0,FP,4
+(sd-pam),cap_capable,Medium or High,0,0,TN,4
+(sd-executor),prctl,Medium or High,1,1,FN,4
+30-systemd-envi,access,Medium or High,1,0,FN,4
+systemctl,access,Medium or High,1,1,FN,4
+run-parts,access,Medium or High,1,0,TP,4
+00-header,security_file_open,Medium or High,0,0,TN,4
+00-header,openat,Medium or High,0,0,TN,4
+bc,security_file_open,Medium or High,1,1,FN,4
+bc,openat,Medium or High,1,1,FN,4
+bc,close,Medium or High,1,1,FN,4
+date,access,Medium or High,1,1,FN,4
+date,sched_process_exit,Medium or High,1,1,TP,4
+landscape-sysin,lstat,Medium or High,1,0,FN,4
+50-motd-news,security_file_open,Medium or High,0,0,TN,4
+50-motd-news,openat,Medium or High,0,0,TN,4
+50-motd-news,clone,Medium or High,0,0,TN,4
+50-motd-news,execve,Medium or High,0,0,TN,4
+50-motd-news,security_bprm_check,Medium or High,0,0,TN,4
+90-updates-avai,security_file_open,Medium or High,0,0,TN,4
+90-updates-avai,openat,Medium or High,0,0,TN,4
+find,access,Medium or High,1,1,FN,4
+91-release-upgr,clone,Medium or High,0,0,TN,4
+91-release-upgr,dup2,Medium or High,0,0,TN,4
+91-release-upgr,execve,Medium or High,0,0,TN,4
+lsb_release,socket,Medium or High,0,0,TN,4
+lsb_release,connect,Medium or High,0,0,TN,4
+release-upgrade,security_file_open,Medium or High,0,0,TN,4
+release-upgrade,openat,Medium or High,0,0,TN,4
+date,stat,Medium or High,1,1,FN,4
+stat,access,Medium or High,1,1,FN,4
+expr,close,Medium or High,0,0,TN,4
+systemd-detect-,access,Medium or High,0,0,TN,4
+mktemp,security_file_open,Medium or High,1,1,FN,4
+mktemp,openat,Medium or High,1,1,FN,4
+mv,access,Medium or High,1,1,FN,4
+97-overlayroot,security_file_open,Medium or High,0,0,TN,4
+97-overlayroot,openat,Medium or High,0,0,TN,4
+passwd,connect,Medium or High,1,1,TP,4
+ls,socket,Medium or High,1,1,TP,4
+ls,connect,Medium or High,1,1,TP,4
+sleep,access,Medium or High,1,1,FN,4
+gzip,close,Medium or High,1,1,FN,4
+tar,socket,Medium or High,1,1,TP,4
+tar,connect,Medium or High,1,1,TP,4
+tsm,dup2,Medium or High,1,1,TP,4
+tsm,execve,Medium or High,1,1,FN,4
+tsm,security_bprm_check,Medium or High,1,1,FN,4
+sshd,security_inode_unlink,Medium or High,1,1,TP,3
+sshd,unlink,Medium or High,1,1,TP,3
+systemd,unlink,Medium or High,1,0,TP,3
+systemd,clone,Medium or High,0,0,FP,3
+ssm-agent-worke,security_file_open,Medium or High,0,0,TN,3
+ssm-agent-worke,openat,Medium or High,0,0,TN,3
+ssm-agent-worke,fstat,Medium or High,0,0,TN,3
+systemd,symlink,Medium or High,0,0,TN,3
+systemd-user-ru,socket,Medium or High,0,0,FP,3
+systemd-user-ru,connect,Medium or High,0,0,FP,3
+systemd,socket,Medium or High,0,0,FP,3
+systemd,connect,Medium or High,0,0,FP,3
+(systemd),access,Medium or High,0,0,TN,3
+systemd,connect,Medium or High,1,0,TP,3
+systemd,clone,Medium or High,1,0,TP,3
+systemd,getsockname,Medium or High,1,0,TP,3
+systemctl,cap_capable,Medium or High,1,1,FN,3
+sh,security_file_open,Medium or High,1,0,TP,3
+sh,openat,Medium or High,1,0,TP,3
+run-parts,security_file_open,Medium or High,1,0,TP,3
+run-parts,openat,Medium or High,1,0,TP,3
+run-parts,fstat,Medium or High,1,0,TP,3
+run-parts,close,Medium or High,1,0,TP,3
+run-parts,stat,Medium or High,1,0,TP,3
+run-parts,clone,Medium or High,1,0,TP,3
+run-parts,execve,Medium or High,1,0,TP,3
+00-header,clone,Medium or High,0,0,TN,3
+00-header,dup2,Medium or High,0,0,TN,3
+00-header,execve,Medium or High,0,0,TN,3
+00-header,security_bprm_check,Medium or High,0,0,TN,3
+10-help-text,security_file_open,Medium or High,0,0,TN,3
+10-help-text,openat,Medium or High,0,0,TN,3
+10-help-text,close,Medium or High,0,0,TN,3
+cut,access,Medium or High,1,1,FN,3
+cut,sched_process_exit,Medium or High,1,1,TP,3
+50-landscape-sy,sched_process_exit,Medium or High,0,0,FP,3
+landscape-sysin,access,Medium or High,1,0,FN,3
+landscape-sysin,dup,Medium or High,1,0,FN,3
+landscape-sysin,clone,Medium or High,1,0,FN,3
+85-fwupd,security_file_open,Medium or High,0,0,TN,3
+85-fwupd,openat,Medium or High,0,0,TN,3
+85-fwupd,close,Medium or High,0,0,TN,3
+90-updates-avai,clone,Medium or High,0,0,TN,3
+90-updates-avai,execve,Medium or High,0,0,TN,3
+90-updates-avai,security_bprm_check,Medium or High,0,0,TN,3
+90-updates-avai,dup2,Medium or High,0,0,TN,3
+91-release-upgr,security_file_open,Medium or High,0,0,TN,3
+91-release-upgr,openat,Medium or High,0,0,TN,3
+id,sched_process_exit,Medium or High,1,1,TP,3
+release-upgrade,clone,Medium or High,0,0,TN,3
+release-upgrade,execve,Medium or High,0,0,TN,3
+release-upgrade,security_bprm_check,Medium or High,0,0,TN,3
+expr,fstat,Medium or High,0,0,TN,3
+92-unattended-u,security_file_open,Medium or High,0,0,TN,3
+92-unattended-u,openat,Medium or High,0,0,TN,3
+92-unattended-u,close,Medium or High,0,0,TN,3
+update-motd-una,security_file_open,Medium or High,0,0,TN,3
+update-motd-una,openat,Medium or High,0,0,TN,3
+update-motd-una,close,Medium or High,0,0,TN,3
+update-motd-una,stat,Medium or High,0,0,TN,3
+95-hwe-eol,security_file_open,Medium or High,0,0,TN,3
+95-hwe-eol,openat,Medium or High,0,0,TN,3
+95-hwe-eol,close,Medium or High,0,0,TN,3
+mktemp,fstat,Medium or High,1,1,FN,3
+hwe-support-sta,dup,Medium or High,0,0,TN,3
+hwe-support-sta,lstat,Medium or High,0,0,TN,3
+hwe-support-sta,security_bprm_check,Medium or High,0,0,TN,3
+97-overlayroot,clone,Medium or High,0,0,TN,3
+97-overlayroot,dup2,Medium or High,0,0,TN,3
+97-overlayroot,security_bprm_check,Medium or High,0,0,TN,3
+egrep,security_file_open,Medium or High,1,1,FN,3
+egrep,openat,Medium or High,1,1,FN,3
+egrep,close,Medium or High,1,1,FN,3
+sort,security_file_open,Medium or High,1,1,FN,3
+sort,openat,Medium or High,1,1,FN,3
+98-fsck-at-rebo,security_file_open,Medium or High,0,0,TN,3
+98-fsck-at-rebo,openat,Medium or High,0,0,TN,3
+98-fsck-at-rebo,close,Medium or High,0,0,TN,3
+update-motd-fsc,security_file_open,Medium or High,0,0,TN,3
+update-motd-fsc,openat,Medium or High,0,0,TN,3
+98-reboot-requi,security_file_open,Medium or High,0,0,TN,3
+98-reboot-requi,openat,Medium or High,0,0,TN,3
+98-reboot-requi,close,Medium or High,0,0,TN,3
+update-motd-reb,security_file_open,Medium or High,0,0,TN,3
+update-motd-reb,openat,Medium or High,0,0,TN,3
+update-motd-reb,close,Medium or High,0,0,TN,3
+update-motd-reb,stat,Medium or High,0,0,TN,3
+which,security_file_open,Medium or High,1,1,FN,3
+which,openat,Medium or High,1,1,FN,3
+which,close,Medium or High,1,1,FN,3
+crontab,access,Medium or High,1,1,FN,3
+crontab,socket,Medium or High,1,1,TP,3
+w,access,Medium or High,1,1,FN,3
+gzip,fstat,Medium or High,1,1,FN,3
+(time-dir),socket,Medium or High,0,0,FP,2
+(time-dir),connect,Medium or High,0,0,TN,2
+(time-dir),dup2,Medium or High,0,0,TN,2
+(time-dir),execve,Medium or High,0,0,TN,2
+(time-dir),security_bprm_check,Medium or High,0,0,TN,2
+systemd-user-ru,stat,Medium or High,0,0,TN,2
+systemd,prctl,Medium or High,0,0,TN,2
+systemd-user-ru,sched_process_exit,Medium or High,0,0,FP,2
+snapd,socket,Medium or High,0,0,FP,2
+snapd,connect,Medium or High,0,0,FP,2
+snapd,getsockname,Medium or High,0,0,FP,2
+systemd-journal,clone,Medium or High,0,0,FP,2
+journal-offline,prctl,Medium or High,0,0,TN,2
+journal-offline,sched_process_exit,Medium or High,0,0,TN,2
+systemd-resolve,connect,Medium or High,0,0,FP,2
+(systemd),dup3,Medium or High,0,0,TN,2
+(sd-pam),prctl,Medium or High,0,0,TN,2
+(sd-pam),close,Medium or High,0,0,TN,2
+systemd,bpf,Medium or High,1,0,FN,2
+(sd-executor),security_file_open,Medium or High,1,1,FN,2
+(sd-executor),getdents64,Medium or High,1,1,TP,2
+(sd-executor),getdents64,Medium or High,1,1,FN,2
+(direxec),prctl,Medium or High,1,1,FN,2
+30-systemd-envi,cap_capable,Medium or High,1,0,FN,2
+(sd-executor),sched_process_exit,Medium or High,1,1,TP,2
+dbus-daemon,socket,Medium or High,0,0,FP,2
+(ystemctl),getdents64,Medium or High,1,1,TP,2
+(ystemctl),getdents64,Medium or High,1,1,FN,2
+(ystemctl),dup3,Medium or High,1,1,FN,2
+sh,fstat,Medium or High,1,0,TP,2
+sh,dup2,Medium or High,1,0,TP,2
+run-parts,getdents64,Medium or High,1,0,TP,2
+00-header,fstat,Medium or High,0,0,TN,2
+10-help-text,fstat,Medium or High,0,0,TN,2
+50-landscape-sy,fstat,Medium or High,0,0,TN,2
+landscape-sysin,connect,Medium or High,1,0,FN,2
+landscape-sysin,security_bprm_check,Medium or High,1,0,FN,2
+landscape-sysin,sched_process_exit,Medium or High,1,0,TP,2
+who,access,Medium or High,1,1,FN,2
+50-motd-news,fstat,Medium or High,0,0,TN,2
+50-motd-news,faccessat,Medium or High,0,0,TN,2
+head,access,Medium or High,1,1,FN,2
+tr,security_file_open,Medium or High,1,1,FN,2
+tr,openat,Medium or High,1,1,FN,2
+tr,fstat,Medium or High,1,1,FN,2
+head,sched_process_exit,Medium or High,1,1,TP,2
+85-fwupd,fstat,Medium or High,0,0,TN,2
+90-updates-avai,fstat,Medium or High,0,0,TN,2
+find,stat,Medium or High,1,1,FN,2
+find,sched_process_exit,Medium or High,1,1,TP,2
+91-release-upgr,fstat,Medium or High,0,0,TN,2
+lsb_release,access,Medium or High,0,0,TN,2
+lsb_release,sched_process_exit,Medium or High,0,0,FP,2
+release-upgrade,fstat,Medium or High,0,0,TN,2
+stat,lstat,Medium or High,1,1,FN,2
+stat,sched_process_exit,Medium or High,1,1,TP,2
+expr,security_file_open,Medium or High,0,0,TN,2
+expr,openat,Medium or High,0,0,TN,2
+92-unattended-u,fstat,Medium or High,0,0,TN,2
+92-unattended-u,security_bprm_check,Medium or High,0,0,TN,2
+update-motd-una,fstat,Medium or High,0,0,TN,2
+95-hwe-eol,fstat,Medium or High,0,0,TN,2
+95-hwe-eol,security_bprm_check,Medium or High,0,0,TN,2
+update-motd-hwe,fstat,Medium or High,0,0,TN,2
+dirname,access,Medium or High,1,1,FN,2
+dirname,sched_process_exit,Medium or High,1,1,TP,2
+hwe-support-sta,socket,Medium or High,0,0,TN,2
+hwe-support-sta,connect,Medium or High,0,0,TN,2
+hwe-support-sta,clone,Medium or High,0,0,TN,2
+hwe-support-sta,dup2,Medium or High,0,0,TN,2
+mv,sched_process_exit,Medium or High,1,1,TP,2
+97-overlayroot,fstat,Medium or High,0,0,TN,2
+97-overlayroot,execve,Medium or High,0,0,TN,2
+egrep,fstat,Medium or High,1,1,FN,2
+egrep,stat,Medium or High,1,1,FN,2
+97-overlayroot,sched_process_exit,Medium or High,0,0,FP,2
+98-fsck-at-rebo,fstat,Medium or High,0,0,TN,2
+98-fsck-at-rebo,security_bprm_check,Medium or High,0,0,TN,2
+update-motd-fsc,fstat,Medium or High,0,0,TN,2
+98-reboot-requi,fstat,Medium or High,0,0,TN,2
+98-reboot-requi,security_bprm_check,Medium or High,0,0,TN,2
+update-motd-reb,fstat,Medium or High,0,0,TN,2
+wc,access,Medium or High,1,1,FN,2
+wc,sched_process_exit,Medium or High,1,1,TP,2
+passwd,connect,Medium or High,1,1,FN,2
+passwd,cap_capable,Medium or High,1,1,FN,2
+awk,access,Medium or High,1,1,FN,2
+awk,dup2,Medium or High,1,1,FN,2
+awk,sched_process_exit,Medium or High,1,1,TP,2
+which,fstat,Medium or High,1,1,FN,2
+ls,access,Medium or High,1,1,FN,2
+crontab,connect,Medium or High,1,1,TP,2
+crontab,stat,Medium or High,1,1,FN,2
+w,socket,Medium or High,1,1,TP,2
+w,connect,Medium or High,1,1,TP,2
+top,getdents64,Medium or High,1,1,TP,2
+top,getdents64,Medium or High,1,1,FN,2
+lscpu,getdents64,Medium or High,1,1,TP,2
+whoami,socket,Medium or High,1,1,TP,2
+whoami,connect,Medium or High,1,1,TP,2
+sleep,sched_process_exit,Medium or High,1,1,TP,2
+mkdir,access,Medium or High,1,1,FN,2
+tar,access,Medium or High,1,1,FN,2
+gzip,security_file_open,Medium or High,1,1,FN,2
+gzip,openat,Medium or High,1,1,FN,2
+bash,dup2,Medium or High,1,1,FN,2
+bash,dup2,Medium or High,1,1,TP,2
+nohup,security_bprm_check,Medium or High,1,1,FN,2
+docker,clone,Medium or High,0,0,TN,1
+systemd,security_inode_unlink,Medium or High,1,0,TP,1
+systemd,sched_process_exit,Medium or High,1,0,TP,1
+(sd-pam),sched_process_exit,Medium or High,1,1,TP,1
+systemd-user-ru,umount,Medium or High,0,0,TN,1
+containerd-shim,close,Medium or High,0,0,TN,1
+ssm-agent-worke,stat,Medium or High,0,0,TN,1
+ssm-agent-worke,connect,Medium or High,0,0,TN,1
+ssm-agent-worke,clone,Medium or High,0,0,FP,1
+packagekitd,close,Medium or High,0,0,TN,1
+gmain,sched_process_exit,Medium or High,0,0,FP,1
+gdbus,sched_process_exit,Medium or High,0,0,FP,1
+packagekitd,sched_process_exit,Medium or High,0,0,FP,1
+sshd,setreuid,Medium or High,1,1,FN,1
+systemd-logind,connect,Medium or High,0,0,FP,1
+systemd-logind,connect,Medium or High,0,0,TN,1
+systemd-logind,bind,Medium or High,0,0,TN,1
+systemd-user-ru,getsockname,Medium or High,0,0,FP,1
+systemd-user-ru,lstat,Medium or High,0,0,FP,1
+systemd-user-ru,mount,Medium or High,0,0,TN,1
+(systemd),dup2,Medium or High,0,0,TN,1
+(systemd),bind,Medium or High,0,0,TN,1
+(systemd),lstat,Medium or High,0,0,TN,1
+(systemd),clone,Medium or High,0,0,TN,1
+(sd-pam),security_file_open,Medium or High,0,0,TN,1
+(sd-pam),openat,Medium or High,0,0,TN,1
+(sd-pam),fstat,Medium or High,0,0,TN,1
+(sd-pam),prctl,Medium or High,1,1,FN,1
+(systemd),prctl,Medium or High,1,0,FN,1
+(systemd),execve,Medium or High,1,0,FN,1
+(systemd),security_bprm_check,Medium or High,1,0,FN,1
+systemd,memfd_create,Medium or High,1,0,FN,1
+(sd-executor),memfd_create,Medium or High,1,1,FN,1
+(sd-executor),stat,Medium or High,1,1,FN,1
+(sd-executor),clone,Medium or High,1,1,TP,1
+(direxec),dup2,Medium or High,1,1,TP,1
+(direxec),close,Medium or High,1,1,FN,1
+(direxec),execve,Medium or High,1,1,FN,1
+(direxec),security_bprm_check,Medium or High,1,1,FN,1
+30-systemd-envi,getdents64,Medium or High,1,0,TP,1
+30-systemd-envi,getdents64,Medium or High,1,0,FN,1
+30-systemd-envi,sched_process_exit,Medium or High,1,0,TP,1
+dbus-daemon,connect,Medium or High,0,0,FP,1
+dbus-daemon,getdents64,Medium or High,0,0,FP,1
+dbus-daemon,connect,Medium or High,0,0,TN,1
+dbus-daemon,getdents64,Medium or High,0,0,TN,1
+systemd,symlink,Medium or High,1,0,FN,1
+(ystemctl),socket,Medium or High,1,1,TP,1
+(ystemctl),connect,Medium or High,1,1,FN,1
+(ystemctl),dup2,Medium or High,1,1,TP,1
+(ystemctl),execve,Medium or High,1,1,FN,1
+(ystemctl),security_bprm_check,Medium or High,1,1,FN,1
+systemctl,socket,Medium or High,1,1,TP,1
+systemctl,connect,Medium or High,1,1,FN,1
+systemd,accept4,Medium or High,1,0,TP,1
+systemctl,getsockname,Medium or High,1,1,FN,1
+systemctl,sched_process_exit,Medium or High,1,1,TP,1
+systemd-logind,mknod,Medium or High,0,0,TN,1
+sh,access,Medium or High,1,0,TP,1
+sh,clone,Medium or High,1,0,TP,1
+sh,execve,Medium or High,1,0,TP,1
+sh,security_bprm_check,Medium or High,1,0,TP,1
+env,access,Medium or High,1,0,FN,1
+env,security_bprm_check,Medium or High,1,0,FN,1
+00-header,access,Medium or High,0,0,TN,1
+00-header,faccessat,Medium or High,0,0,TN,1
+00-header,sched_process_exit,Medium or High,0,0,FP,1
+10-help-text,access,Medium or High,0,0,TN,1
+10-help-text,sched_process_exit,Medium or High,0,0,FP,1
+50-landscape-sy,access,Medium or High,0,0,TN,1
+bc,access,Medium or High,1,1,FN,1
+bc,sched_process_exit,Medium or High,1,1,TP,1
+who,sched_process_exit,Medium or High,1,1,TP,1
+50-motd-news,access,Medium or High,0,0,TN,1
+tr,access,Medium or High,1,1,FN,1
+tr,sched_process_exit,Medium or High,1,1,TP,1
+50-motd-news,sched_process_exit,Medium or High,0,0,FP,1
+85-fwupd,access,Medium or High,0,0,TN,1
+85-fwupd,stat,Medium or High,0,0,TN,1
+85-fwupd,sched_process_exit,Medium or High,0,0,FP,1
+90-updates-avai,access,Medium or High,0,0,TN,1
+90-updates-avai,faccessat,Medium or High,0,0,TN,1
+90-updates-avai,sched_process_exit,Medium or High,0,0,FP,1
+91-release-upgr,access,Medium or High,0,0,TN,1
+91-release-upgr,sched_process_exit,Medium or High,0,0,FP,1
+91-release-upgr,faccessat,Medium or High,0,0,TN,1
+release-upgrade,access,Medium or High,0,0,TN,1
+expr,access,Medium or High,0,0,TN,1
+expr,sched_process_exit,Medium or High,0,0,FP,1
+release-upgrade,sched_process_exit,Medium or High,0,0,FP,1
+92-unattended-u,access,Medium or High,0,0,TN,1
+92-unattended-u,faccessat,Medium or High,0,0,TN,1
+92-unattended-u,execve,Medium or High,0,0,TN,1
+update-motd-una,access,Medium or High,0,0,TN,1
+update-motd-una,sched_process_exit,Medium or High,0,0,FP,1
+95-hwe-eol,access,Medium or High,0,0,TN,1
+95-hwe-eol,faccessat,Medium or High,0,0,TN,1
+95-hwe-eol,execve,Medium or High,0,0,TN,1
+update-motd-hwe,access,Medium or High,0,0,TN,1
+systemd-detect-,sched_process_exit,Medium or High,0,0,FP,1
+find,cap_capable,Medium or High,1,1,FN,1
+mktemp,access,Medium or High,1,1,FN,1
+mktemp,sched_process_exit,Medium or High,1,1,TP,1
+hwe-support-sta,access,Medium or High,0,0,TN,1
+hwe-support-sta,sched_process_exit,Medium or High,0,0,FP,1
+mv,stat,Medium or High,1,1,FN,1
+mv,lstat,Medium or High,1,1,FN,1
+update-motd-hwe,sched_process_exit,Medium or High,0,0,FP,1
+97-overlayroot,access,Medium or High,0,0,TN,1
+egrep,access,Medium or High,1,1,FN,1
+egrep,security_bprm_check,Medium or High,1,1,FN,1
+sort,access,Medium or High,1,1,FN,1
+sort,sched_process_exit,Medium or High,1,1,TP,1
+98-fsck-at-rebo,access,Medium or High,0,0,TN,1
+98-fsck-at-rebo,faccessat,Medium or High,0,0,TN,1
+98-fsck-at-rebo,execve,Medium or High,0,0,TN,1
+update-motd-fsc,access,Medium or High,0,0,TN,1
+awk,access,Medium or High,0,0,TN,1
+awk,sched_process_exit,Medium or High,0,0,FP,1
+update-motd-fsc,sched_process_exit,Medium or High,0,0,FP,1
+98-reboot-requi,access,Medium or High,0,0,TN,1
+98-reboot-requi,faccessat,Medium or High,0,0,TN,1
+98-reboot-requi,execve,Medium or High,0,0,TN,1
+update-motd-reb,access,Medium or High,0,0,TN,1
+update-motd-reb,sched_process_exit,Medium or High,0,0,FP,1
+run-parts,sched_process_exit,Medium or High,0,0,FP,1
+sh,sched_process_exit,Medium or High,1,0,TP,1
+sshd,setgid,Medium or High,1,0,FN,1
+sshd,setuid,Medium or High,1,1,TP,1
+free,access,Medium or High,1,1,FN,1
+free,sched_process_exit,Medium or High,1,1,TP,1
+which,access,Medium or High,1,1,FN,1
+which,faccessat,Medium or High,1,1,FN,1
+which,sched_process_exit,Medium or High,1,1,TP,1
+ls,lstat,Medium or High,1,1,FN,1
+ls,sched_process_exit,Medium or High,1,1,TP,1
+crontab,connect,Medium or High,1,1,FN,1
+crontab,sched_process_exit,Medium or High,1,1,TP,1
+w,getdents64,Medium or High,1,1,TP,1
+w,getdents64,Medium or High,1,1,FN,1
+w,sched_process_exit,Medium or High,1,1,TP,1
+top,access,Medium or High,1,1,FN,1
+top,sched_process_exit,Medium or High,1,1,TP,1
+lscpu,access,Medium or High,1,1,FN,1
+lscpu,getdents64,Medium or High,1,1,FN,1
+sftp-server,close,Medium or High,1,1,FN,1
+sftp-server,sched_process_exit,Medium or High,1,1,TP,1
+whoami,access,Medium or High,1,1,FN,1
+whoami,sched_process_exit,Medium or High,1,1,TP,1
+base64,access,Medium or High,1,1,FN,1
+base64,sched_process_exit,Medium or High,1,1,TP,1
+bash,getdents64,Medium or High,1,1,TP,1
+bash,getdents64,Medium or High,1,1,FN,1
+mkdir,sched_process_exit,Medium or High,1,1,TP,1
+tar,clone,Medium or High,1,1,TP,1
+tar,dup,Medium or High,1,1,TP,1
+tar,stat,Medium or High,1,1,FN,1
+tar,dup,Medium or High,1,1,FN,1
+tar,security_bprm_check,Medium or High,1,1,FN,1
+gzip,access,Medium or High,1,1,FN,1
+gzip,sched_process_exit,Medium or High,1,1,TP,1
+tar,sched_process_exit,Medium or High,1,1,TP,1
+nohup,access,Medium or High,1,1,FN,1
+nohup,execve,Medium or High,1,1,FN,1
+readlink,access,Medium or High,1,1,FN,1
+readlink,sched_process_exit,Medium or High,1,1,TP,1
+thread-pool-4,prctl,Medium or High,1,1,FN,1
+thread-pool-5,prctl,Medium or High,1,1,FN,1
+thread-pool-3,prctl,Medium or High,1,1,FN,1
+thread-pool-6,prctl,Medium or High,1,1,FN,1
+thread-pool-2,prctl,Medium or High,1,1,FN,1
+thread-pool-7,prctl,Medium or High,1,1,FN,1
+thread-pool-1,prctl,Medium or High,1,1,FN,1
+thread-pool-8,prctl,Medium or High,1,1,FN,1
+thread-pool-9,prctl,Medium or High,1,1,FN,1
+thread-pool-10,prctl,Medium or High,1,1,FN,1
+thread-pool-11,prctl,Medium or High,1,1,FN,1
+thread-pool-12,prctl,Medium or High,1,1,FN,1
+thread-pool-13,prctl,Medium or High,1,1,FN,1
+thread-pool-14,prctl,Medium or High,1,1,FN,1
+thread-pool-15,prctl,Medium or High,1,1,FN,1
+thread-pool-16,prctl,Medium or High,1,1,FN,1
+thread-pool-0,prctl,Medium or High,1,1,FN,1
+thread-pool-17,prctl,Medium or High,1,1,FN,1
+thread-pool-18,prctl,Medium or High,1,1,FN,1
+thread-pool-19,prctl,Medium or High,1,1,FN,1
+thread-pool-20,prctl,Medium or High,1,1,FN,1
+thread-pool-21,prctl,Medium or High,1,1,FN,1
+thread-pool-22,prctl,Medium or High,1,1,FN,1
+thread-pool-23,prctl,Medium or High,1,1,FN,1
+thread-pool-24,prctl,Medium or High,1,1,FN,1
+thread-pool-25,prctl,Medium or High,1,1,FN,1
+thread-pool-26,prctl,Medium or High,1,1,FN,1
+thread-pool-27,prctl,Medium or High,1,1,FN,1
+thread-pool-28,prctl,Medium or High,1,1,FN,1
+thread-pool-29,prctl,Medium or High,1,1,FN,1
+thread-pool-30,prctl,Medium or High,1,1,FN,1
+thread-pool-31,prctl,Medium or High,1,1,FN,1
+thread-pool-32,prctl,Medium or High,1,1,FN,1
+thread-pool-33,prctl,Medium or High,1,1,FN,1
+thread-pool-34,prctl,Medium or High,1,1,FN,1
+thread-pool-35,prctl,Medium or High,1,1,FN,1
+thread-pool-36,prctl,Medium or High,1,1,FN,1
+thread-pool-37,prctl,Medium or High,1,1,FN,1
+thread-pool-38,prctl,Medium or High,1,1,FN,1
+thread-pool-43,prctl,Medium or High,1,1,FN,1
+thread-pool-42,prctl,Medium or High,1,1,FN,1
+thread-pool-44,prctl,Medium or High,1,1,FN,1
+thread-pool-45,prctl,Medium or High,1,1,FN,1
+thread-pool-41,prctl,Medium or High,1,1,FN,1
+thread-pool-46,prctl,Medium or High,1,1,FN,1
+thread-pool-40,prctl,Medium or High,1,1,FN,1
+thread-pool-47,prctl,Medium or High,1,1,FN,1
+thread-pool-48,prctl,Medium or High,1,1,FN,1
+thread-pool-49,prctl,Medium or High,1,1,FN,1
+thread-pool-50,prctl,Medium or High,1,1,FN,1
+thread-pool-51,prctl,Medium or High,1,1,FN,1
+thread-pool-52,prctl,Medium or High,1,1,FN,1
+thread-pool-53,prctl,Medium or High,1,1,FN,1
+thread-pool-54,prctl,Medium or High,1,1,FN,1
+thread-pool-55,prctl,Medium or High,1,1,FN,1
+thread-pool-39,prctl,Medium or High,1,1,FN,1
+thread-pool-56,prctl,Medium or High,1,1,FN,1
+thread-pool-57,prctl,Medium or High,1,1,FN,1
+thread-pool-58,prctl,Medium or High,1,1,FN,1
+thread-pool-59,prctl,Medium or High,1,1,FN,1
+thread-pool-60,prctl,Medium or High,1,1,FN,1
+thread-pool-61,prctl,Medium or High,1,1,FN,1
+thread-pool-62,prctl,Medium or High,1,1,FN,1
+thread-pool-63,prctl,Medium or High,1,1,FN,1
+thread-pool-64,prctl,Medium or High,1,1,FN,1
+thread-pool-65,prctl,Medium or High,1,1,FN,1
+thread-pool-66,prctl,Medium or High,1,1,FN,1
+thread-pool-67,prctl,Medium or High,1,1,FN,1
+thread-pool-68,prctl,Medium or High,1,1,FN,1
+thread-pool-69,prctl,Medium or High,1,1,FN,1
+thread-pool-70,prctl,Medium or High,1,1,FN,1
+thread-pool-71,prctl,Medium or High,1,1,FN,1
+thread-pool-72,prctl,Medium or High,1,1,FN,1
+thread-pool-73,prctl,Medium or High,1,1,FN,1
+thread-pool-74,prctl,Medium or High,1,1,FN,1
+thread-pool-75,prctl,Medium or High,1,1,FN,1
+thread-pool-76,prctl,Medium or High,1,1,FN,1
+thread-pool-77,prctl,Medium or High,1,1,FN,1
+thread-pool-78,prctl,Medium or High,1,1,FN,1
+thread-pool-79,prctl,Medium or High,1,1,FN,1
+thread-pool-80,prctl,Medium or High,1,1,FN,1
+thread-pool-81,prctl,Medium or High,1,1,FN,1
+thread-pool-82,prctl,Medium or High,1,1,FN,1
+thread-pool-83,prctl,Medium or High,1,1,FN,1
+thread-pool-84,prctl,Medium or High,1,1,FN,1
+thread-pool-85,prctl,Medium or High,1,1,FN,1
+thread-pool-86,prctl,Medium or High,1,1,FN,1
+thread-pool-87,prctl,Medium or High,1,1,FN,1
+thread-pool-88,prctl,Medium or High,1,1,FN,1
+thread-pool-89,prctl,Medium or High,1,1,FN,1
+thread-pool-90,prctl,Medium or High,1,1,FN,1
+thread-pool-91,prctl,Medium or High,1,1,FN,1
+thread-pool-92,prctl,Medium or High,1,1,FN,1
+thread-pool-93,prctl,Medium or High,1,1,FN,1
+thread-pool-94,prctl,Medium or High,1,1,FN,1
+thread-pool-95,prctl,Medium or High,1,1,FN,1
+thread-pool-96,prctl,Medium or High,1,1,FN,1
+thread-pool-97,prctl,Medium or High,1,1,FN,1
+thread-pool-98,prctl,Medium or High,1,1,FN,1
+thread-pool-99,prctl,Medium or High,1,1,FN,1
+thread-pool-100,prctl,Medium or High,1,1,FN,1
+thread-pool-101,prctl,Medium or High,1,1,FN,1
+thread-pool-106,prctl,Medium or High,1,1,FN,1
+thread-pool-105,prctl,Medium or High,1,1,FN,1
+thread-pool-107,prctl,Medium or High,1,1,FN,1
+thread-pool-108,prctl,Medium or High,1,1,FN,1
+thread-pool-104,prctl,Medium or High,1,1,FN,1
+thread-pool-109,prctl,Medium or High,1,1,FN,1
+thread-pool-110,prctl,Medium or High,1,1,FN,1
+thread-pool-103,prctl,Medium or High,1,1,FN,1
+thread-pool-111,prctl,Medium or High,1,1,FN,1
+thread-pool-112,prctl,Medium or High,1,1,FN,1
+thread-pool-113,prctl,Medium or High,1,1,FN,1
+thread-pool-114,prctl,Medium or High,1,1,FN,1
+thread-pool-115,prctl,Medium or High,1,1,FN,1
+thread-pool-116,prctl,Medium or High,1,1,FN,1
+thread-pool-117,prctl,Medium or High,1,1,FN,1
+thread-pool-118,prctl,Medium or High,1,1,FN,1
+thread-pool-102,prctl,Medium or High,1,1,FN,1
+thread-pool-119,prctl,Medium or High,1,1,FN,1
+thread-pool-120,prctl,Medium or High,1,1,FN,1
+thread-pool-121,prctl,Medium or High,1,1,FN,1
+thread-pool-122,prctl,Medium or High,1,1,FN,1
+thread-pool-123,prctl,Medium or High,1,1,FN,1
+thread-pool-124,prctl,Medium or High,1,1,FN,1
+thread-pool-125,prctl,Medium or High,1,1,FN,1
+thread-pool-126,prctl,Medium or High,1,1,FN,1
+thread-pool-127,prctl,Medium or High,1,1,FN,1
+thread-pool-128,prctl,Medium or High,1,1,FN,1
+thread-pool-129,prctl,Medium or High,1,1,FN,1
+thread-pool-130,prctl,Medium or High,1,1,FN,1
+thread-pool-131,prctl,Medium or High,1,1,FN,1
+thread-pool-132,prctl,Medium or High,1,1,FN,1
+thread-pool-133,prctl,Medium or High,1,1,FN,1
+thread-pool-134,prctl,Medium or High,1,1,FN,1
+thread-pool-135,prctl,Medium or High,1,1,FN,1
+thread-pool-136,prctl,Medium or High,1,1,FN,1
+thread-pool-137,prctl,Medium or High,1,1,FN,1
+thread-pool-138,prctl,Medium or High,1,1,FN,1
+thread-pool-139,prctl,Medium or High,1,1,FN,1
+thread-pool-140,prctl,Medium or High,1,1,FN,1
+thread-pool-141,prctl,Medium or High,1,1,FN,1
+thread-pool-142,prctl,Medium or High,1,1,FN,1
+thread-pool-143,prctl,Medium or High,1,1,FN,1
+thread-pool-144,prctl,Medium or High,1,1,FN,1
+thread-pool-145,prctl,Medium or High,1,1,FN,1
+thread-pool-146,prctl,Medium or High,1,1,FN,1
+thread-pool-147,prctl,Medium or High,1,1,FN,1
+thread-pool-148,prctl,Medium or High,1,1,FN,1
+thread-pool-149,prctl,Medium or High,1,1,FN,1
+tsm,unlink,Medium or High,1,1,TP,1

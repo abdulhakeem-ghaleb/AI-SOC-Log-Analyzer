@@ -1,0 +1,27 @@
+<div class="cards">
+{% for k,arab,ic,color,url in [('Events','الأحداث','events','blue','events'),('RF normal','طبيعي RF','shield','Low','events?classification=Normal'),('RF suspicious','مشبوه RF','alert','Medium','events?classification=Suspicious'),('Anomalies','الشذوذ','model','purple','events?anomaly=True'),('High priority','أولوية عالية','flag','High','events?priority=High'),('Groups','المجموعات','groups','cyan','groups')] %}
+<a class="card {{color}}" href="/{{url}}">{{icon(ic)}}<div>{{t(k,arab)}}<strong>{{counts[k]}}</strong></div></a>{% endfor %}</div>
+<div class="grid">
+<section><h2>{{t('Review priority','أولوية المراجعة')}}</h2>
+<div class="ring"><svg viewBox="0 0 100 100">{% set ns=namespace(start=0) %}
+{% for k in ['Low','Medium','High'] %}{% set v=priorities.get(k,0) %}{% set portion=100*v/counts.Events %}
+{% if v %}<circle class="{{k}}" pathLength="100" cx="50" cy="50" r="42" stroke-dasharray="{{portion}} {{100-portion}}" stroke-dashoffset="{{ -ns.start }}" data-tip="{{tr(k)}} · {{v}} · {{pct(v/counts.Events)}}" tabindex="0"/>{% endif %}
+{% set ns.start=ns.start+portion %}{% endfor %}</svg><strong>{{counts.Events}}</strong></div>
+<div class="legend">{% for k in ['High','Medium','Low'] %}<a class="{{k}}" href="/events?priority={{k}}">{{tr(k)}} {{priorities.get(k,0)}}</a>{% endfor %}</div></section>
+<section><h2>{{t('Top event types','أنواع الأحداث الأبرز')}}</h2>
+{% for k,v in types.items() %}<div class="measure" data-tip="{{k}} · {{pct(v/counts.Events)}}" tabindex="0"><bdi>{{k}}</bdi><strong>{{v}}</strong><i style="--w:{{100*v/types.values()|max}}%"></i></div>{% endfor %}</section>
+<section><h2>{{t('Cluster distribution','توزيع العناقيد')}}</h2><div class="columns" dir="ltr">{% for k,v in clusters.items() %}<a href="/events?cluster={{k}}" data-tip="K{{k}} · {{v}}" style="--h:{{85*v/clusters.values()|max}}%"><i></i>{{k}}</a>{% endfor %}</div></section>
+<section><h2>{{t('Top processes','العمليات الأبرز')}}</h2>
+{% for k,v in processes.items() %}<a class="process" href="/events?{{{'q':k}|urlencode}}"><bdi>{{k}}</bdi><strong>{{v}}</strong></a>{% endfor %}</section>
+<section class="wide"><div class="head"><h2>{{t('Event timeline','الخط الزمني للأحداث')}}</h2>{% if activity %}<bdi>{{activity.host}} · {{activity.n}}</bdi>{% endif %}</div>
+{% if activity %}<p>{{t('Busiest host · numeric source timestamps · counts per interval','المضيف الأكثر نشاطًا · الطابع الزمني الرقمي الأصلي · العدد لكل فترة')}}</p>
+<div class="timeline" dir="ltr">{% set peak=activity.counts|max %}{% set last=activity.counts|length-1 %}
+<svg viewBox="0 0 600 110" preserveAspectRatio="none"><defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#3b82f6" stop-opacity=".52"/><stop offset="1" stop-color="#3b82f6" stop-opacity=".04"/></linearGradient></defs>
+{% set points %}{% for v in activity.counts %}{{600*(loop.index0+0.5)/(last+1)}},{{106-98*v/peak}} {% endfor %}{% endset %}
+<polygon points="0,110 {{points}} 600,110" fill="url(#fill)"/><polyline points="{{points}}" fill="none" stroke="#3B82F6" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+{% for v in activity.counts %}<span tabindex="0" data-tip="{{'%.6g'|format(activity.edges[loop.index0])}} – {{'%.6g'|format(activity.edges[loop.index])}} · {{v}}"></span>{% endfor %}</div>
+<div class="head axis" dir="ltr">{% for v in [activity.edges[0],activity.edges[(last+1)//2],activity.edges[-1]] %}<span>{{'%.6g'|format(v)}}</span>{% endfor %}</div>
+{% else %}<p>{{t('Requires two distinct numeric timestamps on one named host.','يلزم طابعان زمنيان رقميان مختلفان لمضيف واحد معلوم.')}}</p>{% endif %}</section>
+{% include 'summary.html' %}
+</div>
+

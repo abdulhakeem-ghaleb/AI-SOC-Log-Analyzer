@@ -1,0 +1,5 @@
+<section><div class="head"><h2>{{t('Independent test','الاختبار المستقل')}}</h2><a href="/evaluation">{{t('Details','التفاصيل')}} ↗</a></div>
+<p>BETH · {{metrics.n}} {{t('events · One host','حدث · مضيف واحد')}}</p>
+{% for k,label in [('RF','Random Forest'),('IF','Isolation Forest')] %}{% set m=metrics.metrics[k] %}
+<div class="measure {{'purple' if k=='IF'}}" data-tip="Precision {{pct(m.precision)}} · Recall {{pct(m.recall)}}" tabindex="0"><bdi>{{label}}</bdi><strong>F1 {{pct(m.f1)}}</strong><i style="--w:{{100*m.f1}}%"></i></div>{% endfor %}
+<p>{{t('Historical performance against sus.','الأداء التاريخي مقابل sus.')}}</p></section>

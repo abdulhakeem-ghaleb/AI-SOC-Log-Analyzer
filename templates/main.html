@@ -1,0 +1,70 @@
+{% set titles={'dashboard':'لوحة التحكم','upload':'تحليل السجلات','events':'الأحداث الأمنية','groups':'مجموعات الحوادث','evaluation':'تقييم النماذج','reports':'التقارير'} %}
+{% set paths={
+'dashboard':'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+'upload':'M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5',
+'events':'M2 12h5l3-8 4 16 3-8h5',
+'groups':'M9 2h6v6H9z M3 16h6v6H3z M15 16h6v6h-6z M12 8v4M6 16v-4h12v4',
+'evaluation':'M3 3v18h18M8 16v-4m5 4V6m5 10V9',
+'reports':'M5 3h10l5 5v13H5z M14 3v6h6M9 13h7m-7 4h5',
+'alert':'M12 3 2 21h20z M12 10v4m0 3v.3',
+'shield':'M12 2 3 6v6q0 6 9 10 9-4 9-10V6z M8 12l3 3 5-6',
+'model':'M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3m-6 14v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3',
+'menu':'M3 4h18v16H3z M9 4v16','search':'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0m-2 5 6 6',
+'theme':'M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11z',
+'down':'M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4',
+'file':'M5 3h14v18H5z M9 8h6m-6 4h6m-6 4h3',
+'flag':'M5 22V4q4-3 8 0t8 0v10q-4 3-8 0t-8 0',
+'clock':'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 7v5l4 2'} %}
+{% macro icon(k) %}<svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path d="{{paths[k]}}"/></svg>{% endmacro %}
+{% macro tr(v) %}{{t(v,{'High':'عالية','Low':'منخفضة','Medium':'متوسطة','Suspicious':'مشبوه','Normal':'طبيعي','True':'نعم','False':'لا'}.get(v|string,v))}}{% endmacro %}
+{% macro badge(v) %}<span class="badge {{v}}">{{tr(v)}}</span>{% endmacro %}
+{% macro pct(v) %}{{'%.2f'|format(v*100)}}%{% endmacro %}
+{% set lang='ar' if ar else 'en' %}
+<!doctype html><html lang="{{lang}}" dir="{{'rtl' if ar else 'ltr'}}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{t(links[page],titles[page])}} · AI SOC Log Analyzer</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/static/css/app.css"><script src="/static/js/app.js"></script></head>
+<body>
+<aside>
+<a class="brand" href="/" aria-label="AI SOC Log Analyzer"><b>{{icon('shield')}}</b><span dir="ltr">AI SOC <em>Analyzer</em><small>LOG INTELLIGENCE</small></span></a>
+<nav>{% for k,label in links.items() %}<a href="/{{'' if k=='dashboard' else k}}" class="{{'active' if page==k}}" title="{{t(label,titles[k])}}">{{icon(k)}}<span>{{t(label,titles[k])}}</span></a>{% endfor %}</nav>
+<div class="sidefoot">{{icon('model')}}<span>{{t('Project 28','مشروع 28')}}<small>AI SOC Log Analyzer</small></span></div>
+</aside>
+<header>
+<button id="menu" class="plain" title="{{t('Toggle navigation','تبديل القائمة')}}">{{icon('menu')}}</button>
+<h1>{{t(links[page],titles[page])}}</h1>
+{% if name %}<form action="/events" class="global">{{icon('search')}}<input name="q" placeholder="{{t('Search events, hosts, processes…','البحث في الأحداث والمضيفين والعمليات…')}}"></form>{% endif %}
+<div class="tools"><span class="local">{{t('Local only','تشغيل محلي')}}</span>
+<button class="plain" id="theme" title="{{t('Switch theme','تبديل المظهر')}}">{{icon('theme')}}</button>
+<button class="plain" id="language">{{t('العربية','EN')}}</button>
+{% if page!='upload' %}<a href="/upload" class="btn" title="{{t('Analyze CSV','تحليل CSV')}}">{{icon('upload')}}<span>{{t('Analyze CSV','تحليل CSV')}}</span></a>{% endif %}</div>
+</header>
+<main>
+{% if name and page not in ('evaluation','reports') %}
+<div class="source">{{icon('file')}}<bdi>{{name}}</bdi><span>{{counts.Events}} {{t('events','حدث')}}</span>{{icon('clock')}}<span>{{'%.3f'|format(seconds)}} {{t('s','ث')}}</span><small>{{t('Current predictions','تنبؤات الملف الحالي')}}</small>{% if fresh %}<strong role="status">{{t('Analysis complete','اكتمل التحليل')}}</strong>{% endif %}</div>
+{% endif %}
+{% if page=='upload' %}
+<div class="split"><section><h2>{{t('Import event logs','استيراد سجلات الأحداث')}}</h2>
+{% if error %}<p class="error" role="alert">{{t('Upload failed','تعذر التحليل. تحقق من الملف والحقول المطلوبة')}} · {{error}}</p>{% endif %}
+<form enctype="multipart/form-data" method="post" id="upload">
+<label class="drop" id="drop">{{icon('upload')}}<strong>{{t('Drop a CSV here or browse','أفلت ملف CSV هنا أو اختره من جهازك')}}</strong>
+<span>UTF-8 · 20,000 {{t('rows','صف')}} · 8 MiB {{t('request limit','حد الطلب')}}</span>
+<span class="choose">{{t('Choose file','اختيار ملف')}}</span>
+<input required type="file" name="file" accept=".csv" id="file"></label>
+<p id="info" role="status">{{t('A successful upload replaces the previous analysis.','يحل التحليل الجديد محل السابق بعد نجاحه.')}}</p>
+<progress hidden max="100"></progress><button class="btn">{{icon('events')}}{{t('Run analysis','بدء التحليل')}}</button></form>
+</section><section><h2>{{t('CSV field guide','دليل حقول CSV')}}</h2>
+{% for fields,label in [('processName · eventName',t('Required text','نص مطلوب')),('userId · argsNum',t('Integers, nonnegative argument count','عددان صحيحان وعدد الوسائط غير سالب')),('returnValue / returnSign',t('Integer or negative, zero, positive','عدد صحيح أو negative أو zero أو positive')),('hostName · timestamp',t('Optional context for groups and timeline','سياق اختياري للتجميع والمخطط الزمني'))] %}<div class="guide"><bdi>{{fields}}</bdi><p>{{label}}</p></div>{% endfor %}
+<p>{{t('Only local models run. Reference labels are ignored.','تعمل النماذج محليًا وتتجاهل التسميات المرجعية.')}}</p></section></div>
+{% elif page=='reports' %}{% include 'reports.html' %}
+{% elif page=='evaluation' %}{% include 'evaluation.html' %}
+{% elif not name %}
+<section class="empty">{{icon('events')}}<h2>{{t('No active analysis','لا يوجد تحليل حالي')}}</h2><p>{{t('Start with data/demo.csv to explore recorded BETH events.','ابدأ بملف data/demo.csv لاستعراض أحداث BETH المسجلة.')}}</p><a href="/upload" class="btn">{{t('Select CSV','اختيار ملف')}}</a></section>
+{% if page=='dashboard' %}{% include 'summary.html' %}{% endif %}
+{% else %}
+{% if page=='dashboard' %}{% include 'dashboard.html' %}{% endif %}
+{% include 'records.html' %}
+{% endif %}
+</main>
+<dialog><div class="head"><h2></h2><button class="plain" id="close" aria-label="{{t('Close','إغلاق')}}">×</button></div><div id="preview"></div></dialog>
+<div id="tip" role="tooltip" hidden></div></body></html>

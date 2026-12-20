@@ -1,0 +1,7 @@
+<section><div class="head"><h2>{{t('Current predictions','تنبؤات الملف الحالي')}}</h2>{% if name %}<a href="/export" class="btn">{{icon('down')}} CSV</a>{% endif %}</div>
+<p>{% if name %}<bdi>{{name}}</bdi> · {{counts.Events}} {{t('events','حدث')}}{% else %}{{t('Upload a file to export results.','ارفع ملفًا لتصدير النتائج.')}}{% endif %}</p></section>
+<h2>{{t('Experiment archive','أرشيف التجارب')}}</h2>
+<div class="split">
+{% for title,keys in [(t('Independent test','الاختبار المستقل'),['final','error','test','precision','roc','freeze']),(t('Validation','التحقق'),['random','isolation','priority','model']),(t('Training · K-Means','التدريب · K-Means'),['kmeans','cluster','silhouette','inertia'])] %}
+<section><h2>{{title}}</h2>
+{% for f in downloads if f.split('_')[0].split('.')[0] in keys %}<div class="report"><button class="plain" data-preview="{{f}}" title="{{t('Preview','معاينة')}}"><small>{{f.split('.')[-1]|upper}}</small><bdi>{{f}}</bdi></button><a download href="/files/{{f}}" title="{{t('Download','تنزيل')}}">{{icon('down')}}</a></div>{% endfor %}</section>{% endfor %}</div>

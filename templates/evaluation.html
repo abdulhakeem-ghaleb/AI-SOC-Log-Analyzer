@@ -1,0 +1,15 @@
+{% set rf=validation.random_forest %}{% set iso=validation.isolation_forest %}
+<section><div class="head"><h2>{{t('Independent test','الاختبار المستقل')}} · BETH</h2><select id="metric" aria-label="Metric">{% for k in ['f1','precision','recall','accuracy','evil_detection'] %}<option value="{{k}}">{{k|replace('_',' ')|title}}</option>{% endfor %}</select></div>
+<p>{{metrics.n}} {{t('events · One host · Reference sus · Evil detection covers only evil=1','حدث · مضيف واحد · المرجع sus · كشف الخبيث يخص سجلات evil=1 فقط')}}</p>
+<div class="split">{% for k,m in metrics.metrics.items() %}<div class="measure {{'purple' if loop.index==2}}" data-metrics="{{m|tojson|forceescape}}"><bdi>{{k}}</bdi><strong>{{pct(m.f1)}}</strong><i style="--w:{{100*m.f1}}%"></i></div>{% endfor %}</div>
+<div class="scroll"><table><tr><th>{{t('Test','الاختبار')}}</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1</th><th>evil=1</th></tr>
+{% for k,m in metrics.metrics.items() %}<tr><td>{{k}}</td>{% for v in [m.accuracy,m.precision,m.recall,m.f1,m.evil_detection] %}<td>{{pct(v)}}</td>{% endfor %}</tr>{% endfor %}</table></div></section>
+<section><h2>{{t('Confusion matrices · test','مصفوفات الالتباس · الاختبار')}}</h2><div class="groupcards">
+{% for k,m in metrics.metrics.items() %}<div><bdi>{{k}}</bdi><div class="matrix" dir="ltr">{% for field in ['tn','fp','fn','tp'] %}<div tabindex="0" data-tip="{{['True negative','False positive','False negative','True positive'][loop.index0]}} · {{m[field]}}">{{field|upper}} <strong>{{m[field]}}</strong></div>{% endfor %}</div></div>{% endfor %}</div></section>
+<div class="split">{% for key,title in [('roc_curves','ROC'),('precision_recall_curves','Precision–Recall')] %}<section><h2>{{title}} · {{t('Test','الاختبار')}}</h2><button class="figure" data-preview="{{key}}.png"><img src="/files/{{key}}.png" alt="{{title}}"></button></section>{% endfor %}</div>
+<section><h2>{{t('Prepared validation','التحقق المحضّر')}} · {{rf.validation_records}}</h2><p>{{t('IF threshold tuned here. No malicious records.','ضُبطت عتبة IF هنا. لا توجد سجلات موسومة خبيثة.')}}</p>
+<div class="scroll"><table><tr><th>{{t('Validation','التحقق')}}</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1</th></tr>
+{% for k,m in [('Baseline',rf.baseline_metrics),('Random Forest',rf.random_forest_metrics),('IF · 0.5',iso.default_metrics),('IF · '+threshold|string,iso.optimized_metrics)] %}<tr><td>{{k}}</td>{% for v in ['Accuracy','Precision','Recall','F1-score'] %}<td>{{pct(m[v])}}</td>{% endfor %}</tr>{% endfor %}</table></div></section>
+<section><div class="head"><h2>K-Means · {{t('Training sample','عينة التدريب')}} {{clustering.n}} · K={{clustering.k}}</h2>
+<select id="km" aria-label="K-Means"><option value="silhouette">Silhouette</option><option value="inertia">Inertia</option></select></div>
+<div class="columns" dir="ltr">{% for m in clustering.results %}<div tabindex="0" data-k="{{m.k}}" data-silhouette="{{m.silhouette}}" data-inertia="{{m.inertia}}"><i></i>K{{m.k}}</div>{% endfor %}</div></section>

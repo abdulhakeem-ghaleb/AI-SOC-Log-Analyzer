@@ -1,0 +1,69 @@
+{
+    "project": "AI SOC Log Analyzer",
+    "dataset": "BETH",
+    "algorithm": "Isolation Forest",
+    "evaluation_split": "Validation",
+    "training_records": 50000,
+    "validation_records": 45671,
+    "features": [
+        "processName",
+        "eventName",
+        "userId",
+        "argsNum",
+        "returnSign"
+    ],
+    "training_time_seconds": 1.060657199996058,
+    "parameters": {
+        "bootstrap": false,
+        "contamination": "auto",
+        "max_features": 1.0,
+        "max_samples": 1024,
+        "n_estimators": 100,
+        "n_jobs": 2,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "default_threshold": 0.5,
+    "optimized_threshold": 0.4520516009215387,
+    "threshold_selection": "Maximum validation F1-score",
+    "default_metrics": {
+        "Accuracy": 0.9743819929495742,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1-score": 0.0,
+        "Average Precision": 0.27108467280003423,
+        "ROC-AUC": 0.9615438492659074
+    },
+    "optimized_metrics": {
+        "Accuracy": 0.9677475859954895,
+        "Precision": 0.29590017825311943,
+        "Recall": 0.6335877862595419,
+        "F1-score": 0.40340218712029163
+    },
+    "default_confusion_matrix": [
+        [
+            44501,
+            384
+        ],
+        [
+            786,
+            0
+        ]
+    ],
+    "optimized_confusion_matrix": [
+        [
+            43700,
+            1185
+        ],
+        [
+            288,
+            498
+        ]
+    ],
+    "false_positive_rate": 0.026400802049682523,
+    "false_negative_rate": 0.366412213740458,
+    "model_size_bytes": 192771,
+    "model_sha256": "cb233f0a5d549cec4c58d4539066a9ca5333fb5bacd054d5a4125e78cd97409f",
+    "final_test_evaluated": false
+}

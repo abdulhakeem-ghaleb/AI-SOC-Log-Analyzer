@@ -1,0 +1,24 @@
+{
+  "hashes": {
+    "models\\isolation_forest.joblib": "cb233f0a5d549cec4c58d4539066a9ca5333fb5bacd054d5a4125e78cd97409f",
+    "models\\kmeans.joblib": "7a7e95ffc3f7e8b5021966d9672379ae88b71f4dc4bc5c2abe47684c5a8d8bd8",
+    "models\\random_forest.joblib": "1fdaa2f7601f0467d796eeaf9eb53cbbd97d100beda77c4c7d4affdb571c85e2",
+    "src\\analyzer.py": "78a128694b656df1b322697a6a5aeddda9ad7cd31ef61848b45ab6899022a8d0",
+    "evaluate.py": "8ee9b0a14296365a574ba9e8f762700f5c43c58ebbf7ee2f99a2fdd5e6560ee1"
+  },
+  "features": [
+    "processName",
+    "eventName",
+    "userId",
+    "argsNum",
+    "returnSign"
+  ],
+  "threshold": 0.4520516009215387,
+  "k": 10,
+  "python": "3.12.10",
+  "sklearn": "1.9.1",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "joblib": "1.6.0",
+  "rules": "RF > .5; IF >= threshold; both High, one Medium, neither Low"
+}

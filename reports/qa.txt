@@ -1,0 +1,11 @@
+test_escape (test_app.TestSOC.test_escape) ... ok
+test_hashes (test_app.TestSOC.test_hashes) ... ok
+test_input (test_app.TestSOC.test_input) ... ok
+test_invalid (test_app.TestSOC.test_invalid) ... ok
+test_models (test_app.TestSOC.test_models) ... ok
+test_routes (test_app.TestSOC.test_routes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.986s
+
+OK

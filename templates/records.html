@@ -1,0 +1,41 @@
+{% set groups=page=='groups' %}
+{% if page=='events' %}
+<section><form class="filters">
+<input name="q" placeholder="{{t('Search events','بحث في الأحداث')}}" value="{{query.get('q','')}}">
+{% for c in ['group','sort','dir'] if query.get(c) %}<input type="hidden" name="{{c}}" value="{{query[c]}}">{% endfor %}
+{% if query.group %}<bdi>{{query.group}}</bdi>{% endif %}
+{% for c,opts in filters.items() %}
+<select name="{{c}}" aria-label="{{c}}"><option value="">{{t(c|title,['الأولوية','التصنيف','الشذوذ','العنقود'][loop.index0])}}</option>
+{% for v in opts %}<option value="{{v}}" {{'selected' if query.get(c)==v}}>{{tr(v)}}</option>{% endfor %}</select>{% endfor %}
+<button class="btn">{{t('Filter','تصفية')}}</button><a href="/events">{{t('Reset','مسح')}}</a>
+<a href="/export?{{query|urlencode}}" class="action">{{icon('down')}} CSV</a></form></section>
+{% elif groups %}
+<p>{{t('Grouped by host and cluster within this upload. Missing hosts stay separate. Priority is the highest among members. Groups require investigation and do not confirm incidents.','التجميع داخل الملف حسب المضيف والعنقود. تُفصل السجلات مجهولة المضيف. تعرض المجموعة أعلى أولوية لأعضائها وتتطلب تحقيقًا لتأكيد أي حادثة.')}}</p>
+<div class="groupcards">{% for r in rows[:4] %}
+<a href="/events?group={{r.group}}"><div class="head">{{icon('groups')}}<bdi>{{r.group}}</bdi>{{badge(r.priority)}}</div><h3>{{r.events}} {{t('events','حدث')}}</h3><bdi>{{r.hostName or '—'}} · K{{r.cluster}}</bdi></a>{% endfor %}</div>
+{% endif %}
+<section><div class="head"><h2>{{t('Latest rows','آخر الصفوف') if page=='dashboard' else (total|string+' '+t('results','نتيجة'))}}</h2>
+{% if page=='dashboard' %}<a href="/events">{{t('View all','عرض الكل')}} ↗</a>{% else %}<small>{{t('Select a column to sort','اختر عمودًا للفرز')}}</small>{% endif %}</div>
+<div class="scroll"><table><thead><tr>
+{% set cols=[('group','Group','المجموعة'),('hostName','Host','المضيف'),('cluster','Cluster','العنقود'),('','First process','أول عملية'),('events','Events','الأحداث'),('priority','Priority','الأولوية')] if groups else [('row','Row','الصف'),('processName','Process','العملية'),('eventName','Event','الحدث'),('classification','RF class','تصنيف RF'),('rf_score','RF score','درجة RF'),('anomaly_score','IF score','درجة IF'),('cluster','Cluster','العنقود'),('priority','Priority','الأولوية')] %}
+{% for key,en,arab in cols %}
+<th>{% if key and page!='dashboard' and (key!='hostName' or not rows or 'hostName' in rows[0]) %}
+{% set selected=query.sort==key %}{% set desc=selected and query.dir=='desc' %}
+<a href="?{{dict(query,sort=key,dir='asc' if desc else 'desc')|urlencode}}">{{t(en,arab)}} {{('↓' if desc else '↑') if selected else '↕'}}</a>
+{% else %}{{t(en,arab)}}{% endif %}</th>{% endfor %}</tr></thead><tbody>
+{% for r in rows %}<tr>
+{% if groups %}<td><a href="/events?group={{r.group}}">{{r.group}} ↗</a></td><td>{{r.hostName or '—'}}</td><td>K{{r.cluster}}</td><td>{{r.process}}</td><td>{{r.events}}</td>
+{% else %}
+<td><button class="inspect" data-record="r{{r.row}}">#{{r.row}}</button>
+<template id="r{{r.row}}"><h3>{{badge(r.priority)}} · {{r.processName}} / {{r.eventName}}</h3>
+<p>{{t(r.explanation,('رصد المصنف اشتباهًا. ' if r.classification=='Suspicious' else 'صنّف النموذج الحدث طبيعيًا. ')+('بلغت درجة الشذوذ العتبة أو تجاوزتها.' if r.anomaly else 'درجة الشذوذ دون العتبة.'))}}</p>
+<p>{{t(r.recommendation,{'High':'راجع سجل المضيف والعملية أولًا.','Medium':'افحص السجلات المرتبطة يدويًا.','Low':'احتفظ به للسياق.'}[r.priority])}}</p>
+<a href="/events?group={{r.group}}">{{t('Related events','الأحداث المرتبطة')}} · {{r.group}} ↗</a>
+<p>{{t('Uncalibrated scores · IF threshold','درجات غير معايرة · عتبة IF')}} ≥ {{threshold}}</p>
+{% for key,val in r.items() if key not in ['explanation','recommendation'] %}<div class="pairline"><bdi>{{key}}</bdi><bdi>{{val}}</bdi></div>{% endfor %}</template></td>
+<td><bdi>{{r.processName}}</bdi></td><td><bdi>{{r.eventName}}</bdi></td><td>{{badge(r.classification)}}</td><td>{{'%.4f'|format(r.rf_score)}}</td>
+<td class="{{'purple' if r.anomaly}}" title="IF ≥ {{threshold}}">{{'%.4f'|format(r.anomaly_score)}} {{'●' if r.anomaly else '○'}}</td><td>K{{r.cluster}}</td>
+{% endif %}<td>{{badge(r.priority)}}</td></tr>
+{% else %}<tr><td colspan="8">{{t('No matching events','لا توجد أحداث مطابقة')}}</td></tr>{% endfor %}</tbody></table></div>
+{% if page!='dashboard' %}<div class="pager">{% if n>1 %}<a href="?n={{n-1}}&{{query|urlencode}}">{{t('Previous','السابق')}}</a>{% endif %}<span>{{n}} / {{pages}}</span>{% if n<pages %}<a href="?n={{n+1}}&{{query|urlencode}}">{{t('Next','التالي')}}</a>{% endif %}</div>{% endif %}
+{% if not groups %}<p>{{t('Select a row number to investigate. ● IF anomaly flags may overlap either RF class.','اختر رقم الصف للتحقيق. ● قد تظهر علامة الشذوذ مع أي من تصنيفي RF.')}}</p>{% endif %}</section>
