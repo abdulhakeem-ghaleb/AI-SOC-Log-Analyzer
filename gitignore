@@ -1,0 +1,37 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Temporary files
+.backup/
+.chrome/
+.edge/
+.mpl/
+qa_v2/
+design_refs/
+tmp*/
+*.log
+*.zip
+
+# Dataset files
+/data/raw/
+/data/processed/
+
+# Pending redistribution review
+/data/demo.csv
+/models/*.joblib
+
+# Security and privacy
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+
+# System files
+Thumbs.db
+.DS_Store
