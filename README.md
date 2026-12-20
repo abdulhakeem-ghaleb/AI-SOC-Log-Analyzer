@@ -10,7 +10,7 @@ An academic Security Operations Center (SOC) analysis prototype combining superv
 ![Mode](https://img.shields.io/badge/Mode-Offline%20Analysis-2563EB)
 
 ![Dashboard overview](screenshots/02-dashboard-overview.webp)
-
+ِ
 ## Overview
 
 SOC analysts often need to review large volumes of system activity. This project supports triage by assigning review priorities to recorded Linux process events, grouping similar records and showing model evidence. It is a decision-support tool, not a live monitoring system or a confirmed intrusion detector.
@@ -29,18 +29,24 @@ SOC analysts often need to review large volumes of system activity. This project
 
 ## Application architecture
 
-```mermaid
-flowchart TD
-    A[Recorded Linux CSV logs] --> B[Validate input and prepare features]
-    B --> C[Random Forest classification]
-    B --> D[Isolation Forest anomaly scoring]
-    B --> E[K-Means clustering]
-    C --> F[Review priority]
-    D --> F
-    E --> G[Host and cluster groups]
-    F --> H[Flask dashboard and event investigation]
-    G --> H
-    H --> I[CSV export and evaluation reports]
+```text
+Linux Security Logs (CSV)
+            |
+     Data Preparation
+            |
+    +-------+-------+
+    |       |       |
+   RF       IF    K-Means
+    |       |       |
+    +-------+       |
+        |           |
+ Review Priority  Clusters
+        |           |
+        +-----------+
+              |
+        SOC Dashboard
+              |
+       Reports & Export
 ```
 
 The feature set consists of `processName`, `eventName`, `userId`, `argsNum` and `returnSign` (derived from the sign of `returnValue`). Ground-truth labels are not model input features.
